@@ -9,8 +9,8 @@ import Button from '../components/ui/Button.astro';
 import LastUpdated from '../components/seo/LastUpdated.astro';
 import { getSelfLastModified } from '../utils/getLastModified';
 
-const title = 'SEO für Anwälte in der Schweiz — revDSG-konform | StarkRank';
-const description = 'SEO für Schweizer Anwaltskanzleien: revDSG-konform, BGFA-Standesregeln-bewusst, LegalService-Schema-strukturiert. Erstberatung gratis.';
+const title = 'Lokales SEO für Anwaltskanzleien Schweiz | StarkRank';
+const description = 'Lokales SEO für Anwaltskanzleien in der Schweiz: sichtbar in Google Maps, in der Suche und in KI-Antworten, im Rahmen der BGFA-Berufsregeln.';
 
 const datePublished = '2026-05-21';
 const dateModified = getSelfLastModified(import.meta.url).toISOString().split('T')[0];
@@ -308,7 +308,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
 <BaseLayout title={title} description={description} locale="ch-de" schema={schemas} preloadImage="/images/anwaelte-hero.webp">
   <HeroSection
     headline="SEO für Anwälte"
-    subheadline="Sie stehen bei Google ganz oben — und gewinnen trotzdem keine Mandate, weil Ihre Kanzlei bei ChatGPT unvollständig oder falsch ankommt. Bei Anwälten prüfen wir zuerst, was Google und KI-Suchen von Ihrer Kanzlei sehen — BGFA-konform, bevor wir Content schreiben."
+    subheadline="Mandanten suchen „Anwalt Erbrecht Basel“ in Google, vergleichen in Google Maps und fragen ChatGPT nach einer Empfehlung. Wir prüfen zuerst, was diese Systeme von Ihrer Kanzlei zeigen, und machen Ihren Schwerpunkt dort sichtbar, BGFA-konform."
     backgroundImage="/images/anwaelte-hero.webp"
     backgroundImageAlt="Anwältin am Laptop in einem hellen Schweizer Kanzlei-Backoffice — Bildschirm zeigt abstraktes Diagnose-Dashboard mit aufsteigender Sichtbarkeitskurve"
   >
@@ -574,6 +574,19 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
   </Section>
 
   <Section bg="cream">
+    <div class="max-w-3xl">
+      <p class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue mb-3">Lokale Sichtbarkeit</p>
+      <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Wie finden Mandanten Ihre Kanzlei in Google Maps?</h2>
+      <p class="mt-4 text-base font-body text-gray leading-relaxed">
+        Bei Suchen wie „Anwalt Erbrecht Basel“ zeigt Google oft zuerst die Kartensuche mit drei Kanzleien. Dort zählen ein vollständiges Google-Unternehmensprofil mit klaren Rechtsgebieten, einheitliche Angaben in Schweizer Verzeichnissen, passend zum Eintrag im kantonalen Anwaltsregister, echte Bewertungen und die Nähe zum Suchenden. Wer dort fehlt, kommt gar nicht erst in die engere Wahl.
+      </p>
+      <div class="mt-6">
+        <Button href="/lokale-seo-schweiz/" variant="outline">Mehr über lokales SEO</Button>
+      </div>
+    </div>
+  </Section>
+
+  <Section bg="white">
     <div class="max-w-3xl">
       <SectionHeader label="Fragen & Antworten" title="Häufig gestellte Fragen" />
       <div class="mt-8 space-y-4">

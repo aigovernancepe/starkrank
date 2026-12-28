@@ -9,8 +9,8 @@ import Button from '../components/ui/Button.astro';
 import LastUpdated from '../components/seo/LastUpdated.astro';
 import { getSelfLastModified } from '../utils/getLastModified';
 
-const title = 'SEO für Ärzte in der Schweiz — revDSG-konform | StarkRank';
-const description = 'SEO für Schweizer Facharzt-Praxen: revDSG-konform, FMH-Werberecht-bewusst, AI-Search-messbar. Lebende Fallstudie Handzentrum Ost. Erstberatung gratis.';
+const title = 'Lokales SEO für Arztpraxen in der Schweiz | StarkRank';
+const description = 'Lokales SEO für Facharzt-Praxen in der Schweiz: gefunden in Google Maps, in der Suche und in KI-Antworten, im Rahmen des FMH-Werberechts.';
 
 const datePublished = '2026-04-29';
 const dateModified = getSelfLastModified(import.meta.url).toISOString().split('T')[0];
@@ -283,7 +283,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
 <BaseLayout title={title} description={description} locale="ch-de" schema={schemas} preloadImage="/images/aerzte-hero.webp">
   <HeroSection
     headline="SEO für Ärzte"
-    subheadline="Sie ranken auf Position 1 für Ihren wichtigsten Krankheitsbild-Begriff — und ChatGPT zitiert trotzdem nicht Sie, sondern Ihre Konkurrenz. Bei Ärzten prüfen wir zuerst, was Google und KI-Suchen von Ihrer Praxis-Website überhaupt sehen, bevor wir Content optimieren."
+    subheadline="Patienten suchen ihre Fachärztin in Google Maps, in der Google-Suche und zunehmend in ChatGPT. Wir prüfen zuerst, was diese Systeme heute von Ihrer Praxis sehen, und machen Sie dort sichtbar, wo neue Patienten entscheiden."
     backgroundImage="/images/aerzte-hero.webp"
     backgroundImageAlt="Fachärztin am Schreibtisch in einer Schweizer Praxis — Laptop zeigt Diagnose-Dashboard mit aufsteigender Sichtbarkeitskurve"
   >
@@ -365,7 +365,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
       <p class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue mb-3">Praxisgründer-Pakete</p>
       <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Sie gründen gerade eine Praxis?</h2>
       <p class="mt-4 text-base font-body text-gray leading-relaxed">
-        Für die ersten drei Praxisjahre gelten Festpreis-Pakete statt laufender Retainer. AI-Search-Startpaket ab <strong class="text-navy">1'490 CHF</strong>, Technisches Webdesign <strong class="text-navy">2'990 CHF</strong>, Gründer-Komplettpaket <strong class="text-navy">3'990 CHF</strong> einmalig — kein laufender Retainer, keine monatlichen Verpflichtungen.
+        Für die ersten drei Praxisjahre gibt es einmalige Pakete statt laufender Retainer: Einrichtung für Google und KI-Suchen, auf Wunsch mit technisch optimiertem Webdesign für die neue Praxiswebsite. Den Preis nennen wir nach der kostenlosen Erstberatung — keine monatlichen Verpflichtungen.
       </p>
       <div class="mt-6">
         <Button href="/seo-fuer-praxisgruender/" variant="primary">Gründer-Pakete ansehen</Button>
@@ -544,6 +544,19 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
       </ul>
       <div class="mt-8">
         <Button href="/fallstudien/handzentrum-ost/" variant="primary">Zur ganzen Fallstudie</Button>
+      </div>
+    </div>
+  </Section>
+
+  <Section bg="cream">
+    <div class="max-w-3xl">
+      <p class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue mb-3">Lokale Sichtbarkeit</p>
+      <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Wie finden neue Patienten Ihre Praxis in Google Maps?</h2>
+      <p class="mt-4 text-base font-body text-gray leading-relaxed">
+        Bei Suchen wie „Handchirurgie St. Gallen“ oder „Hautarzt in der Nähe“ zeigt Google zuerst die Kartensuche mit drei Praxen. Dort entscheiden ein vollständiges Google-Unternehmensprofil, einheitliche Einträge in Schweizer Verzeichnissen, echte Bewertungen und die Nähe zum Suchenden. Wer dort fehlt, wird oft gar nicht erst angeklickt.
+      </p>
+      <div class="mt-6">
+        <Button href="/lokale-seo-schweiz/" variant="outline">Mehr über lokales SEO</Button>
       </div>
     </div>
   </Section>
