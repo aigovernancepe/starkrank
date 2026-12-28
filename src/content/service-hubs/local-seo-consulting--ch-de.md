@@ -45,7 +45,7 @@ Die Hebel unterscheiden sich von generischem SEO. Entscheidend sind Google Busin
 
 ## Welche Schweizer Verzeichnisse sind für lokale SEO essenziell?
 
-Die Citation-Hierarchie für die Schweiz unterscheidet sich von der DACH-Standardliste. Schweizer KMU brauchen vier Tiers:
+Die Citation-Hierarchie für die Schweiz hat ihre eigenen Verzeichnisse. Schweizer KMU brauchen vier Tiers:
 
 - **Tier 0 — Google Business Profile** — die Basis für jeden Local-Pack-Eintrag; ohne GBP keine lokale Sichtbarkeit
 - **Tier 1 — local.ch und search.ch** — die zwei dominanten Schweizer Verzeichnisse mit hohem Trust-Signal für Schweizer User und Suchmaschinen

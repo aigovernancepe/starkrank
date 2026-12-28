@@ -21,6 +21,7 @@ export const industryNav: NavItem[] = [
 
 export const mainNav: NavItem[] = [
   { label: 'Lokales SEO', href: '/lokale-seo-schweiz/' },
+  { label: 'Fallstudien', href: '/fallstudien/' },
   { label: 'Branchen', href: '/seo-fuer-aerzte/', children: industryNav },
   { label: 'Preise', href: '/preise/' },
   { label: 'Über uns', href: '/ueber-uns/' },
@@ -34,6 +35,7 @@ export const footerNav = {
   ],
   industries: industryNav,
   company: [
+    { label: 'Fallstudien', href: '/fallstudien/' },
     { label: 'Über uns', href: '/ueber-uns/' },
     { label: 'Kontakt', href: '/kontakt/' },
   ],

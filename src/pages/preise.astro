@@ -7,8 +7,8 @@ import Card from '../components/ui/Card.astro';
 import CTASplit from '../components/ui/CTASplit.astro';
 import Button from '../components/ui/Button.astro';
 
-const title = 'SEO Kosten Schweiz — Transparente Retainer | StarkRank';
-const description = 'Was kostet eine SEO-Agentur in der Schweiz? Transparente Retainer ab 1\'190 CHF/Monat und Audit-Preise ab 1\'800 CHF — fair kalkuliert für KMU.';
+const title = 'SEO Kosten Schweiz — Preise für lokales SEO | StarkRank';
+const description = 'Was kostet lokales SEO in der Schweiz? Transparente Retainer ab 1\'190 CHF/Monat und SEO Audit ab 1\'800 CHF — für Praxen, Kanzleien und KMU.';
 
 // Pricing commitment marker. Update manually when published bands actually change.
 // Distinct from the freshness/last-edit date (that tracks any file edit via git).
@@ -16,42 +16,26 @@ const priceValidFrom = new Date('2026-04-29');
 const priceValidFromIso = priceValidFrom.toISOString().split('T')[0];
 const priceValidFromLabel = priceValidFrom.toLocaleDateString('de-CH', { year: 'numeric', month: 'long' });
 
+// Prices unchanged since priceValidFrom; only the labels were refocused on
+// local SEO in the CH-only trim (2026-12).
 const retainerBands = [
   {
-    label: 'Solo & Kleinunternehmen',
+    label: 'Einzelpraxis & Kleinunternehmen',
     price: 'ab 1\'190 CHF/Monat',
     description:
-      'Technisches SEO-Monitoring, quartalsweise Reviews und laufende On-Page-Optimierung für Unternehmen mit einem Standort und kleinem Content-Team.',
+      'Ein bis zwei Standorte: Google-Unternehmensprofil, Einträge in den wichtigsten Schweizer Verzeichnissen, Bewertungen und laufende Optimierung der Website, mit quartalsweisem Review.',
   },
   {
-    label: 'Mittelstand',
+    label: 'Mehrere Standorte',
     price: 'ab 3\'000 CHF/Monat',
     description:
-      'Vollumfänglicher Retainer mit technischer Optimierung, Content-Kollaboration und monatlichem Reporting. Für Unternehmen, die SEO als echten Wachstumskanal betreiben.',
+      'Zwei bis zehn Standorte: eigene Standortseiten, koordinierte Pflege von Profilen und Verzeichnissen über alle Standorte und monatliches Reporting.',
   },
   {
-    label: 'Enterprise / Multi-Standort',
+    label: 'Klinik, Gruppe & Multi-Standort',
     price: 'ab 6\'000 CHF/Monat',
     description:
-      'Individueller Scope — Multi-Location SEO, mehrsprachige Sites, E-Commerce mit 10\'000+ SKUs. Preise nach Umfang auf Anfrage.',
-  },
-];
-
-const siteBuildTiers = [
-  {
-    label: 'Small Hub',
-    price: 'ab 3\'900 CHF',
-    description: '5–7 Seiten: Hub, Team, Anlagephilosophie / Service, eine Service-Seite, FinSv-Compliance-Block, Kontakt. Nur Deutsch. FinancialService- und Person-Schema (1 GF). revDSG-Block. Profil: Solo-Vermögensverwalter / Einzel-Partner-Boutique.',
-  },
-  {
-    label: 'Medium Hub',
-    price: 'ab 6\'900 CHF',
-    description: '8–12 Seiten: + 1–2 Spezialisierungs-Nischen als eigene Service-Seiten, 2–3 Person-Schemata, Risikohinweise nach FINMA-RS 2025/2, auf Wunsch Blog-Aufbau. Profil: Boutique mittlerer Grösse mit Nischen-Funnel.',
-  },
-  {
-    label: 'Large Hub',
-    price: 'ab 8\'900 CHF',
-    description: '15+ Seiten: + Multi-Partner mit 5+ Person-Schemata, Multi-Standort- oder Gruppen-Aufbau, auf Wunsch Portfolio- und Produkte-Verzeichnisse, zweisprachig Deutsch und Englisch, Multi-Schema-Aufbau. Profil: Multi-Partner / Multi-Standort.',
+      'Mehr als zehn Standorte, Gruppen oder mehrsprachige Websites. Individueller Umfang, Preis nach Diagnose auf Anfrage.',
   },
 ];
 
@@ -61,27 +45,12 @@ const projectPrices = [
     price: '1\'800 CHF / 3\'000 CHF / ab 5\'000 CHF',
     scope: 'Gestaffelt nach Site-Grösse: Standard bis 1\'000 URLs / Mittelstand 1\'000–5\'000 URLs (multi-CMS) / Enterprise 5\'000+ URLs (individueller Scope). Inklusive Crawl, manueller Expertenprüfung, AI Search Optimization Score-Bewertung über sechs Dimensionen, priorisierter Roadmap und 60-minütigem Walkthrough.',
   },
-  {
-    service: 'E-commerce SEO Audit',
-    price: '2\'500 CHF / 3\'600 CHF / 4\'000 CHF',
-    scope: 'Gestaffelt nach Katalog­grösse: bis 1\'000 SKUs / 1\'000–10\'000 SKUs / über 10\'000 SKUs.',
-  },
-  {
-    service: 'Pre-Deploy SEO Check',
-    price: 'ab 500 CHF',
-    scope: 'Bis zu 30 URLs vor dem Launch einer neuen Site oder Migration, 10 CHF pro zusätzliche URL.',
-  },
-  {
-    service: 'E-E-A-T Audit',
-    price: 'ab 1\'500 CHF',
-    scope: 'Experience-Expertise-Authoritativeness-Trustworthiness-Scoring nach 4×10-Rubrik, 10 Seiten; zusätzliche Seiten 140 CHF.',
-  },
 ];
 
 const priceFactors = [
   'Grösse und Komplexität der Website — Anzahl der URLs, Domain-Alter und vorhandene technische Altlasten.',
-  'Sprach- und Standort-Setup — Single-Market, DACH-weit oder international mit mehrsprachiger Auslieferung.',
-  'Wettbewerbsintensität in Ihrer Branche — SaaS-SEO und lokale Dienstleister unterscheiden sich deutlich im Aufwand.',
+  'Anzahl der Standorte und Sprachen — eine Praxis an einem Ort oder mehrere Standorte, nur Deutsch oder zusätzlich Französisch und Englisch.',
+  'Wettbewerb in Ihrer Branche und an Ihrem Standort — wie viele Praxen oder Kanzleien um dieselben Suchanfragen konkurrieren.',
   'Umfang der Content-Kollaboration — reiner Technik-Retainer oder inklusive Content-Pipeline.',
 ];
 
@@ -92,11 +61,11 @@ const faqs = [
   },
   {
     q: 'Gibt es Rabatte?',
-    a: 'Bei Jahresverträgen prüfen wir im Einzelfall. Bei Audit-Bundles (etwa drei Sites gleichzeitig für E-E-A-T) gewähren wir einen prozentualen Nachlass — der genaue Satz hängt vom Gesamtumfang ab.',
+    a: 'Bei Jahresverträgen prüfen wir im Einzelfall. Bei Audits für mehrere Websites gleichzeitig gewähren wir einen prozentualen Nachlass — der genaue Satz hängt vom Gesamtumfang ab.',
   },
   {
     q: 'Was ist in einem «ab»-Preis nicht enthalten?',
-    a: 'Werbebudget für Google Ads, Content-Produktion ab einem bestimmten Volumen (etwa mehr als vier Longform-Artikel pro Monat), Übersetzungen in weitere Sprachen und Lizenzgebühren für Drittanbieter-Tools werden getrennt ausgewiesen.',
+    a: 'Werbebudgets, Content-Produktion ab einem bestimmten Volumen (etwa mehr als vier Longform-Artikel pro Monat), Übersetzungen in weitere Sprachen und Lizenzgebühren für Drittanbieter-Tools werden getrennt ausgewiesen.',
   },
   {
     q: 'Kann ich mit einem Audit starten und später auf Retainer umsteigen?',
@@ -107,9 +76,9 @@ const faqs = [
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'SEO-Dienstleistungen Schweiz',
+  name: 'Lokales SEO Schweiz',
   description:
-    'SEO-Retainer, Festpreis-Webauftritte für Vermögensverwalter-Boutiquen und Einmal-Audits für Schweizer Unternehmen — technisches SEO, KI-Suchoptimierung, E-Commerce-SEO und E-E-A-T-Analysen, mit Datenverarbeitung in der Schweiz.',
+    'Retainer für lokales SEO und SEO Audits für Schweizer Praxen, Kanzleien und KMU — Google-Unternehmensprofil, Schweizer Verzeichnisse, Bewertungen und technisches SEO, mit Datenverarbeitung in der Schweiz.',
   provider: {
     '@type': 'Organization',
     name: 'StarkRank',
@@ -120,11 +89,11 @@ const serviceSchema = {
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'SEO-Retainer, VV-Webauftritt-Festpreise und Audit-Preise (Schweiz)',
+    name: 'Retainer für lokales SEO und SEO Audit (Schweiz)',
     itemListElement: [
       {
         '@type': 'Offer',
-        name: 'SEO-Retainer — Solo & Kleinunternehmen',
+        name: 'Lokales SEO — Einzelpraxis & Kleinunternehmen',
         priceCurrency: 'CHF',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
@@ -136,7 +105,7 @@ const serviceSchema = {
       },
       {
         '@type': 'Offer',
-        name: 'SEO-Retainer — Mittelstand',
+        name: 'Lokales SEO — Mehrere Standorte',
         priceCurrency: 'CHF',
         priceSpecification: {
           '@type': 'PriceSpecification',
@@ -148,7 +117,7 @@ const serviceSchema = {
       },
       {
         '@type': 'Offer',
-        name: 'SEO-Retainer — Enterprise / Multi-Standort',
+        name: 'Lokales SEO — Klinik, Gruppe & Multi-Standort',
         priceCurrency: 'CHF',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
@@ -156,42 +125,6 @@ const serviceSchema = {
           priceCurrency: 'CHF',
           validFrom: priceValidFromIso,
           referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitText: 'MONTH' },
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: 'VV-Webauftritt — Small',
-        price: '3900',
-        priceCurrency: 'CHF',
-        priceSpecification: {
-          '@type': 'PriceSpecification',
-          minPrice: '3900',
-          priceCurrency: 'CHF',
-          validFrom: priceValidFromIso,
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: 'VV-Webauftritt — Medium',
-        price: '6900',
-        priceCurrency: 'CHF',
-        priceSpecification: {
-          '@type': 'PriceSpecification',
-          minPrice: '6900',
-          priceCurrency: 'CHF',
-          validFrom: priceValidFromIso,
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: 'VV-Webauftritt — Large',
-        price: '8900',
-        priceCurrency: 'CHF',
-        priceSpecification: {
-          '@type': 'PriceSpecification',
-          minPrice: '8900',
-          priceCurrency: 'CHF',
-          validFrom: priceValidFromIso,
         },
       },
       {
@@ -205,31 +138,7 @@ const serviceSchema = {
           priceCurrency: 'CHF',
           validFrom: priceValidFromIso,
         },
-      },
-      {
-        '@type': 'Offer',
-        name: 'E-commerce SEO Audit',
-        priceCurrency: 'CHF',
-        priceSpecification: {
-          '@type': 'PriceSpecification',
-          minPrice: '2500',
-          maxPrice: '4000',
-          priceCurrency: 'CHF',
-          validFrom: priceValidFromIso,
-        },
-      },
-      {
-        '@type': 'Offer',
-        name: 'Pre-Deploy SEO Check',
-        price: '500',
-        priceCurrency: 'CHF',
-      },
-      {
-        '@type': 'Offer',
-        name: 'E-E-A-T Audit',
-        price: '1500',
-        priceCurrency: 'CHF',
-      },
+      }
     ],
   },
 };
@@ -260,11 +169,11 @@ const schemas = [serviceSchema, breadcrumbSchema, faqSchema];
 
   <HeroSection
     eyebrow="Transparent · Fair · Nachvollziehbar"
-    headline="SEO-Preise Schweiz"
-    subheadline="Was kostet eine SEO-Agentur in der Schweiz? Bei StarkRank zahlen Sie das, was Ihr Unternehmensmassstab braucht — keine aufgeblähten Agenturstrukturen, keine undurchsichtigen Pauschalverträge."
+    headline="Preise für lokales SEO"
+    subheadline="Was kostet lokales SEO in der Schweiz? Bei StarkRank zahlen Sie, was Ihre Praxis, Kanzlei oder Ihr Unternehmen wirklich braucht — keine aufgeblähten Agenturstrukturen, keine undurchsichtigen Pauschalverträge."
   >
     <Button href="/kontakt/" variant="primary">Kostenlose Erstberatung</Button>
-    <Button href="#retainer-baender" variant="secondary">SEO-Retainer ansehen</Button>
+    <Button href="#retainer-baender" variant="secondary">Retainer ansehen</Button>
   </HeroSection>
 
   <Section bg="cream">
@@ -275,7 +184,7 @@ const schemas = [serviceSchema, breadcrumbSchema, faqSchema];
       </div>
       <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Warum unsere Preise fair sind</h2>
       <p class="mt-4 text-base font-body text-gray leading-relaxed">
-        Wir sind eine kleine Agentur mit niedrigem Overhead. Das heisst: Sie zahlen für Arbeit an Ihrem Account, nicht für repräsentative Bahnhofstrasse-Büros in Zürich oder Adressen am Genfer Paradeplatz. Gleiche Qualität, andere Kostenstruktur.
+        Wir sind eine kleine Agentur mit niedrigem Overhead. Das heisst: Sie zahlen für Arbeit an Ihrem Account, nicht für repräsentative Büros an der Zürcher Bahnhofstrasse oder am Paradeplatz. Gleiche Qualität, andere Kostenstruktur.
       </p>
       <p class="mt-4 text-base font-body text-gray leading-relaxed">
         Wir veröffentlichen SEO-Retainer und Audit-Preise, weil Preistransparenz selbst in der Schweizer Agenturlandschaft selten ist. Unser Ziel: Sie erkennen vor dem ersten Gespräch, ob ein Projekt mit uns finanziell realistisch ist.
@@ -286,8 +195,8 @@ const schemas = [serviceSchema, breadcrumbSchema, faqSchema];
   <Section bg="white" id="retainer-baender" class="scroll-mt-20">
     <SectionHeader
       label="Monatliche Betreuung"
-      title="SEO-Retainer (Kontinuierliche Optimierung)"
-      subtitle="Drei Grössen, keine aufgedrückten Zusatzpakete. Alle Preise exklusive Mehrwertsteuer."
+      title="Retainer für lokales SEO"
+      subtitle="Drei Grössen nach Anzahl Standorte, keine aufgedrückten Zusatzpakete. Alle Preise exklusive Mehrwertsteuer."
     />
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       {retainerBands.map((band) => (
@@ -300,35 +209,13 @@ const schemas = [serviceSchema, breadcrumbSchema, faqSchema];
     </div>
   </Section>
 
-  <Section bg="cream" id="site-builds" class="scroll-mt-20">
-    <SectionHeader
-      label="Festpreis-Webauftritt"
-      title="VV-Webauftritt (Vermögensverwalter-Boutique)"
-      subtitle="Drei Preis-Anker für Boutiquen ohne aktive Web-Identität — analog zum Onlineshop-Modell, kalibriert an der Seitenstruktur der 14 inhaltsstärksten Vermögensverwalter-Webauftritte mit FinancialService-Schema. Webauftritt und Retainer separat buchbar, kein Paket-Zwang. Alle Preise exklusive Mehrwertsteuer."
-    />
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      {siteBuildTiers.map((tier) => (
-        <Card>
-          <span class="text-xs font-label font-bold uppercase tracking-[0.2em] text-blue">{tier.label}</span>
-          <div class="mt-3 text-2xl font-headline font-black text-navy">{tier.price}</div>
-          <p class="mt-4 text-sm font-body text-gray leading-relaxed">{tier.description}</p>
-        </Card>
-      ))}
-    </div>
-    <div class="mt-8 max-w-3xl">
-      <p class="text-base font-body text-gray leading-relaxed">
-        Der Webauftritt ist auf FINMA-bewilligte Vermögensverwalter zugeschnitten — FIDLEG- und FINMA-RS-2025/2-konformer Compliance-Block, FinancialService- und Person-Schema mit Verweis auf die FINMA-Bewilligungsliste, revDSG-konformer Datenschutz, Schweizer Hosting auf Cloudflare. Welcher Tier zur Boutique passt, ergibt die <a href="/kontakt/" class="text-blue hover:underline">Erstberatung</a> anhand Service-Funnels, Partner-Struktur und Mehrsprachen-Bedarf. Hintergrund zur Kalibrierung im <a href="/seo-fuer-vermoegensverwalter/#sie-haben-heute-keine-eigene-web-identitaet" class="text-blue hover:underline">SEO für Vermögensverwalter-Hub</a>.
-      </p>
-    </div>
-  </Section>
-
   <Section bg="white" id="projekte">
     <SectionHeader
-      label="Einmal-Projekte"
-      title="Projekte & Audits"
+      label="Einstieg"
+      title="SEO Audit"
       subtitle="Für Unternehmen, die mit einer belastbaren Analyse starten wollen — oder einen spezifischen Prüfpunkt brauchen, bevor ein laufender Retainer Sinn macht."
     />
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="grid grid-cols-1 gap-6 max-w-3xl">
       {projectPrices.map((item) => (
         <Card>
           <h3 class="text-lg font-headline font-bold text-navy">{item.service}</h3>
