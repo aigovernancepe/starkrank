@@ -1,7 +1,6 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
-import react from '@astrojs/react';
 
 // Wrap every markdown <table> in <div class="table-scroll"> so wide tables
 // (e.g. the CHF pricing tables in blog posts and CH-DE service hubs) scroll
@@ -36,7 +35,6 @@ export default defineConfig({
   // No i18n routing since the CH-only trim (2026-12): CH-DE is the only
   // locale and is served at root. Legacy-URL redirects live in public/_redirects.
   integrations: [
-    react(),
     // Exclude the build-time lastmod manifest endpoint from the sitemap itself;
     // it is consumed + deleted by scripts/inject-sitemap-lastmod.mjs post-build.
     sitemap({ filter: (page) => !page.includes('/sitemap-lastmod.json') }),

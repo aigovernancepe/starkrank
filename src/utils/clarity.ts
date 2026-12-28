@@ -5,11 +5,8 @@
  * organic traffic is currently ~6 clicks/28d with no service, city or money page
  * ever clicked. Loading a DOM-recording script across ~120 hubs, spokes, glossary
  * and blog pages would buy nothing but INP cost, so it runs only where a replay
- * can actually change a decision: the lead-form pages and the locale homepages
+ * can actually change a decision: the lead-form page and the homepage
  * (which is where the brand traffic lands).
- *
- * LandingLayout pages are not listed here — that layout is used exclusively by
- * the free-check landings, so it embeds Clarity unconditionally.
  *
  * Note on view transitions: once loaded, Clarity keeps recording as the visitor
  * navigates on to pages outside this list. The list therefore gates *which
@@ -25,16 +22,10 @@ declare global {
 }
 
 const CLARITY_PATHS = new Set([
-  // Locale homepages
+  // Homepage (where the brand traffic lands)
   '/',
-  '/',
-  '/en/',
-  '/pe/',
-  // Contact pages (LeadForm)
+  // Contact page (LeadForm)
   '/kontakt/',
-  '/kontakt/',
-  '/en/contact/',
-  '/pe/contacto/',
 ]);
 
 /** True when the given pathname should embed the Clarity tag. */

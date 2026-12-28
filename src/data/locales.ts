@@ -1,12 +1,6 @@
+// Single locale since the CH-only trim (2026-12): the site serves the
+// Deutschschweiz in Swiss Standard German at root.
 export const localeConfig = {
-  de: {
-    label: 'Deutschland',
-    lang: 'de-DE',
-    hreflang: 'de-DE',
-    currency: 'EUR',
-    flag: 'DE',
-    dir: 'ltr',
-  },
   'ch-de': {
     label: 'Schweiz',
     lang: 'de-CH',
@@ -15,32 +9,8 @@ export const localeConfig = {
     flag: 'CH',
     dir: 'ltr',
   },
-  en: {
-    label: 'International',
-    lang: 'en-US',
-    hreflang: 'en',
-    currency: 'USD',
-    flag: 'US',
-    dir: 'ltr',
-  },
-  pe: {
-    label: 'Perú',
-    lang: 'es-PE',
-    hreflang: 'es-PE',
-    currency: 'PEN',
-    flag: 'PE',
-    dir: 'ltr',
-  },
 } as const;
 
 export type Locale = keyof typeof localeConfig;
 export const defaultLocale: Locale = 'ch-de';
 export const locales = Object.keys(localeConfig) as Locale[];
-
-/** The primary city slug used for spoke page links per locale. */
-export const defaultCity: Record<Locale, string> = {
-  en: 'basel',
-  pe: 'lima',
-  de: 'hannover',
-  'ch-de': 'basel',
-};
