@@ -107,8 +107,8 @@ Sechs Messpunkte, die wir in jedem Lokal-SEO-Mandat tracken:
 
 - **Local-Pack-Position für Top-Keywords** — Grid-basierte Rang-Kontrolle über mehrere geografische Punkte im Einzugsgebiet, nicht nur ein Stadt-Mittelpunkt
 - **GBP-Aktionen** — Anrufe direkt aus dem GBP-Profil, Routenanfragen, Website-Klicks
-- **Organische Klicks auf City-Spokes via Google Search Console** — Stadt-spezifische Landingpages und ihr Anteil am Gesamttraffic
-- **Review-Velocity** — Reviews der letzten 90 Tage; Schweizer Benchmark 1-2 pro Woche für KMU mit aktivem Local-SEO-Programm
+- **Organische Klicks auf Standortseiten via Google Search Console** — Seiten pro Standort und ihr Anteil am Gesamttraffic
+- **Review-Velocity** — neue Bewertungen der letzten 90 Tage, im Vergleich zu den direkten Mitbewerbern im Einzugsgebiet
 - **Sichtbarkeit auf local.ch und search.ch** — Position in Schweizer Tier-1-Verzeichnissen, GBP-äquivalente Aktionen dort
 - **NAP-Konsistenz-Score über alle Citations** — bytewiese identisch, UID-konsistent, Transliteration-diszipliniert
 
