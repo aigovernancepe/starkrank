@@ -41,6 +41,11 @@ const retainerBands = [
 
 const projectPrices = [
   {
+    service: 'Lokales SEO: Einzelstandort-Setup',
+    price: 'ab 2\'500 CHF einmalig',
+    scope: 'Für einen Standort: Google-Unternehmensprofil aufsetzen, Einträge in den wichtigsten Schweizer Verzeichnissen (local.ch, search.ch, moneyhouse und Handelsregister) und 90 Tage Begleitung danach.',
+  },
+  {
     service: 'SEO Audit',
     price: '1\'800 CHF / 3\'000 CHF / ab 5\'000 CHF',
     scope: 'Gestaffelt nach Site-Grösse: Standard bis 1\'000 URLs / Mittelstand 1\'000–5\'000 URLs (multi-CMS) / Enterprise 5\'000+ URLs (individueller Scope). Inklusive Crawl, manueller Expertenprüfung, AI Search Optimization Score-Bewertung über sechs Dimensionen, priorisierter Roadmap und 60-minütigem Walkthrough.',
@@ -89,7 +94,7 @@ const serviceSchema = {
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
-    name: 'Retainer für lokales SEO und SEO Audit (Schweiz)',
+    name: 'Lokales SEO: Retainer, Setup und SEO Audit (Schweiz)',
     itemListElement: [
       {
         '@type': 'Offer',
@@ -125,6 +130,17 @@ const serviceSchema = {
           priceCurrency: 'CHF',
           validFrom: priceValidFromIso,
           referenceQuantity: { '@type': 'QuantitativeValue', value: '1', unitText: 'MONTH' },
+        },
+      },
+      {
+        '@type': 'Offer',
+        name: 'Lokales SEO — Einzelstandort-Setup mit 90 Tagen Begleitung',
+        priceCurrency: 'CHF',
+        priceSpecification: {
+          '@type': 'PriceSpecification',
+          minPrice: '2500',
+          priceCurrency: 'CHF',
+          validFrom: priceValidFromIso,
         },
       },
       {
@@ -212,10 +228,10 @@ const schemas = [serviceSchema, breadcrumbSchema, faqSchema];
   <Section bg="white" id="projekte">
     <SectionHeader
       label="Einstieg"
-      title="SEO Audit"
-      subtitle="Für Unternehmen, die mit einer belastbaren Analyse starten wollen — oder einen spezifischen Prüfpunkt brauchen, bevor ein laufender Retainer Sinn macht."
+      title="Einmalige Projekte"
+      subtitle="Für einen sauberen Start an einem Standort oder eine belastbare Analyse, bevor ein laufender Retainer Sinn macht."
     />
-    <div class="grid grid-cols-1 gap-6 max-w-3xl">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       {projectPrices.map((item) => (
         <Card>
           <h3 class="text-lg font-headline font-bold text-navy">{item.service}</h3>
