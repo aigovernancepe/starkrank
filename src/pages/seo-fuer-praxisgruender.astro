@@ -9,8 +9,8 @@ import Button from '../components/ui/Button.astro';
 import LastUpdated from '../components/seo/LastUpdated.astro';
 import { getSelfLastModified } from '../utils/getLastModified';
 
-const title = 'SEO für Praxisgründer in der Schweiz — Festpreis | StarkRank';
-const description = 'Festpreis-Pakete für die ersten drei Praxisjahre: AI-Search-Startpaket, Technisches Webdesign, Komplettpaket. CHF-Pricing transparent, kein Retainer.';
+const title = 'SEO für Praxisgründer in der Schweiz | StarkRank';
+const description = 'Für neue Arzt- und Zahnarztpraxen: ab dem ersten Tag in Google Maps und in der Suche gefunden werden. Einmalige Pakete, auf Wunsch mit Website.';
 
 const datePublished = '2026-05-12';
 const dateModified = getSelfLastModified(import.meta.url).toISOString().split('T')[0];
@@ -18,27 +18,27 @@ const dateModified = getSelfLastModified(import.meta.url).toISOString().split('T
 const pricingTiers = [
   {
     sku: 'AI-Search-Startpaket',
-    price: '1\'490 CHF',
-    cadence: 'einmalig',
+    price: 'Preis auf Anfrage',
+    cadence: 'einmalig, nach Erstberatung',
     profile: 'Für Praxen mit bereits vorhandener Website. AI Search Optimization Audit, Schema-Implementation auf der bestehenden Site, Google-Unternehmensprofil-Aufsetzung, ein Strategie-Call.',
   },
   {
     sku: 'Technisches Webdesign',
-    price: '2\'990 CHF',
-    cadence: 'einmalig',
+    price: 'Preis auf Anfrage',
+    cadence: 'einmalig, nach Erstberatung',
     profile: 'Für Praxen ohne Website oder nur mit Landing-Page. Astro-basierte Website mit 6–7 Standard-Seiten, 2–3 Krankheitsbild-Seiten inklusive, AI-Search-First-Architektur, Hosting im ersten Jahr inklusive. Lieferzeit 4–6 Wochen.',
   },
   {
     sku: 'Gründer-Komplettpaket',
-    price: '3\'990 CHF',
-    cadence: 'einmalig',
-    profile: 'Beide Pakete kombiniert, Bundle-Vorteil 490 CHF. AI-Search-First von Tag 1, ohne Retrofit.',
+    price: 'Preis auf Anfrage',
+    cadence: 'einmalig, nach Erstberatung',
+    profile: 'Beide Pakete kombiniert, günstiger als einzeln gebucht. Von Anfang an für Google und KI-Suchen gebaut, ohne nachträglichen Umbau.',
   },
 ];
 
 const webdesignInclusions = [
   '6–7 Standard-Seiten Praxiswebsite: Startseite, Über uns, Leistungen-Übersicht, Kontakt, Impressum, Datenschutz',
-  '2–3 Krankheitsbild-Seiten als Initial-Library für Patienten-Suchanfragen (über die 2–3 hinaus: 300 CHF pro weitere Seite)',
+  '2–3 Krankheitsbild-Seiten als Initial-Library für Patienten-Suchanfragen (weitere Seiten auf Anfrage)',
   'AI-Search-First-Architektur: Suchmaschinenoptimierung und Schema-Markup (MedicalOrganization, Physician, MedicalCondition) sind von Tag 1 integriert',
   'Local-SEO-Anbindung: Google-Unternehmensprofil (auch bekannt als Google My Business) vollständig eingerichtet inklusive Praxis-Öffnungszeiten und Kategorisierung',
   'Mobile-First-Layout mit schnellen Ladezeiten, Core Web Vitals im grünen Bereich, Cloudflare-Pages-Hosting im ersten Jahr',
@@ -78,11 +78,11 @@ const collaborationSteps = [
 const faqs = [
   {
     q: 'Müssen wir eine komplett neue Praxis-Website bauen — oder reicht ein Update auf der bestehenden Vor-Eröffnungs-Site?',
-    a: 'Hängt vom Stack ab. Wenn bereits eine Vor-Eröffnungs-Landing-Page oder eine ältere Site steht, prüfen wir im AI-Search-Startpaket (1\'490 CHF einmalig), ob die Struktur die Anforderungen aufnehmen kann — meist reicht das. Wenn keine Site existiert oder der Stack mehr laufenden Aufwand verursacht als ein Re-Launch einsparen würde, ist das Technische Webdesign (2\'990 CHF einmalig) der wirtschaftlichere Weg. Die Entscheidung fällt nach der gratis Erstberatung, nicht vorher.',
+    a: 'Hängt vom Stack ab. Wenn bereits eine Vor-Eröffnungs-Landing-Page oder eine ältere Site steht, prüfen wir im AI-Search-Startpaket, ob die Struktur die Anforderungen aufnehmen kann — meist reicht das. Wenn keine Site existiert oder der Stack mehr laufenden Aufwand verursacht als ein Re-Launch einsparen würde, ist das Technische Webdesign der wirtschaftlichere Weg. Die Entscheidung fällt nach der gratis Erstberatung, nicht vorher.',
   },
   {
     q: 'Können Sie konkrete Texte zu unseren Krankheitsbildern und Behandlungen schreiben — oder müssen wir die selber liefern?',
-    a: 'Wir schreiben den Initial-Content. 2–3 Krankheitsbild- oder Behandlungs-Seiten sind im Webdesign-Paket inklusive, im Capsule-Format mit klarer Frage-Antwort-Struktur. Der Entwurf entsteht bei uns, der finale Text passiert immer einen ärztlichen oder zahnärztlichen Fach-Check durch die Praxis — KI nutzen wir nur als Recherche-Assistent, nicht als Texter. Die FMH-Standesordnung beziehungsweise die SSO-Standesordnung verlangt sachlich-berufsbezogene Information; generischer KI-Output erfüllt das in der Regel nicht. Weitere Seiten über die 2–3 inkludierten hinaus 300 CHF pro Stück.',
+    a: 'Wir schreiben den Initial-Content. 2–3 Krankheitsbild- oder Behandlungs-Seiten sind im Webdesign-Paket inklusive, im Capsule-Format mit klarer Frage-Antwort-Struktur. Der Entwurf entsteht bei uns, der finale Text passiert immer einen ärztlichen oder zahnärztlichen Fach-Check durch die Praxis — KI nutzen wir nur als Recherche-Assistent, nicht als Texter. Die FMH-Standesordnung beziehungsweise die SSO-Standesordnung verlangt sachlich-berufsbezogene Information; generischer KI-Output erfüllt das in der Regel nicht. Weitere Seiten über die 2–3 inkludierten hinaus auf Anfrage.',
   },
   {
     q: 'Wer behält die Kontrolle über das Google Unternehmensprofil und die Praxis-Website nach Go-Live?',
@@ -134,25 +134,19 @@ const serviceSchema = {
     {
       '@type': 'Offer',
       name: 'AI-Search-Startpaket',
-      priceCurrency: 'CHF',
-      price: '1490',
-      description: 'AI Search Optimization Audit, Schema-Implementation für bestehende Website, GBP-Aufsetzung, Strategie-Call. Einmalpreis.',
+      description: 'AI Search Optimization Audit, Schema-Implementation für bestehende Website, GBP-Aufsetzung, Strategie-Call. Einmalpreis auf Anfrage.',
       url: 'https://starkrank.com/seo-fuer-praxisgruender/',
     },
     {
       '@type': 'Offer',
       name: 'Technisches Webdesign',
-      priceCurrency: 'CHF',
-      price: '2990',
-      description: 'Astro-basierte Website-Erstellung mit AI-Search-First-Architektur, 6–7 Seiten plus 2–3 Krankheitsbild-Seiten, Hosting Jahr 1, Selbstverwaltungs-UI. Einmalpreis.',
+      description: 'Astro-basierte Website-Erstellung mit AI-Search-First-Architektur, 6–7 Seiten plus 2–3 Krankheitsbild-Seiten, Hosting Jahr 1, Selbstverwaltungs-UI. Einmalpreis auf Anfrage.',
       url: 'https://starkrank.com/seo-fuer-praxisgruender/',
     },
     {
       '@type': 'Offer',
       name: 'Gründer-Komplettpaket',
-      priceCurrency: 'CHF',
-      price: '3990',
-      description: 'Bundle aus AI-Search-Startpaket plus Technisches Webdesign. 490 CHF Bundle-Vorteil. Einmalpreis.',
+      description: 'Bundle aus AI-Search-Startpaket plus Technisches Webdesign. Einmalpreis auf Anfrage.',
       url: 'https://starkrank.com/seo-fuer-praxisgruender/',
     },
   ],
@@ -201,7 +195,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
 <BaseLayout title={title} description={description} locale="ch-de" schema={schemas}>
   <HeroSection
     headline="SEO für Praxisgründer"
-    subheadline="Drei Festpreis-Pakete für die ersten drei Praxisjahre — AI-Search-Startpaket, Technisches Webdesign, Gründer-Komplettpaket. Kein laufender Retainer, ein Briefing, klare Lieferzeit, Selbstverwaltungs-UI für den Alltag. Wenn die Praxis nach drei Jahren etabliert ist, wechselt das Modell in eine laufende Begleitung."
+    subheadline="Eine neue Praxis hat noch keine Bewertungen, keine Verzeichniseinträge und keine Geschichte bei Google. Wir sorgen dafür, dass Sie ab dem ersten Tag in Google Maps und in der Suche auftauchen."
     backgroundImage="/images/aerzte-hero.webp"
     backgroundImageAlt="Leere Sprechstunden-Empfangstheke einer modernen Schweizer Arztpraxis"
   >
@@ -241,6 +235,9 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
       <p class="mt-4 text-base font-body text-gray leading-relaxed">
         Die Logik dahinter: Eine Gründerpraxis weiss in den ersten Jahren noch nicht, was ein zusätzlicher Patient ökonomisch bedeutet, hat aber konkrete Cashflow-Sorgen über fixe monatliche Ausgaben. Ein Festpreis ist eine klare Endgrösse, planbar im Praxis-Budget. Sobald die Praxis etabliert ist und den Patientenwert kennt, ist eine laufende Begleitung der nächste sinnvolle Schritt — mit Keyword-Recherche, Ranking-Monitoring, Backlink-Aufbau und kontinuierlicher Suchmaschinenoptimierung.
       </p>
+      <p class="mt-4 text-base font-body text-gray leading-relaxed">
+        Für Praxen ohne Website bieten wir technisch optimiertes Webdesign an: schnelle Ladezeiten, strukturierte Daten für Google und KI-Suchen sowie Standort, Öffnungszeiten und Leistungen sind von Anfang an eingebaut, statt später nachgerüstet zu werden.
+      </p>
     </div>
   </Section>
 
@@ -263,7 +260,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
     <div class="max-w-3xl">
       <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Was kostet ein SEO-Paket für die Praxisgründung in der Schweiz?</h2>
       <p class="mt-4 text-base font-body text-gray leading-relaxed">
-        Drei Festpreis-Pakete plus Krankheitsbild-Add-on. Einmalpreise, kein Retainer, planbar im Praxis-Budget. Vollständige Pricing-Logik auch unter <a href="/preise/" class="text-blue hover:underline">/preise/</a>.
+        Drei Festpreis-Pakete plus Krankheitsbild-Add-on. Einmalpreise, kein Retainer, planbar im Praxis-Budget. Den Preis nennen wir nach der kostenlosen Erstberatung, sobald Umfang und Ausgangslage klar sind. Die Preise für die laufende Begleitung danach stehen unter <a href="/preise/" class="text-blue hover:underline">/preise/</a>.
       </p>
     </div>
     <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl">
@@ -278,7 +275,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
     </div>
     <div class="mt-8 max-w-4xl">
       <p class="text-sm font-body text-gray leading-relaxed">
-        <strong class="text-navy">Add-on Krankheitsbild-Seite</strong> · 300 CHF pro weitere Seite über die 2–3 inkludierten hinaus. Nur im Rahmen von Technisches Webdesign oder Gründer-Komplettpaket; Initial-Library wird während des Builds aufgebaut.
+        <strong class="text-navy">Add-on Krankheitsbild-Seite</strong> · weitere Seiten über die 2–3 inkludierten hinaus auf Anfrage. Nur im Rahmen von Technisches Webdesign oder Gründer-Komplettpaket; Initial-Library wird während des Builds aufgebaut.
       </p>
       <p class="mt-4 text-sm font-body text-gray leading-relaxed">
         <strong class="text-navy">Einmalpreis</strong> · <strong class="text-navy">keine Setup-Gebühr</strong> · <strong class="text-navy">keine monatliche Bindung</strong> · <strong class="text-navy">Hosting im ersten Jahr inklusive</strong>
@@ -340,7 +337,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
     </ul>
     <div class="mt-8 max-w-3xl">
       <p class="text-base font-body text-gray leading-relaxed">
-        Nicht enthalten sind Praxis-Fotografie (separate Empfehlung an Fotografen vor Ort), Domain-Erwerb-Kosten (gehen direkt an Sie als Praxisinhaber) und Content-Schreiben über die 2–3 Krankheitsbild-Seiten hinaus (300 CHF pro weitere Seite als Add-on).
+        Nicht enthalten sind Praxis-Fotografie (separate Empfehlung an Fotografen vor Ort), Domain-Erwerb-Kosten (gehen direkt an Sie als Praxisinhaber) und Content-Schreiben über die 2–3 Krankheitsbild-Seiten hinaus (weitere Seiten als Add-on auf Anfrage).
       </p>
     </div>
   </Section>
@@ -370,6 +367,19 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
   </Section>
 
   <Section bg="cream">
+    <div class="max-w-3xl">
+      <p class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue mb-3">Lokale Sichtbarkeit</p>
+      <h2 class="text-2xl md:text-3xl font-headline font-bold text-navy">Wie wird eine neue Praxis in Google Maps sichtbar?</h2>
+      <p class="mt-4 text-base font-body text-gray leading-relaxed">
+        Google zeigt bei Suchen wie „Hausarzt in der Nähe“ zuerst die Kartensuche. Eine neue Praxis startet dort ohne Bewertungen und ohne Verzeichniseinträge. Deshalb richten wir vor der Eröffnung das Google-Unternehmensprofil ein, tragen die Praxis einheitlich in Schweizer Verzeichnissen ein und bauen ab dem ersten Patienten einen ruhigen Bewertungsprozess auf.
+      </p>
+      <div class="mt-6">
+        <Button href="/lokale-seo-schweiz/" variant="outline">Mehr über lokales SEO</Button>
+      </div>
+    </div>
+  </Section>
+
+  <Section bg="white">
     <div class="max-w-3xl">
       <SectionHeader label="Fragen & Antworten" title="Häufig gestellte Fragen" />
       <div class="mt-8 space-y-4">

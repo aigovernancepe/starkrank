@@ -7,82 +7,114 @@ import Button from '../components/ui/Button.astro';
 import Card from '../components/ui/Card.astro';
 import CTASplit from '../components/ui/CTASplit.astro';
 
+const localLevers = [
+  {
+    title: 'Google-Unternehmensprofil',
+    body: 'Vollständig gepflegt: Kategorien, Öffnungszeiten, Leistungen, Fotos. Ohne gepflegtes Profil erscheinen Sie nicht in der Kartensuche.',
+  },
+  {
+    title: 'Schweizer Verzeichnisse',
+    body: 'local.ch, search.ch, moneyhouse und die Verzeichnisse Ihres Berufsstands, überall mit identischem Namen, identischer Adresse und Telefonnummer.',
+  },
+  {
+    title: 'Bewertungen',
+    body: 'Ein ruhiger, regelmässiger Prozess für echte Bewertungen, im Rahmen der Werberegeln Ihres Berufsstands.',
+  },
+  {
+    title: 'Website & Standortseiten',
+    body: 'Eine Seite pro Standort und Leistung, mit strukturierten Daten, die Google und KI-Suchen verstehen.',
+  },
+];
+
+// Figures from the Handzentrum Ost case study (GSC of the clinic, July 2026).
+const caseFacts = [
+  { value: '+154 %', label: 'Besuche aus der Google-Suche gegenüber dem Vorjahresmonat' },
+  { value: '19,8 → 12,9', label: 'durchschnittliche Position, bei mehr als dreimal so vielen Suchanfragen' },
+  { value: '8,3 → 6,4 %', label: 'Klickrate gefallen — warum, steht in der Fallstudie' },
+];
+
 const verticals = [
   {
     label: 'SEO für Ärzte',
     href: '/seo-fuer-aerzte/',
     description:
-      'Spezialkliniken und Facharzt-Praxen mit Selbstzahler- oder Zuweiser-Funnel — revDSG-konform, FMH-Werberecht-bewusst, mit lebender Fallstudie Handzentrum Ost.',
+      'Facharzt-Praxen und Spezialkliniken, die neue Patienten über Google gewinnen wollen, im Rahmen des FMH-Werberechts. Mit Fallstudie Handzentrum Ost.',
   },
   {
     label: 'SEO für Zahnärzte',
     href: '/seo-fuer-zahnaerzte/',
     description:
-      'Aesthetic- und Implantat-Zahnarztpraxen mit Selbstzahler-Anteil — revDSG-konform, SSO-Standesordnung-bewusst, mit anonymisierter Phase-0-Beispiel-Diagnose statt Mandats-Versprechen.',
+      'Zahnarztpraxen mit Schwerpunkt Implantologie oder Ästhetik, die in ihrer Region gefunden werden wollen, nach den Regeln der SSO-Standesordnung.',
+  },
+  {
+    label: 'SEO für Praxisgründer',
+    href: '/seo-fuer-praxisgruender/',
+    description:
+      'Ärztinnen und Ärzte, die eine eigene Praxis eröffnen und von Anfang an gefunden werden wollen.',
   },
   {
     label: 'SEO für Anwälte',
     href: '/seo-fuer-anwaelte/',
     description:
-      'Schweizer Anwaltskanzleien mit Spezialisierungs-Funnel (Wirtschaft, Familienrecht, Mediation, Erbrecht) — revDSG-konform, BGFA-Standesregeln-bewusst, mit LegalService-Schema-Strukturierung.',
+      'Kanzleien mit Schwerpunkt wie Wirtschafts-, Familien- oder Erbrecht, sichtbar für Mandanten in ihrer Region, im Rahmen der BGFA-Berufsregeln.',
   },
   {
     label: 'SEO für Notare',
     href: '/seo-fuer-notare/',
     description:
-      'Schweizer Notariate im Freien Notariat (BS, BL, GE, JU u.a.) mit Spezialisierungs-Funnel (Erbverträge, Immobilien, Gesellschaftsgründungen) — revDSG-konform, kantonal NotG- und SBN-bewusst, mit Local-Pack- und LegalService-Schema-Strukturierung.',
+      'Notariate im Freien Notariat, gefunden für Erbverträge, Immobilien und Gründungen, nach kantonalem Notariatsrecht.',
   },
   {
     label: 'SEO für Vermögensverwalter',
     href: '/seo-fuer-vermoegensverwalter/',
     description:
-      'FINMA-bewilligte unabhängige Vermögensverwalter mit Spezialisierungs-Funnel (Vorsorge 50+, Unternehmerverkauf, Expat-RSU, Generationswechsel) — FINIG-/FIDLEG-konform, VSV-Standesregeln-respektierend, FinancialService-Schema-strukturiert.',
+      'Unabhängige, FINMA-bewilligte Vermögensverwalter, sichtbar für Kundinnen und Kunden mit klarem Anlass wie Vorsorge oder Unternehmensverkauf, FIDLEG-konform.',
   },
 ];
 
 const processSteps = [
   {
     num: '01',
-    title: 'Analyse',
-    body: 'AI Search Optimization Check, Keyword-Mapping und Wettbewerbsvergleich. Wo steht Ihre Marke heute in klassischer Suche und in KI-Antworten — und was genau bremst sie?',
+    title: 'Bestandsaufnahme',
+    body: 'Wie sieht Ihr Google-Profil aus, wo stehen Sie in der Kartensuche, was sagen Verzeichnisse und KI-Antworten über Sie?',
   },
   {
     num: '02',
-    title: 'Strategie',
-    body: 'Priorisierte Roadmap mit messbaren Zielen, Budget- und Zeitrahmen. Welche Hebel bewegen in den nächsten 90 Tagen den grössten Teil des Umsatzes?',
+    title: 'Plan',
+    body: 'Eine priorisierte Liste mit dem, was in den nächsten 90 Tagen am meisten bewirkt, mit Aufwand und Preis.',
   },
   {
     num: '03',
     title: 'Umsetzung',
-    body: 'SEO, Google Ads, Content, Digital PR, Analytics — laufend im Retainer oder projektbasiert. Keine Blackbox: jede Massnahme mit nachvollziehbarem Warum.',
+    body: 'Profil, Verzeichnisse, Bewertungsprozess und Website, laufend im Retainer oder als einzelnes Projekt.',
   },
   {
     num: '04',
-    title: 'Messung & Anpassung',
-    body: 'Monatliche Daten, Quartals-Review, Pivot wo nötig. Was nicht wirkt, fliegt. Was wirkt, skaliert. Zurück zu Schritt 01 mit neuer Datenlage.',
+    title: 'Messen & anpassen',
+    body: 'Position in der Kartensuche, Anrufe und Routenanfragen aus dem Profil, Besuche aus der Google-Suche. Was nicht wirkt, ändern wir.',
   },
 ];
 
 const faqs = [
   {
-    q: 'Was bedeutet KI-Suchoptimierung für mein Unternehmen?',
-    a: 'Heute beginnt die Recherche oft nicht mehr bei Google, sondern direkt in Tools wie ChatGPT, Perplexity oder Copilot. KI-Suchoptimierung sorgt dafür, dass diese Systeme Ihre Inhalte korrekt erfassen und in ihren Antworten nennen — nicht nur, dass Sie in der klassischen Trefferliste auftauchen. Den Fortschritt halten wir in unserem proprietären AI Search Optimization Score fest.',
+    q: 'Was ist lokales SEO?',
+    a: 'Lokales SEO sorgt dafür, dass Ihre Praxis oder Kanzlei bei Suchen mit Ortsbezug erscheint, etwa «Zahnarzt Basel» oder «Notar in der Nähe». Dazu gehören das Google-Unternehmensprofil, einheitliche Einträge in Schweizer Verzeichnissen, Bewertungen und eine Website, die Google und KI-Suchen klar sagt, wer und wo Sie sind.',
   },
   {
     q: 'Mit welchen Kosten muss ich rechnen?',
-    a: 'Unsere Preise sind offen einsehbar, bevor Sie ein Gespräch buchen. Der Einstiegs-Retainer liegt bei 1\'190 CHF pro Monat, für wachstumsorientierte Firmen ab 3\'000 CHF pro Monat. Wer lieber einmalig startet, wählt ein Audit ab 1\'800 CHF — gestaffelt nach Umfang der Website. Keine Pauschalstunden, keine Überraschungen auf der Rechnung.',
+    a: 'Unsere Preise sind offen einsehbar, bevor Sie ein Gespräch buchen. Lokales SEO für eine Einzelpraxis beginnt bei 1\'190 CHF pro Monat, für mehrere Standorte bei 3\'000 CHF pro Monat. Wer lieber einmalig startet, wählt das Setup für einen Standort ab 2\'500 CHF oder ein SEO Audit ab 1\'800 CHF. Keine Pauschalstunden, keine Überraschungen.',
   },
   {
-    q: 'Wie sieht die Zusammenarbeit konkret aus?',
-    a: 'In wiederkehrenden Runden statt als Einmalprojekt. Auf eine Bestandsaufnahme folgt eine priorisierte Roadmap, dann die laufende Umsetzung über SEO, Content und Performance Media. Monatlich schauen wir auf echte Zahlen, behalten was funktioniert und verwerfen was nicht trägt. So wird jede Runde präziser als die vorige — kein Report, der in der Schublade landet.',
+    q: 'Wie schnell sehe ich Ergebnisse?',
+    a: 'Das hängt vom Ausgangspunkt ab. Bei Handzentrum Ost lagen die Besuche aus der Google-Suche nach zwei Monaten 76 Prozent über dem Vorjahresmonat, nach drei Monaten 154 Prozent. Garantien auf bestimmte Positionen geben wir nicht: Sie wären unseriös und bei regulierten Berufen ein Standesrechts-Risiko.',
   },
   {
-    q: 'Was bringt mir der kostenlose AI-Search-Check?',
-    a: 'Er gibt Ihnen kostenlos und unverbindlich einen ersten Eindruck, wo Ihre Marke in Google und in KI-Antworten steht und welcher Schritt am meisten bewegt. Das ist bewusst noch kein tiefes SEO-Audit — diese ausführliche Analyse über sechs Dimensionen ist kostenpflichtig — sondern eine Entscheidungshilfe, ob sich der nächste Schritt mit uns lohnt.',
+    q: 'Was hat KI-Suche mit lokalem SEO zu tun?',
+    a: 'ChatGPT, Perplexity und die KI-Antworten von Google stützen sich unter anderem auf Verzeichniseinträge, Bewertungen und strukturierte Daten auf Ihrer Website. Wer diese Grundlagen sauber hat, wird eher genannt. Die Fallstudie Handzentrum Ost zeigt, was das in der Praxis bewirkt und wo die Grenzen liegen.',
   },
   {
-    q: 'Passt StarkRank zu meinem Unternehmen?',
-    a: 'Wenn Sie ein Schweizer KMU, ein Dienstleister oder ein gründergeführter Fachbetrieb sind und Suche als Umsatztreiber sehen — ja. Wir betreuen von Basel aus die ganze Deutschschweiz, inklusive regulierter Berufe mit strengen Werberegeln. Wer nur einen monatlichen Ranking-Report ohne Wirkung sucht, ist bei uns hingegen falsch.',
+    q: 'Passt StarkRank zu mir?',
+    a: 'Ja, wenn Sie eine Praxis, Kanzlei oder einen Fachbetrieb in der Deutschschweiz führen und Kundschaft aus Ihrer Region gewinnen wollen. Wir arbeiten von Basel aus und kennen die Werberegeln regulierter Berufe. Für reine Onlineshops oder Firmen ohne Standort sind wir nicht die Richtigen.',
   },
   {
     q: 'Binde ich mich langfristig?',
@@ -99,7 +131,7 @@ const orgSchema = {
   alternateName: ['Datanalytico Feye'],
   url: 'https://starkrank.com',
   logo: 'https://starkrank.com/SR-Logo-standard_high-res.png',
-  description: 'Digital-Marketing-Agentur aus der Deutschschweiz mit Fokus auf KI-Suchoptimierung, technisches SEO und datengetriebene Wachstumsstrategien — aktiv in Basel, Zürich, Bern und der übrigen Deutschschweiz.',
+  description: 'Agentur für lokales SEO aus der Deutschschweiz — Sichtbarkeit in Google Maps, in der Google-Suche und in KI-Antworten für Praxen, Kanzleien und Fachbetriebe.',
   sameAs: [
     'https://www.linkedin.com/company/starkrank',
     'https://www.crunchbase.com/organization/starkrank',
@@ -145,7 +177,7 @@ const howToSchema = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
   '@id': 'https://starkrank.com/#prozess',
-  name: 'StarkRank Arbeitsweise — der iterative Marketing-Prozess',
+  name: 'StarkRank Arbeitsweise — lokales SEO in vier Schritten',
   step: processSteps.map((s) => ({
     '@type': 'HowToStep',
     position: Number(s.num),
@@ -156,21 +188,63 @@ const howToSchema = {
 ---
 
 <BaseLayout
-  title="StarkRank Schweiz — SEO & KI-Suchoptimierung für KMU"
-  description="Schweizer Digital-Marketing-Agentur für KI-Suchoptimierung, technisches SEO und datengetriebenes Wachstum — für Unternehmen in der Schweiz."
+  title="Lokales SEO Schweiz für Praxen & Kanzleien | StarkRank"
+  description="Lokales SEO für Praxen, Kanzleien und Fachbetriebe in der Deutschschweiz: gefunden werden in Google Maps, in der Suche und in KI-Antworten."
   locale="ch-de"
   schema={[orgSchema, websiteSchema, faqSchema, howToSchema]}
 >
   <HeroSection
     eyebrow="Stark in Search. Stark in Data. Stark in Growth."
-    headline="Datenbasiertes Wachstum für das **KI-Zeitalter**"
-    subheadline="StarkRank unterstützt Schweizer Unternehmen bei der Sichtbarkeit in Suchmaschinen, KI-Plattformen und bei den Menschen dahinter — von unserem Standort in Basel aus, mit Fokus auf die deutschsprachige Schweiz."
+    headline="Gefunden werden, wo Ihre **Patienten und Mandanten** suchen"
+    subheadline="Wer heute eine Praxis oder Kanzlei sucht, schaut zuerst in Google Maps, in die Google-Suche oder fragt ChatGPT. StarkRank sorgt dafür, dass Sie dort erscheinen, von Basel aus für die ganze Deutschschweiz."
   >
-    <Button href="/kontakt/" variant="primary" size="lg">Kostenloses Erstgespräch &rarr;</Button>
+    <Button href="/kontakt/" variant="primary" size="lg">Kostenlose Erstberatung &rarr;</Button>
+    <Button href="/fallstudien/handzentrum-ost/" variant="secondary" size="lg">Fallstudie ansehen</Button>
   </HeroSection>
 
-  {/* Specialised verticals — discovery surface for medical-vertical sub-spokes */}
+  {/* Local SEO levers */}
+  <Section bg="cream">
+    <SectionHeader
+      label="Lokales SEO"
+      title="Vier Hebel, die über lokale Sichtbarkeit entscheiden"
+      align="center"
+    />
+    <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {localLevers.map((l) => (
+        <div class="bg-white border border-gray-light/40 rounded-lg p-6">
+          <h3 class="text-lg font-headline font-bold text-navy">{l.title}</h3>
+          <p class="mt-3 text-sm font-body text-gray leading-relaxed">{l.body}</p>
+        </div>
+      ))}
+    </div>
+    <div class="mt-10 flex justify-center">
+      <Button href="/lokale-seo-schweiz/" variant="outline" size="lg">Mehr über lokales SEO</Button>
+    </div>
+  </Section>
+
+  {/* Case study teaser */}
   <Section bg="white">
+    <SectionHeader
+      label="Fallstudie"
+      title="Handzentrum Ost: vier Monate, belegt mit Zahlen"
+      subtitle="Eine Klinik für Handchirurgie in der Ostschweiz, gemessen in der Google Search Console der Klinik — inklusive der Zahl, die nicht gut aussieht."
+      align="center"
+    />
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      {caseFacts.map((f) => (
+        <div class="bg-cream border border-gray-light/40 rounded-lg p-6 text-center">
+          <div class="text-3xl font-headline font-black text-navy">{f.value}</div>
+          <p class="mt-3 text-sm font-body text-gray leading-relaxed">{f.label}</p>
+        </div>
+      ))}
+    </div>
+    <div class="mt-10 flex justify-center">
+      <Button href="/fallstudien/handzentrum-ost/" variant="primary" size="lg">Zur Fallstudie</Button>
+    </div>
+  </Section>
+
+  {/* Specialised verticals — discovery surface for medical-vertical sub-spokes */}
+  <Section bg="cream">
     <SectionHeader
       label="Branchen-Lösungen"
       title="Für Schweizer Berufe mit strengen Werbevorschriften"
@@ -211,11 +285,11 @@ const howToSchema = {
   </Section>
 
   {/* Iterative process section */}
-  <Section bg="cream">
+  <Section bg="white">
     <SectionHeader
       label="Wie wir arbeiten"
       title="Ein Zyklus, kein Projekt"
-      subtitle="Digitales Marketing ist kein einmaliger Relaunch. Es ist ein iterativer Prozess aus Analyse, Strategie, Umsetzung und Messung — mit Anpassungen auf Basis echter Daten."
+      subtitle="Lokale Sichtbarkeit ist kein einmaliges Projekt. Wir messen, was wirkt, und passen laufend an."
       align="center"
     />
     {/* Desktop: 4-up grid with arrow connectors */}
@@ -260,20 +334,19 @@ const howToSchema = {
   </Section>
 
   {/* Pricing-transparency callout */}
-  <Section bg="white">
+  <Section bg="cream">
     <div class="max-w-3xl mx-auto text-center">
       <span class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue">Transparente Preise</span>
       <h2 class="mt-3 text-2xl md:text-3xl font-headline font-black text-navy">Wissen, was es kostet — bevor wir reden</h2>
-      <p class="mt-4 text-base font-body text-gray leading-relaxed">Klare Retainer-Bänder ohne versteckte Stunden. Schauen Sie sich die Preisstruktur an, bevor Sie ein Erstgespräch buchen.</p>
+      <p class="mt-4 text-base font-body text-gray leading-relaxed">Klare Preise ohne versteckte Stunden. Schauen Sie sich die Preisstruktur an, bevor Sie ein Erstgespräch buchen.</p>
       <div class="mt-8 flex flex-wrap gap-4 justify-center">
-        <Button href="/preise/" variant="primary" size="lg">SEO-Preise ansehen &rarr;</Button>
-        <Button href="/lokale-seo-schweiz/" variant="outline" size="lg">Lokales SEO ansehen</Button>
+        <Button href="/preise/" variant="primary" size="lg">Preise ansehen &rarr;</Button>
       </div>
     </div>
   </Section>
 
   {/* FAQ / Capsule — top-of-funnel objection handling, feeds FAQPage schema */}
-  <Section bg="cream">
+  <Section bg="white">
     <SectionHeader
       label="Fragen & Antworten"
       title="Häufig gestellte Fragen"

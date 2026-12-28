@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/ui/Breadcrumbs.astro';
+import Section from '../../components/ui/Section.astro';
+import Card from '../../components/ui/Card.astro';
+import CTABanner from '../../components/ui/CTABanner.astro';
+import Button from '../../components/ui/Button.astro';
+
+const title = 'Fallstudien — lokales SEO in der Schweiz | StarkRank';
+const description = 'Echte Projekte, echte Zahlen: wie Schweizer Praxen und Kanzleien mit StarkRank in Google und KI-Suchen sichtbar werden.';
+
+const breadcrumbs = [
+  { label: 'Startseite', href: '/' },
+  { label: 'Fallstudien', href: '/fallstudien/' },
+];
+
+// Only cases with explicit permission to be named. Add new ones here.
+const cases = [
+  {
+    href: '/fallstudien/handzentrum-ost/',
+    sector: 'Facharzt-Klinik · Handchirurgie',
+    name: 'Handzentrum Ost',
+    summary:
+      'Besuche aus der Google-Suche plus 154 Prozent gegenüber dem Vorjahresmonat, durchschnittliche Position von 19,8 auf 12,9 — und eine KI-Messung, die zeigt, was Schema bewegt und was nicht.',
+  },
+];
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  url: 'https://starkrank.com/fallstudien/',
+  name: title,
+  inLanguage: 'de-CH',
+  hasPart: cases.map((c) => ({ '@type': 'Article', name: `Fallstudie ${c.name}`, url: `https://starkrank.com${c.href}` })),
+};
+---
+
+<BaseLayout title={title} description={description} locale="ch-de" schema={[collectionSchema]}>
+  <div class="bg-white border-b border-gray-light/30">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <Breadcrumbs items={breadcrumbs} />
+    </div>
+  </div>
+
+  <Section bg="cream">
+    <div class="max-w-3xl">
+      <span class="text-xs font-label font-semibold uppercase tracking-[0.2em] text-blue mb-3 block">Fallstudien</span>
+      <h1 class="text-4xl md:text-5xl font-headline font-black tracking-tight text-navy">Was unsere Arbeit bewirkt</h1>
+      <p class="mt-4 text-lg text-gray font-body leading-relaxed">
+        Wir zeigen Projekte nur mit Freigabe der Kunden und mit den Zahlen aus deren eigener Google Search Console. Auch das, was nicht funktioniert hat.
+      </p>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl">
+      {cases.map((c) => (
+        <Card href={c.href}>
+          <span class="text-xs font-label font-semibold uppercase tracking-[0.15em] text-blue">{c.sector}</span>
+          <h2 class="mt-2 text-xl font-headline font-bold text-navy">{c.name}</h2>
+          <p class="mt-3 text-sm font-body text-gray leading-relaxed">{c.summary}</p>
+        </Card>
+      ))}
+    </div>
+  </Section>
+
+  <CTABanner bg="navy" title="Soll Ihre Praxis die nächste Fallstudie sein?" subtitle="Kostenlose Erstberatung: Wir prüfen Ihre aktuelle Sichtbarkeit und skizzieren die nächsten Schritte.">
+    <Button href="/kontakt/" variant="primary" size="lg">Erstberatung anfragen</Button>
+  </CTABanner>
+</BaseLayout>

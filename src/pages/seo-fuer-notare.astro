@@ -9,8 +9,8 @@ import Button from '../components/ui/Button.astro';
 import LastUpdated from '../components/seo/LastUpdated.astro';
 import { getSelfLastModified } from '../utils/getLastModified';
 
-const title = 'SEO für Notare in der Schweiz — revDSG-konform | StarkRank';
-const description = 'SEO für Schweizer Notariate: revDSG-konform, kantonal NotG-bewusst, LegalService-Schema-strukturiert. Erstberatung gratis.';
+const title = 'Lokales SEO für Notariate in der Schweiz | StarkRank';
+const description = 'Lokales SEO für Notariate in der Schweiz: gefunden für Erbvertrag, Immobilienkauf und Gründung in Google Maps, in der Suche und in KI-Antworten.';
 
 const datePublished = '2026-05-21';
 const dateModified = getSelfLastModified(import.meta.url).toISOString().split('T')[0];
@@ -335,7 +335,7 @@ const schemas = [webPageSchema, serviceSchema, faqSchema, howToSchema];
 <BaseLayout title={title} description={description} locale="ch-de" schema={schemas} preloadImage="/images/notare-hero.webp">
   <HeroSection
     headline="SEO für Notare"
-    subheadline="Sie sind im Register korrekt eingetragen — und gewinnen trotzdem keine Mandate, weil Google und ChatGPT Ihre Beurkundungs-Spezialisierungen gar nicht sehen. Bei Notaren prüfen wir zuerst, was Suchmaschinen und KI-Antworten von Ihrem Notariat zeigen — UWG-konform, bevor wir Content schreiben."
+    subheadline="Wer einen Erbvertrag oder einen Immobilienkauf beurkunden lassen will, sucht in Google und Google Maps nach einem Notariat in der Nähe. Wir prüfen zuerst, was Suchmaschinen und KI-Antworten von Ihrem Notariat zeigen, und machen Ihre Schwerpunkte sichtbar, UWG-konform."
     backgroundImage="/images/notare-hero.webp"
     backgroundImageAlt="Notarin am Laptop in einem hellen Schweizer Notariats-Backoffice — Bildschirm zeigt abstraktes Diagnose-Dashboard mit aufsteigender Sichtbarkeitskurve"
   >
