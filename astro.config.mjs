@@ -33,26 +33,8 @@ export default defineConfig({
   site: 'https://starkrank.com',
   trailingSlash: 'always',
   output: 'static',
-  i18n: {
-    defaultLocale: 'de',
-    locales: ['de', 'en', 'pe', { path: 'ch-de', codes: ['ch-de'] }],
-    routing: {
-      prefixDefaultLocale: false,
-    },
-    fallback: {
-      pe: 'en',
-      'ch-de': 'de',
-    },
-  },
-  redirects: {
-    '/schweiz/': '/ch-de/',
-    '/peru/': '/pe/',
-    '/deutschland/': '/',
-    '/free-aiso-score/': '/en/aiso-score/',
-    '/audits/free-google-ads-check/': '/kostenloser-google-ads-check/',
-    '/audits/copywriting-ux-analysis/': '/kostenloser-copywriting-check/',
-    '/locations/': '/',
-  },
+  // No i18n routing since the CH-only trim (2026-12): CH-DE is the only
+  // locale and is served at root. Legacy-URL redirects live in public/_redirects.
   integrations: [
     react(),
     // Exclude the build-time lastmod manifest endpoint from the sitemap itself;

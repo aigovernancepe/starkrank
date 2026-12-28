@@ -30,7 +30,7 @@ faq:
   - question: "Welche Schweizer Verzeichnisse sind essenziell?"
     answer: "Tier 0: Google Business Profile. Tier 1: local.ch und search.ch (CH-spezifisch). Tier 2: moneyhouse, Schweizer Wirtschaftsregister, Bing Places. Tier 3: Branchen-Verzeichnisse je Vertikale (Anwaltsregister, Treuhänderkammer, Handelskammer beider Basel). Apple Business Connect nur bei Storefront — NIE für reine SAB."
   - question: "Was kostet lokale SEO in der Schweiz pro Monat?"
-    answer: "Lokale SEO läuft im Rahmen der publizierten Retainer-Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/) — Einzelunternehmen und KMU ab 1'190 CHF/Monat, Mittelstand mit Mehrstandort 3'000-5'000 CHF/Monat, Multi-Location-Enterprise ab 6'000 CHF/Monat. Einmal-Setup plus Citation-Build separat ab 2'500 CHF, je nach Standort-Anzahl."
+    answer: "Lokale SEO läuft im Rahmen der publizierten Retainer-Bänder unter [/preise/seo/](/preise/seo/) — Einzelunternehmen und KMU ab 1'190 CHF/Monat, Mittelstand mit Mehrstandort 3'000-5'000 CHF/Monat, Multi-Location-Enterprise ab 6'000 CHF/Monat. Einmal-Setup plus Citation-Build separat ab 2'500 CHF, je nach Standort-Anzahl."
   - question: "Wie unterscheidet sich Local SEO für Service-Area-Businesses?"
     answer: "SAB (mobile Dienstleister, Coaches, B2B-Berater) verbergen die Adresse im GBP-Profil und definieren Service-Areas. Apple Business Connect ist NICHT geeignet (Storefront-only); Citations laufen über Tier-1-Aggregatoren statt Walk-In-Verzeichnisse; Reviews entscheiden stärker als bei Storefronts."
   - question: "Was ist NAP-Konsistenz und warum ist sie in der Schweiz besonders kritisch?"
@@ -39,7 +39,7 @@ faq:
 
 ## Was ist lokale SEO und für wen lohnt sie sich in der Schweiz?
 
-[Lokale SEO](/ch-de/glossar/#lokale-seo) ist die Optimierung für regionale Suchanfragen wie "Treuhänder Basel", "Anwalt in der Nähe" oder "Coaching Zürich Kreis 4". Für stationäre Schweizer KMU mit Service-Area-Bezug ist sie der höchste organische Hebel — Google liefert für solche Anfragen einen separaten Local-Pack-Block oberhalb der klassischen organischen Treffer.
+[Lokale SEO](/glossar/#lokale-seo) ist die Optimierung für regionale Suchanfragen wie "Treuhänder Basel", "Anwalt in der Nähe" oder "Coaching Zürich Kreis 4". Für stationäre Schweizer KMU mit Service-Area-Bezug ist sie der höchste organische Hebel — Google liefert für solche Anfragen einen separaten Local-Pack-Block oberhalb der klassischen organischen Treffer.
 
 Die Hebel unterscheiden sich von generischem SEO. Entscheidend sind Google Business Profile-Completeness, Proximity zum Sucher, NAP-Konsistenz über die wichtigsten Schweizer Verzeichnisse, Review-Velocity (nicht Gesamtanzahl, sondern Reviews der letzten 90 Tage), Schweizer Citations und standort-spezifische Landingpages mit sauberem LocalBusiness-Schema. Service-Area-Businesses (SAB) ohne öffentliche Adresse — typisch für Coaches, B2B-Berater, mobile Handwerker — können über das GBP-SAB-Modell trotzdem im Local Pack erscheinen.
 
@@ -56,7 +56,7 @@ Plus: **Bing Places** (zweitstärkste Suchmaschine in der Schweiz, oft untersch�
 
 ## Was kostet lokale SEO in der Schweiz pro Monat?
 
-Lokale SEO läuft im Rahmen der publizierten Retainer-Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/), gestaffelt nach Mandats-Grösse:
+Lokale SEO läuft im Rahmen der publizierten Retainer-Bänder unter [/preise/seo/](/preise/seo/), gestaffelt nach Mandats-Grösse:
 
 | Mandat | Umfang | Preis |
 |--------|--------|-------|
@@ -99,7 +99,7 @@ Die Mandats-Pipeline fokussiert auf sechs Schweizer Vertikale mit hoher Local-Pa
 - **Ärzte- und Therapie-Praxen** mit Privatpraxis-Anteil — wo lokale Sichtbarkeit Patienten-Akquise treibt
 - **Mehrstandort-KMU mit 2-10 Filialen** — wo koordinierte Citation- und GBP-Pflege den Skalierungs-Hebel liefert
 
-Für reine Online-Geschäftsmodelle ohne lokalen Bezug oder für Schweizer Firmen mit nationaler Coverage-Behauptung ohne realen Standort-Bezug ist [SEO Schweiz](/ch-de/seo-agentur-schweiz/) der passendere Hebel.
+Für reine Online-Geschäftsmodelle ohne lokalen Bezug oder für Schweizer Firmen mit nationaler Coverage-Behauptung ohne realen Standort-Bezug ist [SEO Schweiz](/seo-agentur-schweiz/) der passendere Hebel.
 
 ## Wie wird der Erfolg lokaler SEO gemessen?
 

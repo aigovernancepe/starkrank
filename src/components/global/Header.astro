@@ -1,6 +1,5 @@
 ---
 import Logo from './Logo.astro';
-import LocaleSwitcher from './LocaleSwitcher.astro';
 import { mainNav, getLocalizedNavHref } from '../../data/navigation';
 import { getCurrentLocale, t } from '../../utils/i18n';
 import type { Locale } from '../../data/locales';
@@ -114,11 +113,10 @@ function localizeLabel(label: string): string {
         </a>
       )}
       {locale === 'ch-de' && (
-        <a href="/ch-de/aiso-check/" class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
+        <a href="/aiso-check/" class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
           Kostenloser AI-Search-Check
         </a>
       )}
-      <LocaleSwitcher />
       <!-- Mobile menu button -->
       <button
         id="mobile-menu-toggle"
@@ -151,7 +149,7 @@ function localizeLabel(label: string): string {
         </a>
       )}
       {locale === 'ch-de' && (
-        <a href="/ch-de/aiso-check/" class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
+        <a href="/aiso-check/" class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
           Kostenloser AI-Search-Check &rarr;
         </a>
       )}

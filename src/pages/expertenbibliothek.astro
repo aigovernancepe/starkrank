@@ -6,7 +6,6 @@ import Breadcrumbs from '../components/ui/Breadcrumbs.astro';
 import Button from '../components/ui/Button.astro';
 import Card from '../components/ui/Card.astro';
 import CTABanner from '../components/ui/CTABanner.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
 
 const title = 'Expertenbibliothek — Gründerwissen wird Content | StarkRank';
 const description = 'Fälle, konträre Thesen, Fehlschläge und Frameworks Ihres Gründers gehören in eine strukturierte Bibliothek, aus der Ihr Content-Engine täglich schöpft.';
@@ -19,17 +18,15 @@ const serviceSchema = {
   url: 'https://starkrank.com/expertenbibliothek/',
   provider: { '@type': 'Organization', name: 'StarkRank', url: 'https://starkrank.com' },
   areaServed: [
-    { '@type': 'Country', name: 'Germany' },
-    { '@type': 'Country', name: 'Austria' },
     { '@type': 'Country', name: 'Switzerland' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Expertenbibliothek Stufen',
     itemListElement: [
-      { '@type': 'Offer', name: 'Standalone', description: 'Einbranchen-Praxis, 1 Servicelinie. 2-stündiges Interview, 3 Fallstudien, kanonische Datei.', price: '2100', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'Multi-Service', description: 'Multi-Service-Kanzlei mit 3+ Servicelinien. 3-stündiges Interview, 5 Fallstudien.', price: '3400', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'Jährlicher Refresh', description: 'Jährliche Refresh-Session mit neuen Fallstudien. Im Content-Marketing-Retainer enthalten.', price: '700', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: 'Standalone', description: 'Einbranchen-Praxis, 1 Servicelinie. 2-stündiges Interview, 3 Fallstudien, kanonische Datei.', price: '2500', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'Multi-Service', description: 'Multi-Service-Kanzlei mit 3+ Servicelinien. 3-stündiges Interview, 5 Fallstudien.', price: '4000', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'Jährlicher Refresh', description: 'Jährliche Refresh-Session mit neuen Fallstudien. Im Content-Marketing-Retainer enthalten.', price: '800', priceCurrency: 'CHF' },
     ],
   },
 };
@@ -39,9 +36,9 @@ const faqItems = [
   { question: 'Für wen ist die Expertenbibliothek NICHT geeignet?', answer: 'Kunden, bei denen kein einzelner Experte die Marke trägt: Multi-Location-Franchises, Generalisten-Agenturen, E-Commerce-Shops, reine Kategorie- oder Produktmarken. Auch Kunden in frühen Phasen ohne bisherigen umsatzträchtigen Content.' },
   { question: 'Was, wenn mein Gründer wenig Zeit für ein Interview hat?', answer: 'Wir teilen das 2-3-stündige Interview auf 2 oder 3 Sessions à 45-60 Minuten auf. Wir akzeptieren auch Transkripte bestehenden Materials (Podcast-Auftritte, Konferenz-Vorträge, Schulungsvideos) als Input, was die Live-Interview-Zeit deutlich reduziert.' },
   { question: 'Arbeiten Sie mit unserem bestehenden Content-Team oder ersetzen Sie es?', answer: 'Wir arbeiten ergänzend. Die Bibliothek ist so gebaut, dass sie jedes Content-Team speist, ob intern, Ghostwriter oder unser Content-Marketing-Retainer. Das Nutzungs-Log dokumentiert, welches Material bereits geschöpft wurde, sodass Ihr Team dieselbe Fallstudie nicht versehentlich dreimal wiederverwendet.' },
-  { question: 'Wie oft muss die Expertenbibliothek aktualisiert werden?', answer: 'Monatlich zum Ergänzen neuer Fallstudien (10 Minuten). Quartalsweise zur Überprüfung der konträren Positionen (30 Minuten). Jährlich für ein vollständiges Rubrik-Re-Audit (2 Stunden, 700 € außerhalb des Retainers).' },
+  { question: 'Wie oft muss die Expertenbibliothek aktualisiert werden?', answer: 'Monatlich zum Ergänzen neuer Fallstudien (10 Minuten). Quartalsweise zur Überprüfung der konträren Positionen (30 Minuten). Jährlich für ein vollständiges Rubrik-Re-Audit (2 Stunden, 800 CHF ausserhalb des Retainers).' },
   { question: 'Kann die Expertenbibliothek von bereits lizenzierten KI-Schreibwerkzeugen verwendet werden?', answer: 'Ja. Die Bibliothek ist eine strukturierte Markdown-Datei, daher kann jedes Content-Werkzeug, das Markdown-Kontext akzeptiert (Claude, ChatGPT, Jasper, Writer, eigene Prompting-Pipelines), sie laden. Wir liefern eine kurze Prompt-Vorlage zum Einspeisen von Bibliothek-Sektionen in Generierungs-Workflows.' },
-  { question: 'Was passiert, wenn unser Gründer ausscheidet oder die Rolle wechselt?', answer: 'Die Bibliothek ist das Asset; das Ausscheiden Ihres Gründers löscht sie nicht. Bisherige Fallstudien, Frameworks und konträre Positionen bleiben nutzbar (mit gemäß den ursprünglichen Einwilligungen erhaltener Attribution), solange sie korrekt sind.' },
+  { question: 'Was passiert, wenn unser Gründer ausscheidet oder die Rolle wechselt?', answer: 'Die Bibliothek ist das Asset; das Ausscheiden Ihres Gründers löscht sie nicht. Bisherige Fallstudien, Frameworks und konträre Positionen bleiben nutzbar (mit gemäss den ursprünglichen Einwilligungen erhaltener Attribution), solange sie korrekt sind.' },
 ];
 
 const faqSchema = {
@@ -62,7 +59,7 @@ const breadcrumbs = [
 ];
 
 const sections = [
-  { num: 1, name: 'Kernexpertise & Qualifikationen', what: 'Jahre im Feld, Nischenkante, was der Experte besser weiß als 95% der Peers' },
+  { num: 1, name: 'Kernexpertise & Qualifikationen', what: 'Jahre im Feld, Nischenkante, was der Experte besser weiss als 95% der Peers' },
   { num: 2, name: 'Konträre Überzeugungen', what: '2-4 Positionen, denen die meisten Peers widersprechen, plus Evidenz dahinter' },
   { num: 3, name: 'Fallstudien', what: '3-5 konkrete Projekte mit Vorher/Nachher, Wendepunkt-Entscheidungen, Ergebniszahlen, gezogenen Lehren' },
   { num: 4, name: 'Testimonials & direkte Zitate', what: 'Wörtliche Kundenzitate mit Quelle, bestes je erhaltenes Feedback, häufigstes Dankeschön' },
@@ -85,18 +82,18 @@ const processSteps = [
 
 const relatedLinks = [
   { title: 'Experteninterview', href: '/experteninterview/' },
-  { title: 'Content-Marketing', href: '/content-marketing-hannover/' },
+  { title: 'Content-Marketing', href: '/content-marketing-basel/' },
   { title: 'E-E-A-T-Audit', href: '/eeat-audit/' },
-  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-hannover/' },
+  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-basel/' },
   { title: 'Kostenloser AI-Search-Check', href: '/aiso-check/' },
 ];
 import { getSelfLastModified } from '../utils/getLastModified';
 const lastModified = getSelfLastModified(import.meta.url);
 const lastModifiedIso = lastModified.toISOString().split('T')[0];
-const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'numeric', month: 'long' });
+const lastModifiedLabel = lastModified.toLocaleDateString('de-CH', { year: 'numeric', month: 'long' });
 ---
 
-<BaseLayout title={title} description={description} locale="de" schema={schemas} hreflangAlternates={landingHreflangPairs['expertenbibliothek']}>
+<BaseLayout title={title} description={description} locale="ch-de" schema={schemas}>
 
   <!-- Hero -->
   <Section bg="cream">
@@ -119,7 +116,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
 
     <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-body text-gray">
       <span>Zuletzt aktualisiert: <time datetime={lastModifiedIso}>{lastModifiedLabel}</time></span>
-      <span>Von <a href="/about/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
+      <span>Von <a href="/ueber-uns/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
     </div>
   </Section>
 
@@ -134,7 +131,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               Warum gehört Gründerwissen in eine strukturierte Bibliothek?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>Ihr Gründer weiß Dinge, die niemand sonst in Ihrem Team weiß, die niemand in Ihrer Branche dokumentiert und die kein KI-Modell aus Trainingsdaten ableiten kann: Fallzahlen aus 15 Jahren Praxis, die konträre Position, die Kundenmeetings entscheidet, der Fehlschlag, der jeden folgenden Auftrag geprägt hat.</p>
+              <p>Ihr Gründer weiss Dinge, die niemand sonst in Ihrem Team weiss, die niemand in Ihrer Branche dokumentiert und die kein KI-Modell aus Trainingsdaten ableiten kann: Fallzahlen aus 15 Jahren Praxis, die konträre Position, die Kundenmeetings entscheidet, der Fehlschlag, der jeden folgenden Auftrag geprägt hat.</p>
               <p>Ohne Bibliothek bleibt dieses Wissen im Kopf. Die Bibliothek macht aus Ein-Personen-Expertise ein Team-Asset.</p>
             </div>
           </div>
@@ -173,7 +170,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               Wie unterscheidet sich die Expertenbibliothek von einem Blog oder einer Über-uns-Seite?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>Eine Über-uns-Seite behauptet Expertise; ein Blog veröffentlicht sie Artikel für Artikel. Die Bibliothek ist das Rohmaterial darunter. Sie ist nicht kundenseitig, nicht für SEO strukturiert und kein Fließtext: sie ist eine strukturierte Wissens-Datei mit 10 Sektionen, einem Nutzungs-Log, das dokumentiert, welcher Content bereits daraus geschöpft hat, und Querverweisen zu themenspezifischen Interviews.</p>
+              <p>Eine Über-uns-Seite behauptet Expertise; ein Blog veröffentlicht sie Artikel für Artikel. Die Bibliothek ist das Rohmaterial darunter. Sie ist nicht kundenseitig, nicht für SEO strukturiert und kein Fliesstext: sie ist eine strukturierte Wissens-Datei mit 10 Sektionen, einem Nutzungs-Log, das dokumentiert, welcher Content bereits daraus geschöpft hat, und Querverweisen zu themenspezifischen Interviews.</p>
             </div>
           </div>
 
@@ -210,7 +207,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Querverweis-Index</strong> — Verweise auf bestehende themenspezifische Interview-Dateien für Deep-Dive-Material</span></li>
               <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Attributions-Entscheidungen</strong> — Einwilligung pro Zitat und pro Fallstudie (namentlich, anonymisiert oder nur intern)</span></li>
               <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Nutzungs-Log</strong> — leere Tabelle, die über die Zeit gefüllt wird, sobald Content-Briefs aus der Expertenbibliothek schöpfen</span></li>
-              <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Jährlicher Refresh</strong> — optionale 700-€-Jahres-Session zum Ergänzen neuer Fälle, Aktualisieren der konträren Positionen und Auffrischen der aktuellen Sicht</span></li>
+              <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Jährlicher Refresh</strong> — optionale 800-CHF-Jahres-Session zum Ergänzen neuer Fälle, Aktualisieren der konträren Positionen und Auffrischen der aktuellen Sicht</span></li>
             </ul>
           </div>
 
@@ -266,9 +263,9 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> 3 Fallstudien erfasst</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Compliance-Abgleich</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Kanonische Datei</li>
-          <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Jährlicher Refresh: 700 € Add-on</li>
+          <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Jährlicher Refresh: 800 CHF Add-on</li>
         </ul>
-        <p class="text-2xl font-headline font-black text-navy mb-4">2.100 €</p>
+        <p class="text-2xl font-headline font-black text-navy mb-4">2'500 CHF</p>
         <Button href="/kontakt/" variant="primary" size="md">Standalone buchen</Button>
       </div>
 
@@ -280,9 +277,9 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> 5 Fallstudien erfasst</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Compliance-Abgleich</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Kanonische Datei</li>
-          <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Jährlicher Refresh: 700 € Add-on</li>
+          <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Jährlicher Refresh: 800 CHF Add-on</li>
         </ul>
-        <p class="text-2xl font-headline font-black text-navy mb-4">3.400 €</p>
+        <p class="text-2xl font-headline font-black text-navy mb-4">4'000 CHF</p>
         <Button href="/kontakt/" variant="primary" size="md">Multi-Service buchen</Button>
       </div>
 
@@ -339,8 +336,8 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
   </Section>
 
   <!-- CTA -->
-  <CTABanner bg="navy" title="Bereit, Gründerwissen in ein Team-Asset zu verwandeln?" subtitle="Jede gründergeführte Praxis hat mehr Expertise als Content. Die Expertenbibliothek erfasst sie einmal in einer strukturierten Datei, aus der Ihr Content-Team bei jedem Brief schöpft. 2.100 € Standalone, 3.400 € Multi-Service, im Content-Marketing-Retainer enthalten.">
+  <CTABanner bg="navy" title="Bereit, Gründerwissen in ein Team-Asset zu verwandeln?" subtitle="Jede gründergeführte Praxis hat mehr Expertise als Content. Die Expertenbibliothek erfasst sie einmal in einer strukturierten Datei, aus der Ihr Content-Team bei jedem Brief schöpft. 2'500 CHF Standalone, 4'000 CHF Multi-Service, im Content-Marketing-Retainer enthalten.">
     <Button href="/kontakt/" variant="primary" size="lg">Expertenbibliothek buchen</Button>
-    <Button href="/content-marketing-hannover/" variant="secondary" size="lg">Content-Retainer anfragen</Button>
+    <Button href="/content-marketing-basel/" variant="secondary" size="lg">Content-Retainer anfragen</Button>
   </CTABanner>
 </BaseLayout>

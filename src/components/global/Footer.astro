@@ -39,15 +39,10 @@ const auditKeys: Record<string, string> = {
 };
 
 const cityHubs = {
-  de: [
-    { label: 'Bremen', href: '/agentur-bremen/' },
-    { label: 'Hamburg', href: '/agentur-hamburg/' },
-    { label: 'Hannover', href: '/agentur-hannover/' },
-  ],
   ch: [
-    { label: 'Basel', href: '/ch-de/agentur-basel/' },
-    { label: 'Bern', href: '/ch-de/agentur-bern/' },
-    { label: 'Zürich', href: '/ch-de/agentur-zuerich/' },
+    { label: 'Basel', href: '/agentur-basel/' },
+    { label: 'Bern', href: '/agentur-bern/' },
+    { label: 'Zürich', href: '/agentur-zuerich/' },
   ],
 };
 ---
@@ -104,7 +99,7 @@ const cityHubs = {
           ))}
           {(locale === 'de' || locale === 'ch-de') && (
             <li>
-              <a href={locale === 'ch-de' ? '/ch-de/glossar/' : '/glossar/'} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
+              <a href={locale === 'ch-de' ? '/glossar/' : '/glossar/'} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
                 {t('nav.glossary', locale)}
               </a>
             </li>
@@ -134,15 +129,6 @@ const cityHubs = {
         {t('footer.locations', locale)}
       </h2>
       <div class="space-y-2">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-body text-gray-light">
-          <span class="font-semibold text-cream/80 mr-2">{t('footer.locations.de', locale)}:</span>
-          {cityHubs.de.map((city, idx) => (
-            <>
-              {idx > 0 && <span aria-hidden="true" class="text-gray/50">·</span>}
-              <a href={city.href} class="hover:text-cream transition-colors">{city.label}</a>
-            </>
-          ))}
-        </div>
         <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-body text-gray-light">
           <span class="font-semibold text-cream/80 mr-2">{t('footer.locations.ch', locale)}:</span>
           {cityHubs.ch.map((city, idx) => (

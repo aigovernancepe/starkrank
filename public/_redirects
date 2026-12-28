@@ -1,215 +1,116 @@
-# Phase 2b URL flip (2026-04-23): DE is now served at root,
-# EN moved to /en/*, CH-DE unchanged at /ch-de/*.
-# Order matters — CF Pages applies the first matching rule.
+# CH-only trim (2026-12-28): the site serves Deutschschweiz only.
+# CH-DE moved from /ch-de/* to root; DE, EN and PE locales were removed.
+#
+# Policy: 301 only where a genuine CH equivalent exists. Everything else from
+# the retired locales returns 404 on purpose — a blanket redirect to the home
+# page is treated by Google as a soft-404 and helps no one.
+#
+# Order matters — Cloudflare Pages applies the first matching rule, so every
+# specific /ch-de/ alias sits ABOVE the /ch-de/* catch-all to avoid 2-hop chains.
 
-# ─── Phase 2c (2026-04-23): Content-Produkte slug migration ────────
-# Expertenbibliothek + Experteninterview promoted from English-flavoured
-# slugs to flat DE/CH-DE slugs with zero wrapper path.
+# ─── Legacy CH-DE aliases (single hop to the new root URL) ─────────
+/ch-de/sme-expertise-library/        /expertenbibliothek/                        301
+/ch-de/expert-interview/             /experteninterview/                         301
+/ch-de/seo-schweiz/                  /seo-agentur-schweiz/                       301
+/ch-de/schnellcheck/                 /preise/seo/                                301
+/ch-de/digitale-pr-basel/            /services/seo-audit-schweiz/                301
+/ch-de/reaktive-pressearbeit-basel/  /services/seo-audit-schweiz/                301
+/ch-de/services/linkaufbau-schweiz/  /services/seo-audit-schweiz/                301
+/ch-de/linkaufbau-basel/             /services/seo-audit-schweiz/                301
+/ch-de/zielgruppenanalyse-basel/     /services/                                  301
+/ch-de/sea-agentur/                  /services/#performance-media                302
+/ch-de/llmo-agentur/                 /services/#search-ai-intelligence           302
+
+# Same aliases at root (old DE-root paths that now have a CH page)
 /sme-expertise-library/              /expertenbibliothek/                        301
 /expert-interview/                   /experteninterview/                         301
-/ch-de/sme-expertise-library/        /ch-de/expertenbibliothek/                  301
-/ch-de/expert-interview/             /ch-de/experteninterview/                   301
-
-# ─── Phase 3a (2026-04-23): positioning-alias redirects ────────────
-# Low-volume but high-intent terms that map to existing hub sections.
-# 302 (temporary) because these may be promoted to dedicated pages in
-# a later phase — keeps that option open without un-baking 301s from caches.
-#   - "SEA-Agentur" (CH 170/mo) = Search Engine Advertising = Google Ads
-#   - "LLMO-Agentur" (CH 30/mo, rising) = Large Language Model Optimization = KI-Suche
+/seo-schweiz/                        /seo-agentur-schweiz/                       301
+/schnellcheck/                       /preise/seo/                                301
+/digitale-pr-basel/                  /services/seo-audit-schweiz/                301
+/reaktive-pressearbeit-basel/        /services/seo-audit-schweiz/                301
+/services/linkaufbau-schweiz/        /services/seo-audit-schweiz/                301
+/linkaufbau-basel/                   /services/seo-audit-schweiz/                301
+/zielgruppenanalyse-basel/           /services/                                  301
 /sea-agentur/                        /services/#performance-media                302
-/ch-de/sea-agentur/                  /ch-de/services/#performance-media          302
 /llmo-agentur/                       /services/#search-ai-intelligence           302
-/ch-de/llmo-agentur/                 /ch-de/services/#search-ai-intelligence     302
 
-# ─── Phase 3b (2026-04-24): CH country-hub consolidation ──────────
-# seo-schweiz (CH 260/mo) rolled into seo-agentur-schweiz (CH 720/mo) —
-# same intent cluster, one canonical page to concentrate authority.
-/ch-de/seo-schweiz/                  /ch-de/seo-agentur-schweiz/                 301
+# ─── CH-DE moved to root ───────────────────────────────────────────
+/ch-de                               /                                           301
+/ch-de/*                             /:splat                                     301
+/schweiz/                            /                                           301
 
-# ─── Content-review Batch 1 (2026-04-24): retire US YMYL vertical pages ──────
-# Five Florida-statute-citing US-vertical pages (dentists, law firms, med spas,
-# home services, auto services) survived the Phase 1 DACH pivot as stranded
-# content. Retired 2026-04-24 per retroactive-content-review G1 finding.
-# Redirect to /en/services/ hub to consolidate any residual inbound traffic —
-# these pages have thin search presence so loss is negligible, but avoid 404.
-# Must sit ABOVE the generic /services/:slug/ rule further down or that rule
-# would win and land on a now-nonexistent page.
-/en/services/seo-for-dentists/       /en/services/                               301
-/en/services/seo-for-law-firms/      /en/services/                               301
-/en/services/seo-for-med-spas/       /en/services/                               301
-/en/services/seo-for-home-services/  /en/services/                               301
-/en/services/seo-for-auto-services/  /en/services/                               301
+# ─── Retired locale homes → CH home ────────────────────────────────
+# The brand SERP was held by /en/; the CH home is the brand's only home now.
+/en/                                 /                                           301
+/en                                  /                                           301
+/pe/                                 /                                           301
+/pe                                  /                                           301
+/de/                                 /                                           301
+/deutschland/                        /                                           301
+/peru/                               /                                           301
+/locations/                          /                                           301
 
-# Bare-prefix variants — prevent 2-hop chains via the /services/:slug/ catch-all.
-# Without these, /services/seo-for-dentists/ would hit the catch-all → /en/services/seo-for-dentists/ (hop 1) → /en/services/ (hop 2).
-# Explicit single-hop rules here win before the catch-all fires.
-/services/seo-for-dentists/          /en/services/                               301
-/services/seo-for-law-firms/         /en/services/                               301
-/services/seo-for-med-spas/          /en/services/                               301
-/services/seo-for-home-services/     /en/services/                               301
-/services/seo-for-auto-services/     /en/services/                               301
-
-# ─── Old /de/ paths → root (new DE home) ──────────────────────────
-# Blog tree stays at /de/blog/* (intentional — do not redirect).
-/de/ueber-uns/                       /ueber-uns/                                 301
-/de/kontakt/                         /kontakt/                                   301
-/de/impressum/                       /impressum/                                 301
-/de/datenschutz/                     /datenschutz/                               301
-/de/aiso-check/                      /aiso-check/                                301
-/de/schnellcheck/                    /preise/seo/                                301
-/de/ecommerce-seo-audit/             /ecommerce-seo-audit/                       301
-/de/eeat-audit/                      /eeat-audit/                                301
-/de/pre-deploy-seo-check/            /pre-deploy-seo-check/                      301
-/de/expert-interview/                /expert-interview/                          301
-/de/sme-expertise-library/           /sme-expertise-library/                     301
-/de/kostenloser-google-ads-check/    /kostenloser-google-ads-check/              301
-/de/kostenloser-copywriting-check/   /kostenloser-copywriting-check/             301
+# ─── Retired DE service hubs with a CH counterpart ─────────────────
+/services/webdesign-agentur/         /services/webdesign-schweiz/                301
+/services/webagentur-deutschland/    /services/webagentur-schweiz/               301
+/services/seo-audit-agentur/         /services/seo-audit-schweiz/                301
+/services/google-ads-betreuung/      /services/google-ads-schweiz/               301
+/services/local-seo-agentur/         /services/lokale-seo-schweiz/               301
+/services/ai-seo/                    /services/ai-seo-schweiz/                   301
 /de/services/                        /services/                                  301
 
-# DE city spokes (e.g. /de/ki-suchoptimierung-hannover/) → root
-/de/ki-suchoptimierung-hannover/     /ki-suchoptimierung-hannover/               301
-/de/seo-audit-hannover/              /seo-audit-hannover/                        301
-/de/lokale-seo-beratung-hannover/    /lokale-seo-beratung-hannover/              301
-/de/google-ads-hannover/             /google-ads-hannover/                       301
-/de/google-ads-audit-hannover/       /google-ads-audit-hannover/                 301
-/de/linkaufbau-hannover/             /linkaufbau-hannover/                       301
-/de/content-marketing-hannover/      /content-marketing-hannover/                301
-/de/seo-texterstellung-hannover/     /seo-texterstellung-hannover/               301
-/de/text-audit-hannover/             /text-audit-hannover/                       301
-/de/zielgruppenanalyse-hannover/     /zielgruppenanalyse-hannover/               301
-/de/webdesign-hannover/              /webdesign-hannover/                        301
-/de/analytics-beratung-hannover/     /analytics-beratung-hannover/               301
-/de/paid-social-hannover/            /paid-social-hannover/                      301
+# Legacy EN-slug service URLs at root
+/services/technical-web-design/      /services/webdesign-schweiz/                301
+/services/performance-web-development/ /services/webagentur-schweiz/             301
+/services/technical-seo-audit/       /services/seo-audit-schweiz/                301
+/services/google-ads-management/     /services/google-ads-schweiz/               301
+/services/local-seo-consulting/      /services/lokale-seo-schweiz/               301
+/services/ai-search-optimization/    /services/ai-seo-schweiz/                   301
+/services/ai-search-optimization     /services/ai-seo-schweiz/                   301
 
-# DE city spokes — Hamburg
-/de/ki-suchoptimierung-hamburg/      /ki-suchoptimierung-hamburg/                301
-/de/seo-audit-hamburg/               /seo-audit-hamburg/                         301
-/de/lokale-seo-beratung-hamburg/     /lokale-seo-beratung-hamburg/               301
-/de/google-ads-hamburg/              /google-ads-hamburg/                        301
-/de/google-ads-audit-hamburg/        /google-ads-audit-hamburg/                  301
-/de/paid-social-hamburg/             /paid-social-hamburg/                       301
-/de/linkaufbau-hamburg/              /linkaufbau-hamburg/                        301
-/de/content-marketing-hamburg/       /content-marketing-hamburg/                 301
-/de/seo-texterstellung-hamburg/      /seo-texterstellung-hamburg/                301
-/de/text-audit-hamburg/              /text-audit-hamburg/                        301
-/de/zielgruppenanalyse-hamburg/      /zielgruppenanalyse-hamburg/                301
-/de/webdesign-hamburg/               /webdesign-hamburg/                         301
-/de/analytics-beratung-hamburg/      /analytics-beratung-hamburg/                301
+# ─── Retired EN services with a CH counterpart ─────────────────────
+/en/services/technical-web-design/        /services/webdesign-schweiz/           301
+/en/services/performance-web-development/ /services/webagentur-schweiz/          301
+/en/services/technical-seo-audit/         /services/seo-audit-schweiz/           301
+/en/services/google-ads-management/       /services/google-ads-schweiz/          301
+/en/services/google-ads-audit/            /services/google-ads-audit/            301
+/en/services/local-seo-consulting/        /services/lokale-seo-schweiz/          301
+/en/services/ai-search-optimization/      /services/ai-seo-schweiz/              301
+/en/services/eeat-audit/                  /eeat-audit/                           301
+/en/services/ecommerce-seo-audit/         /ecommerce-seo-audit/                  301
+/en/aiso-score/                           /aiso-check/                           301
+/aiso-score/                              /aiso-check/                           301
+/free-aiso-score/                         /aiso-check/                           301
+/en/free-google-ads-audit/                /kostenloser-google-ads-check/         301
+/free-google-ads-audit/                   /kostenloser-google-ads-check/         301
+/audits/free-google-ads-check/            /kostenloser-google-ads-check/         301
+/en/free-copywriting-audit/               /kostenloser-copywriting-check/        301
+/free-copywriting-audit/                  /kostenloser-copywriting-check/        301
+/audits/copywriting-ux-analysis/          /kostenloser-copywriting-check/        301
 
-# DE city spokes — Bremen
-/de/webagentur-bremen/               /webagentur-bremen/                         301
-/de/webdesign-bremen/                /webdesign-bremen/                          301
-/de/lokale-seo-beratung-bremen/      /lokale-seo-beratung-bremen/                301
-/de/google-ads-bremen/               /google-ads-bremen/                         301
+# Legacy EN utility slugs at root
+/about/                              /ueber-uns/                                 301
+/contact/                            /kontakt/                                   301
+/imprint/                            /impressum/                                 301
+/privacy/                            /datenschutz/                               301
+/en/about/                           /ueber-uns/                                 301
+/en/contact/                         /kontakt/                                   301
+/en/imprint/                         /impressum/                                 301
+/en/privacy/                         /datenschutz/                               301
 
-# DE Webagentur backfill (slug change webentwicklung → webagentur, see project_status_2026-04-25_phase_3c_part_2b)
-/de/webagentur-hannover/             /webagentur-hannover/                       301
-/de/webagentur-hamburg/              /webagentur-hamburg/                        301
-
-# DE hub landing bare
-/de/                                 /                                           301
-
-# ─── Old EN root paths → /en/* ────────────────────────────────────
-/about/                              /en/about/                                  301
-/contact/                            /en/contact/                                301
-/imprint/                            /en/imprint/                                301
-/privacy/                            /en/privacy/                                301
-/aiso-score/                         /en/aiso-score/                             301
-/find-your-service/                  /en/find-your-service/                      301
-/free-google-ads-audit/              /en/free-google-ads-audit/                  301
-/free-copywriting-audit/             /en/free-copywriting-audit/                 301
-/blog/                               /en/blog/                                   301
-# German articles live under /de/blog/ — these MUST sit above the /blog/*
-# wildcard, which would otherwise send them to a non-existent /en/blog/ path.
-/blog/seo-kosten/                    /de/blog/seo-kosten/                        301
-/blog/seo-vs-google-ads-de/          /de/blog/seo-vs-google-ads-de/              301
-/blog/seo-agentur-auswaehlen/        /de/blog/seo-agentur-auswaehlen/            301
-/blog/b2b-ki-sichtbarkeit/           /de/blog/b2b-ki-sichtbarkeit/               301
-/blog/google-ai-overviews/           /de/blog/google-ai-overviews/               301
-/blog/generative-engine-optimization/ /de/blog/generative-engine-optimization/   301
-/blog/*                              /en/blog/:splat                             301
-
-# Specific /services/* rewrites MUST sit above the /services/* wildcard
-# or CF Pages matches the wildcard first and 404s at a non-existent page.
-
-# Pruned services (Phase 2a catalog prune) — retarget to replacement services
-/services/digital-pr-strategy/       /en/services/authority-link-building/       301
-/services/reactive-pr/               /en/services/authority-link-building/       301
-/services/performance-ads-management/ /en/services/google-ads-management/        301
-/services/performance-web-development/ /en/services/technical-web-design/        301
-/services/roi-reporting-transparency/ /en/services/google-analytics-consultancy/ 301
-
-# PR retirement (2026-04-25) — DE/CH-DE PR city URLs that the link-building spokes
-# previously linked to. Pages were never built; redirect to the city link-building
-# spoke (closest topical match — both PR and link building drove backlinks).
-/digitale-pr-hamburg/                /linkaufbau-hamburg/                        301
-/reaktive-pressearbeit-hamburg/      /linkaufbau-hamburg/                        301
-/de/digitale-pr-hamburg/             /linkaufbau-hamburg/                        301
-/de/reaktive-pressearbeit-hamburg/   /linkaufbau-hamburg/                        301
-/digitale-pr-hannover/               /linkaufbau-hannover/                       301
-/reaktive-pressearbeit-hannover/     /linkaufbau-hannover/                       301
-/de/digitale-pr-hannover/            /linkaufbau-hannover/                       301
-/de/reaktive-pressearbeit-hannover/  /linkaufbau-hannover/                       301
-/ch-de/digitale-pr-basel/            /ch-de/services/seo-audit-schweiz/          301
-/ch-de/reaktive-pressearbeit-basel/  /ch-de/services/seo-audit-schweiz/          301
-
-# Phase 3c Part 1 (2026-04-24): 12 DE service hubs now serve at /services/<slug>/.
-# The old catch-all /services/:slug/ → /en/services/:slug/ from Phase 2b has been
-# removed — it hijacked the new DE hubs. AI Search Optimization now HAS a DE hub
-# at /services/ai-seo/ (buyer head term, DataForSEO 2026-06-19) — its old slug
-# redirects there, matching the Phase-3d keyword-URL pattern below. multi-location-seo
-# still has no DE hub, so its rule reaches the EN bespoke page.
-/services/ai-search-optimization/    /services/ai-seo/                            301
-/services/ai-search-optimization     /services/ai-seo/                            301
-/services/multi-location-seo/        /en/services/multi-location-seo/            301
-/services/multi-location-seo         /en/services/multi-location-seo/            301
-
-# ─── Phase 3d (2026-04-26): DE service hub keyword-URL migration ──
-# Bare/internal slugs replaced with buyer-qualified keyword slugs based on
-# DataForSEO + per-locale SERP intent verification. See feedback_serp_intent_locale_verification
-# memory + clients/starkrank/research/2026-04-26-de-* files.
-# Each redirect lands on the same hub content at its new URL. CH-DE side
-# is greenfield (no /ch-de/services/<old-slug>/ URLs ever shipped to prod).
-/services/technical-web-design/      /services/webdesign-agentur/                301
-/services/technical-seo-audit/       /services/seo-audit-agentur/                301
-/services/google-ads-management/     /services/google-ads-betreuung/             301
-/services/local-seo-consulting/      /services/local-seo-agentur/                301
-/services/authority-link-building/   /services/linkaufbau-agentur/               301
-
-# ─── Pre-Phase-2b legacy redirects (kept + updated) ───────────────
-/schweiz/                            /ch-de/                                     301
-/deutschland/                        /                                           301
-/locations/                          /                                           301
-/free-aiso-score/                    /en/aiso-score/                             301
-/audits/free-google-ads-check/       /kostenloser-google-ads-check/              301
-/audits/copywriting-ux-analysis/     /kostenloser-copywriting-check/             301
-
-# ─── Stream B mechanical (2026-04-28): 4 strategic prunes + 2 orphan CH-DE basel spokes ──
-# Schnellcheck retired in favour of /preise/seo/ pricing transparency (Decision 1
-# matrix preserved as internal sales-prep tool, not public route).
-/schnellcheck/                       /preise/seo/                                301
-/ch-de/schnellcheck/                 /ch-de/preise/seo/                          301
-# EN audience-persona-mapping folded into EN content-marketing (Decision 2).
-/en/services/audience-persona-mapping/ /en/services/content-marketing/           301
-# CH-DE Authority hub retired; methodology integrates into seo-audit-schweiz +
-# aiso-check + preise/seo (Decision 3). seo-audit-schweiz is the canonical target.
-/ch-de/services/linkaufbau-schweiz/  /ch-de/services/seo-audit-schweiz/          301
-# CH-DE basel orphan spokes pulled forward from the 26-prune mechanical batch
-# (parents deleted above; spokes would otherwise render orphaned).
-/ch-de/linkaufbau-basel/             /ch-de/services/seo-audit-schweiz/          301
-/ch-de/zielgruppenanalyse-basel/     /ch-de/services/                            301
-
-# Stream B P1 slug rename B.1 (2026-04-28): DE content-marketing service hub
-# moved from canonical English slug to buyer-qualified keyword URL
-# (per feedback_serp_intent_locale_verification + Phase 3d pattern).
-/services/content-marketing/         /services/content-marketing-agentur/        301
-
-# Stream B P1 slug rename B.2 (2026-04-28): DE audience-persona-mapping service
-# hub moved from EN-canonical slug (0/mo) to Zielgruppenanalyse (1'600/mo DE).
-/services/audience-persona-mapping/  /services/zielgruppenanalyse/               301
-
-# Retired US markets (/miami/*, /fort-lauderdale/*) return 404 via
-# src/pages/404.astro — Cloudflare Pages does not support 410 in _redirects,
-# so we rely on the Astro-generated 404.html for "page gone" semantics.
-# NB: the Peru market (/pe/*) was reinstated — /peru/ → /pe/ 301 lives in
-# astro.config.mjs and the /pe/* pages are served from src/pages/pe/.
+# ─── Retired blog posts with a CH counterpart (former hreflang pairs) ──
+/de/blog/                                    /blog/                                     301
+/de/blog/seo-kosten/                         /blog/seo-kosten-schweiz/                  301
+/de/blog/seo-vs-google-ads-de/               /blog/seo-vs-google-ads-ch/                301
+/de/blog/seo-agentur-auswaehlen/             /blog/seo-agentur-auswaehlen-ch/           301
+/de/blog/google-ai-overviews/                /blog/google-ai-overviews-ch/              301
+/de/blog/generative-engine-optimization/     /blog/generative-engine-optimization-ch/   301
+/en/blog/                                    /blog/                                     301
+/en/blog/seo-pricing-guide/                  /blog/seo-kosten-schweiz/                  301
+/en/blog/seo-vs-google-ads/                  /blog/seo-vs-google-ads-ch/                301
+/en/blog/how-to-choose-seo-agency/           /blog/seo-agentur-auswaehlen-ch/           301
+/blog/seo-kosten/                            /blog/seo-kosten-schweiz/                  301
+/blog/seo-vs-google-ads-de/                  /blog/seo-vs-google-ads-ch/                301
+/blog/seo-agentur-auswaehlen/                /blog/seo-agentur-auswaehlen-ch/           301
+/blog/google-ai-overviews/                   /blog/google-ai-overviews-ch/              301
+/blog/generative-engine-optimization/        /blog/generative-engine-optimization-ch/   301

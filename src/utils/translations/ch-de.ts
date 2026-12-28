@@ -91,7 +91,7 @@ export const chde: Record<string, string> = {
   'consent.accept': 'Akzeptieren',
   'consent.decline': 'Ablehnen',
   'consent.policyText': 'Datenschutzerklärung',
-  'consent.policyLink': '/ch-de/datenschutz/',
+  'consent.policyLink': '/datenschutz/',
   'consent.manage': 'Cookie-Einstellungen',
   'consent.status.granted': 'Ihre aktuelle Einstellung: akzeptiert.',
   'consent.status.denied': 'Ihre aktuelle Einstellung: abgelehnt.',
@@ -123,12 +123,12 @@ export const chde: Record<string, string> = {
   'leadForm.button.aiso': 'AI-Search-Check anfordern',
   'leadForm.button.copywriting': 'Copywriting-Check anfordern',
   'leadForm.button.googleAds': 'Google-Ads-Check anfordern',
-  'leadForm.consent.text': 'Ich willige ein, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden. Hinweise zur Verarbeitung in der <a href="/ch-de/datenschutz/" class="underline">Datenschutzerklärung</a>.',
+  'leadForm.consent.text': 'Ich willige ein, dass meine Angaben zur Bearbeitung meiner Anfrage verarbeitet werden. Hinweise zur Verarbeitung in der <a href="/datenschutz/" class="underline">Datenschutzerklärung</a>.',
   'leadForm.required': 'Pflichtfeld',
   'leadForm.error.missing': 'Bitte alle Pflichtfelder ausfüllen.',
   'leadForm.error.invalidEmail': 'Bitte gültige E-Mail-Adresse eingeben.',
   'leadForm.error.turnstile': 'Bot-Schutz fehlgeschlagen. Bitte erneut versuchen.',
-  'leadForm.error.sheet': 'Übermittlung fehlgeschlagen. Bitte später erneut versuchen oder direkt an kontakt@starkrank.com schreiben.',
+  'leadForm.error.sheet': 'Übermittlung fehlgeschlagen. Bitte später erneut versuchen oder direkt an info@starkrank.com schreiben.',
 
   // Thank-You
   'thanks.title': 'Vielen Dank',

@@ -49,4 +49,4 @@ Wir beginnen mit einem dreisprachigen Keyword-Mapping: Welche Begriffe verwenden
 
 Für die Pharma- und Life-Sciences-Branche integrieren wir regulatorische Sprachvorgaben direkt in den Schreibprozess. Für den Finanzsektor achten wir auf FINMA-konforme Formulierungen. Und für jede Branche gilt: Texte werden so strukturiert, dass sie von KI-Plattformen als zitierfähige Quelle erkannt werden.
 
-Unsere SEO-Texte sind Teil einer grösseren Strategie. Wir arbeiten mit dem [Content Marketing](/ch-de/content-marketing-basel/) für die übergeordnete Themenplanung, dem [Text-Audit](/ch-de/text-audit-basel/) für die Bewertung bestehender Texte und der [Zielgruppenanalyse](/ch-de/zielgruppenanalyse-basel/) für die Absicherung der Zielgruppenrelevanz.
+Unsere SEO-Texte sind Teil einer grösseren Strategie. Wir arbeiten mit dem [Content Marketing](/content-marketing-basel/) für die übergeordnete Themenplanung, dem [Text-Audit](/text-audit-basel/) für die Bewertung bestehender Texte und der [Zielgruppenanalyse](/zielgruppenanalyse-basel/) für die Absicherung der Zielgruppenrelevanz.

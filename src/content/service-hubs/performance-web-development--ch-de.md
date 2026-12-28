@@ -31,7 +31,7 @@ faq:
   - question: "Was leistet eine Webagentur in der Schweiz?"
     answer: "Eine Schweizer Webagentur baut Webseiten und Web-Apps für Schweizer KMU mit revDSG-konformer Datenverarbeitung, Schweizer Hosting und CHF-Verträgen. Die Leistungstiefe reicht von Architektur-Beratung über Webdesign und Webentwicklung bis zu laufendem Performance-Monitoring und Schema-Pflege für KI-Citability."
   - question: "Was kostet eine Webagentur in der Deutschschweiz?"
-    answer: "Webentwicklungs-Projektpreise berechnet StarkRank nach Discovery-Workshop als Festpreis. Variablen: Seitenzahl, Mehrsprachigkeit, Integrationen (CRM, Buchungssystem, ERP). KMU-Webseiten liegen typisch im mittleren fünfstelligen CHF-Bereich. Laufende Retainer ab 1'190 CHF/Monat — vollständige Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/)."
+    answer: "Webentwicklungs-Projektpreise berechnet StarkRank nach Discovery-Workshop als Festpreis. Variablen: Seitenzahl, Mehrsprachigkeit, Integrationen (CRM, Buchungssystem, ERP). KMU-Webseiten liegen typisch im mittleren fünfstelligen CHF-Bereich. Laufende Retainer ab 1'190 CHF/Monat — vollständige Bänder unter [/preise/seo/](/preise/seo/)."
   - question: "Welche Tech-Stacks setzen Sie ein?"
     answer: "Primär Astro SSG für Marketingseiten und Service-Sites — die Kombination aus pre-rendered HTML, Cloudflare Edge in Zürich (europe-west6) und Schema-Tiefe optimiert klassisches und KI-SEO gleichzeitig. Headless WordPress + Astro für Bestandskunden mit CMS-Kontinuität. Next.js für komplexe Web-Apps mit Login-Bereichen oder Buchungs-/Tarif-Komponenten."
   - question: "Wie unterscheidet sich Performance-Web-Development von klassischer Webentwicklung?"
@@ -42,9 +42,9 @@ faq:
 
 ## Was leistet eine Webagentur in der Schweiz?
 
-Eine Schweizer Webagentur baut Webseiten und Web-Apps für Schweizer KMU mit [revDSG](/ch-de/glossar/#revdsg)-konformer Datenverarbeitung, Schweizer Hosting und CHF-Verträgen. Die Leistungstiefe reicht von Architektur-Beratung über Webdesign und Webentwicklung bis zu laufendem Performance-Monitoring und Schema-Pflege für KI-Citability.
+Eine Schweizer Webagentur baut Webseiten und Web-Apps für Schweizer KMU mit [revDSG](/glossar/#revdsg)-konformer Datenverarbeitung, Schweizer Hosting und CHF-Verträgen. Die Leistungstiefe reicht von Architektur-Beratung über Webdesign und Webentwicklung bis zu laufendem Performance-Monitoring und Schema-Pflege für KI-Citability.
 
-Der praktische Unterschied zu einer reinen Webdesign-Agentur liegt in der Tiefe: Performance-Web-Development setzt das Performance-Budget pro Template als Constraint vor dem ersten Komponenten-Design, baut Schema.org-Ausspielung in die Architektur statt als Plugin-Nachträglichkeit, und prüft KI-[Crawler](/ch-de/glossar/#crawling)-Zugang (GPTBot, ClaudeBot, PerplexityBot) vor dem Launch — nicht nach 6 Monaten als Sichtbarkeits-Loch.
+Der praktische Unterschied zu einer reinen Webdesign-Agentur liegt in der Tiefe: Performance-Web-Development setzt das Performance-Budget pro Template als Constraint vor dem ersten Komponenten-Design, baut Schema.org-Ausspielung in die Architektur statt als Plugin-Nachträglichkeit, und prüft KI-[Crawler](/glossar/#crawling)-Zugang (GPTBot, ClaudeBot, PerplexityBot) vor dem Launch — nicht nach 6 Monaten als Sichtbarkeits-Loch.
 
 ## Wann lohnt sich eine Schweizer Webagentur statt einer ausländischen Lösung?
 
@@ -70,11 +70,11 @@ StarkRank publiziert die laufenden Retainer-Bänder transparent. Webentwicklungs
 | Enterprise-Retainer | Multi-Standort, mehrsprachige Setups | ab 6'000 CHF/Monat |
 | Pre-Deploy SEO Check | bis 30 URLs vor Launch | 500 CHF pauschal |
 
-Webentwicklungs-Projekte (KMU-Webseite mit 15-25 Seiten, mehrsprachig, mit Schema und IndexNow) liegen typisch im mittleren fünfstelligen CHF-Bereich. Vollständige Retainer-Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/). Festpreis nach Discovery, keine T&M-Schätzung.
+Webentwicklungs-Projekte (KMU-Webseite mit 15-25 Seiten, mehrsprachig, mit Schema und IndexNow) liegen typisch im mittleren fünfstelligen CHF-Bereich. Vollständige Retainer-Bänder unter [/preise/seo/](/preise/seo/). Festpreis nach Discovery, keine T&M-Schätzung.
 
 ## Wie unterscheidet sich Performance-Web-Development von klassischer Webentwicklung?
 
-Klassische Webentwicklung optimiert Performance oft nachträglich oder gar nicht systematisch — [Core Web Vitals](/ch-de/glossar/#core-web-vitals) werden zum Launch geprüft, dann selten wieder. Performance-Web-Development behandelt Performance als Build-Target, nicht als Optimierungs-Phase: Performance-Budget pro Template ist Constraint, Lighthouse CI blockiert PRs bei Regression, Real User Monitoring (RUM) trackt produktive Performance auf echten Schweizer Nutzergeräten statt Lighthouse-Idealwerten. Ergebnis: LCP unter 2,5 Sekunden, CLS unter 0,1, INP unter 200 Millisekunden — als Launch-Baseline, nicht als 6-Monate-später-Optimierungs-Ziel.
+Klassische Webentwicklung optimiert Performance oft nachträglich oder gar nicht systematisch — [Core Web Vitals](/glossar/#core-web-vitals) werden zum Launch geprüft, dann selten wieder. Performance-Web-Development behandelt Performance als Build-Target, nicht als Optimierungs-Phase: Performance-Budget pro Template ist Constraint, Lighthouse CI blockiert PRs bei Regression, Real User Monitoring (RUM) trackt produktive Performance auf echten Schweizer Nutzergeräten statt Lighthouse-Idealwerten. Ergebnis: LCP unter 2,5 Sekunden, CLS unter 0,1, INP unter 200 Millisekunden — als Launch-Baseline, nicht als 6-Monate-später-Optimierungs-Ziel.
 
 ## Welche Branchen und Regionen bedient StarkRank?
 

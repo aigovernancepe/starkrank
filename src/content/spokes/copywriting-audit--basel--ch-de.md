@@ -47,6 +47,6 @@ Besonders in regulierten Branchen wie Pharma und Finanzdienstleistungen kann ver
 
 Wir erfassen zunächst alle indexierten Seiten und bewerten sie entlang von vier Dimensionen: sprachliche Qualität, SEO-Performance, KI-Zitierbarkeit und regulatorische Konformität. Jede Sprachversion wird separat analysiert, da Google und KI-Plattformen Inhalte pro Sprache unabhängig bewerten.
 
-Für den Basler Markt prüfen wir zusätzlich, ob Ihre Inhalte die trinationale Zielgruppe tatsächlich erreichen — oder ob kulturelle und sprachliche Barrieren die Wirkung einschränken. Das Ergebnis ist eine priorisierte Massnahmenliste, die direkt in die Umsetzung durch unsere [SEO-Texterstellung](/ch-de/seo-texterstellung-basel/) überführt werden kann.
+Für den Basler Markt prüfen wir zusätzlich, ob Ihre Inhalte die trinationale Zielgruppe tatsächlich erreichen — oder ob kulturelle und sprachliche Barrieren die Wirkung einschränken. Das Ergebnis ist eine priorisierte Massnahmenliste, die direkt in die Umsetzung durch unsere [SEO-Texterstellung](/seo-texterstellung-basel/) überführt werden kann.
 
-Wir empfehlen, das Text-Audit mit unserer [Zielgruppenanalyse](/ch-de/zielgruppenanalyse-basel/) zu kombinieren, um sicherzustellen, dass Ihre Inhalte nicht nur technisch optimiert, sondern auch für die richtigen Entscheider geschrieben sind. Die Ergebnisse fliessen direkt in Ihre [Content-Marketing-Strategie](/ch-de/content-marketing-basel/) ein.
+Wir empfehlen, das Text-Audit mit unserer [Zielgruppenanalyse](/zielgruppenanalyse-basel/) zu kombinieren, um sicherzustellen, dass Ihre Inhalte nicht nur technisch optimiert, sondern auch für die richtigen Entscheider geschrieben sind. Die Ergebnisse fliessen direkt in Ihre [Content-Marketing-Strategie](/content-marketing-basel/) ein.

@@ -26,13 +26,13 @@ processSteps:
     description: "Kompakter Report mit ROAS, Budget-Auslastung, Top-Hebeln des Monats, Empfehlungsliste für den Folgemonat — kein Dashboard-Dump, sondern Entscheidungsvorlage."
 faq:
   - question: "Was kostet Google Ads in der Schweiz pro Monat?"
-    answer: "Drei realistische Bänder: Schweizer KMU-Einstieg 800-1'500 CHF Werbebudget plus 990 CHF Setup-Pauschale plus Management-Retainer; Mittelstand 3'000-10'000 CHF Werbebudget plus Mittelstand-Retainer; Enterprise individuell. Hohe Schweizer CPCs (typisch 2-8 CHF in B2B-Segmenten) machen tiefere Budgets ineffizient. Vollständige Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/)."
+    answer: "Drei realistische Bänder: Schweizer KMU-Einstieg 800-1'500 CHF Werbebudget plus 990 CHF Setup-Pauschale plus Management-Retainer; Mittelstand 3'000-10'000 CHF Werbebudget plus Mittelstand-Retainer; Enterprise individuell. Hohe Schweizer CPCs (typisch 2-8 CHF in B2B-Segmenten) machen tiefere Budgets ineffizient. Vollständige Bänder unter [/preise/seo/](/preise/seo/)."
   - question: "Welche Google-Ads-Fehler kosten Schweizer KMU am meisten Geld?"
     answer: "Sechs typische Pain-Points: keine Negativ-Keyword-Pflege, nur Broad-Match ohne Steuerung, fehlendes Conversion-Tracking, mangelnde Landingpage-Übereinstimmung mit Anzeige, Ignorieren von Standort-Geboten (Stadt Zürich vs Kanton Zürich), Performance Max ohne Asset-Strategie. Der kostenlose Google-Ads-Check identifiziert diese Lücken in 60 Minuten."
   - question: "Was bedeutet revDSG-konformes Conversion-Tracking?"
     answer: "revDSG verlangt informierte Einwilligung vor dem Setzen von Marketing-Cookies. Consent Mode v2 mit default-denied plus saubere Server-Side-Tagging-Konfiguration verhindern Tracking-Verluste, ohne gegen Gesetz zu verstossen. StarkRank konfiguriert dies vor jeder Kampagne — DE-/EU-Setups zielen oft nur auf DSGVO und übersehen revDSG-spezifische Schichten."
   - question: "Welches Honorarmodell bieten Sie?"
-    answer: "Setup-Pauschale ab 990 CHF (Account, Tracking, drei Kampagnen). Management im Retainer-Modell (KMU-Tier ab 1'190 CHF/Monat per /ch-de/preise/seo/). Reines Prozent-vom-Spend-Modell ist parkiert wegen Interessenkonflikt-Risiko — wir empfehlen Festpreis plus Retainer für transparente Kalkulation."
+    answer: "Setup-Pauschale ab 990 CHF (Account, Tracking, drei Kampagnen). Management im Retainer-Modell (KMU-Tier ab 1'190 CHF/Monat per /preise/seo/). Reines Prozent-vom-Spend-Modell ist parkiert wegen Interessenkonflikt-Risiko — wir empfehlen Festpreis plus Retainer für transparente Kalkulation."
   - question: "Funktioniert Google Ads für Schweizer KMU wirklich?"
     answer: "Bei richtiger Steuerung ja, aber Schweizer CPCs sind im B2B-Bereich substantiell höher als in DE — typisch 2-8 CHF pro Klick in Treuhand, Anwalt, Coaching, Handwerk. Ohne sauberes Conversion-Tracking und diszipliniertes Budget-Pacing verbrennen Budgets in der Smart-Bidding-Lernphase. Mit beidem wird Google Ads für Schweizer KMU ab ~1'500 CHF Werbebudget pro Monat wirtschaftlich."
 ---
@@ -47,7 +47,7 @@ Schweizer Google-Ads-Realität ist von hohen CPCs in B2B-Segmenten geprägt — 
 | Mittelstand | 3'000-10'000 CHF | Mittelstand-Retainer 3'000-5'000 CHF/Monat |
 | Enterprise / Multi-Markt | individuell, ab 15'000 CHF | Enterprise-Retainer ab 6'000 CHF/Monat |
 
-Tiefere Budgets als 800 CHF werden in den meisten Schweizer B2B-Segmenten von der Smart-Bidding-Lernphase aufgezehrt, bevor die Kampagne auf Conversions optimiert. Für solche Fälle ist [SEO Schweiz](/ch-de/seo-agentur-schweiz/) der wirtschaftlichere Hebel. Vollständige Retainer-Bänder unter [/ch-de/preise/seo/](/ch-de/preise/seo/).
+Tiefere Budgets als 800 CHF werden in den meisten Schweizer B2B-Segmenten von der Smart-Bidding-Lernphase aufgezehrt, bevor die Kampagne auf Conversions optimiert. Für solche Fälle ist [SEO Schweiz](/seo-agentur-schweiz/) der wirtschaftlichere Hebel. Vollständige Retainer-Bänder unter [/preise/seo/](/preise/seo/).
 
 ## Welche Google-Ads-Fehler kosten Schweizer KMU am meisten Geld?
 
@@ -60,13 +60,13 @@ Sechs Muster, die wir in Schweizer KMU-Konten fast immer finden:
 - **Ignorieren von Standort-Geboten** — Stadt Zürich (höhere Kaufkraft, höhere CPCs) vs Kanton Zürich (Land) wird oft als ein Targeting behandelt; differenzierte Gebote ändern den ROAS messbar
 - **Performance Max ohne Asset-Strategie** — Performance Max funktioniert mit guten Assets; ohne Asset-Pflege wird die Kampagne ein 8-Wochen-Lerngeld-Programm
 
-Der [kostenlose Google-Ads-Check](/ch-de/kostenloser-google-ads-check/) identifiziert diese Lücken in einem 60-minütigen Diagnose-Walkthrough.
+Der [kostenlose Google-Ads-Check](/kostenloser-google-ads-check/) identifiziert diese Lücken in einem 60-minütigen Diagnose-Walkthrough.
 
 ## Was unterscheidet eine Schweizer Google-Ads-Agentur von einer ausländischen?
 
 Vier harte Differenzierungs-Achsen:
 
-- **Tracking in europe-west6** — Google Tag Manager Server-Side mit Schweizer Edge erfüllt die [revDSG](/ch-de/glossar/#revdsg)-Datenresidenz-Erwartung für Berufsgeheimnis-relevante Branchen
+- **Tracking in europe-west6** — Google Tag Manager Server-Side mit Schweizer Edge erfüllt die [revDSG](/glossar/#revdsg)-Datenresidenz-Erwartung für Berufsgeheimnis-relevante Branchen
 - **revDSG-Consent-Mode-Setup** — eine Schweizer Agentur kennt den Unterschied zwischen DSGVO- und revDSG-Anforderungen an die Cookie-Banner-Logik (TTDSG für DE vs revDSG für CH)
 - **Schweizer Branchen-CPC-Wissen** — wir kennen die typischen CHF-CPCs in Schweizer Treuhand, Anwalt, Handwerk, Coaching; ein DE-Anbieter verallgemeinert oft EUR-Daten 1:1
 - **CHF-Verträge ohne Wechselkursrisiko** — über 12-Monats-Mandate produzieren EUR-Verträge regelmässig 5-15 Prozent versteckte Kosten durch CHF/EUR-Schwankung
@@ -87,14 +87,14 @@ Reines **Prozent-vom-Spend-Modell** ist bei StarkRank parkiert. Die Begründung 
 
 ## Was prüft ein Google-Ads-Audit konkret?
 
-Die acht Prüfbereiche im [kostenlosen Google-Ads-Check](/ch-de/kostenloser-google-ads-check/) und im bezahlten Audit:
+Die acht Prüfbereiche im [kostenlosen Google-Ads-Check](/kostenloser-google-ads-check/) und im bezahlten Audit:
 
 - **Account-Struktur** — Kampagnen-/Anzeigengruppen-Logik, Brand vs Non-Brand vs Generic Trennung
 - **Keyword-Match-Type-Mix** — Broad/Phrase/Exact-Verteilung, Search-Term-Report-Disziplin
 - **Negativ-Keyword-Tiefe** — Konto-Ebene und Kampagnen-Ebene, Stop-Wort-Listen für irrelevante Branchen
 - **Quality-Score-Verteilung** — Identifikation der Anzeigen mit niedrigem QS und Landingpage-Konsistenz-Lücken
 - **Conversion-Tracking-Validität** — Consent-Mode-Konfiguration, Enhanced Conversions, Offline-Conversion-Import bei B2B
-- **Landingpage-Performance** — [Core Web Vitals](/ch-de/glossar/#core-web-vitals), Mobile-UX, Conversion-Rate-Bench gegen Branchendurchschnitt
+- **Landingpage-Performance** — [Core Web Vitals](/glossar/#core-web-vitals), Mobile-UX, Conversion-Rate-Bench gegen Branchendurchschnitt
 - **Budget-Allocation-Effizienz** — Pacing, Marginal-Return-Analyse zwischen Kampagnen
 - **Smart-Bidding-vs-Manual-Begründung** — wann welcher Bid-Strategie-Typ für welche Kampagne sinnvoll ist
 

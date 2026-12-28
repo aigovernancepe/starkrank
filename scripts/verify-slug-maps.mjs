@@ -40,7 +40,6 @@ const readMap = (name) => {
 
 const problems = [];
 for (const [mapName, locale] of [
-  ['deServiceHubSlugMap', 'de'],
   ['chDeServiceHubSlugMap', 'ch-de'],
 ]) {
   const entries = readMap(mapName);

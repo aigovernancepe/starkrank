@@ -24,7 +24,7 @@ whyParagraphs:
   - "Als Spezialagentur für klassische und KI-gestützte Suche bauen wir Ihre Marke parallel in Google-Trefferlisten und in den generierten Antworten von ChatGPT, Perplexity und Google AI Overviews auf. Das ist der Suchkanal, der die nächste Welle der B2B-Beschaffungs-Recherche definiert — und der Hebel, in dem Berner Unternehmen noch fast vollständig blind sind."
 faq:
   - question: "Was kostet SEO und Online-Marketing in Bern?"
-    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat, Berner Mittelstands- und Versicherungs-Mandate liegen meist im Band von 3'000–5'000 CHF/Monat. Ausschreibungs-Geschäft mit Verzeichnispflege liegt darüber. Alle Bänder unter /ch-de/preise/seo/."
+    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat, Berner Mittelstands- und Versicherungs-Mandate liegen meist im Band von 3'000–5'000 CHF/Monat. Ausschreibungs-Geschäft mit Verzeichnispflege liegt darüber. Alle Bänder unter /preise/seo/."
   - question: "Arbeitet StarkRank mit Berner Versicherern und Krankenkassen?"
     answer: "Ja, in Compliance-konformen Strukturen. Wir betreuen Versicherer mit klarer Trennung von Fach- und Laienkommunikation, FINMA-Pflichtangaben-Logik wo relevant und revDSG-konformem Tracking. Spekulative Versicherungs-Empfehlungen oder beratungsähnliche Inhalte ohne aufsichtsrechtliche Freigabe gehören nicht in unseren Scope."
   - question: "Hat StarkRank ein Büro in Bern?"
@@ -70,6 +70,6 @@ Für Berner Anbieter im Bundesverwaltungs-Umfeld kommt eine vierte Schicht dazu:
 
 Das SEO Audit kostet 1'800 CHF als Festpreis (Standard-Setup bis 1'000 URLs). Ein E-E-A-T Audit — Experience, Expertise, Authoritativeness, Trustworthiness, also die Signale, an denen Google und KI-Systeme Quellen gewichten — liegt bei 1'500 CHF. Spezialisierte E-Commerce-SEO-Audits bewegen sich zwischen 2'500 CHF (Kataloge bis 1'000 SKUs) und 4'000 CHF (Enterprise mit 10'000+ SKUs).
 
-Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Berner Mittelstands- und Versicherungs-Mandate landen typischerweise im Mittelstands-Band. Anbieter mit Ausschreibungs-Geschäft brauchen zusätzlich Pflege der Beschaffungs-Verzeichnisse, was den Aufwand gegenüber reinem Website-SEO erhöht. Der vollständige Leistungsumfang je Band steht unter [/ch-de/preise/seo/](/ch-de/preise/seo/).
+Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Berner Mittelstands- und Versicherungs-Mandate landen typischerweise im Mittelstands-Band. Anbieter mit Ausschreibungs-Geschäft brauchen zusätzlich Pflege der Beschaffungs-Verzeichnisse, was den Aufwand gegenüber reinem Website-SEO erhöht. Der vollständige Leistungsumfang je Band steht unter [/preise/seo/](/preise/seo/).
 
 </details>

@@ -2,9 +2,8 @@
 import LandingLayout from '../layouts/LandingLayout.astro';
 import Section from '../components/ui/Section.astro';
 import LeadForm from '../components/ui/LeadForm.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
 
-const title = 'Kostenloser KI SEO Check — Website KI-ready? | StarkRank';
+const title = 'Kostenloser KI SEO Check — KI-ready? | StarkRank Schweiz';
 const description = 'ChatGPT und Google AI zitieren Ihre Konkurrenz — aber nicht Sie. Kostenloser AI Search Optimization Check in 24 Stunden. 2 Dimensionen geprüft. Unverbindlich.';
 
 const webPageSchema = {
@@ -13,15 +12,15 @@ const webPageSchema = {
   name: 'Kostenloser AI Search Optimization Check — Wie KI-ready ist Ihre Website?',
   description,
   url: 'https://starkrank.com/aiso-check/',
-  inLanguage: 'de-DE',
+  inLanguage: 'de-CH',
   isPartOf: { '@type': 'WebSite', name: 'StarkRank', url: 'https://starkrank.com' },
   mainEntity: {
     '@type': 'Service',
     name: 'Kostenloser AI Search Optimization Check',
     description: 'Kostenlose KI-Suchbereitschaftsbewertung: 2 Dimensionen (Crawlability + Struktur) mit Wettbewerbsvergleich.',
     provider: { '@type': 'Organization', name: 'StarkRank', url: 'https://starkrank.com' },
-    areaServed: { '@type': 'Country', name: 'Germany' },
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', description: 'Kostenlose Erstbewertung — 2 von 6 Score-Dimensionen' },
+    areaServed: { '@type': 'Country', name: 'Switzerland' },
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CHF', description: 'Kostenlose Erstbewertung — 2 von 6 Score-Dimensionen' },
   },
 };
 
@@ -47,15 +46,12 @@ const upsellDimensions = [
 <LandingLayout
   title={title}
   description={description}
-  locale="de"
+  locale="ch-de"
   ogImage="/images/aiso-score-preview-de.png"
   schema={schemas}
   backLink={{ label: 'Zurück zur Startseite', href: '/' }}
 >
   <Fragment slot="head">
-    {landingHreflangPairs['aiso-check'].map(({ hreflang, href }) => (
-      <link rel="alternate" hreflang={hreflang} href={href} />
-    ))}
   </Fragment>
 
   <!-- Hero + Form -->
@@ -95,7 +91,7 @@ const upsellDimensions = [
       <!-- Form -->
       <div id="kostenlose-erstbewertung-anfordern" class="bg-white border border-gray-light/40 rounded-lg p-6 md:p-8 shadow-lg">
         <h2 class="text-xl md:text-2xl font-headline font-black text-navy mb-6">Kostenlose Erstbewertung anfordern</h2>
-        <LeadForm formType="aiso" locale="de" />
+        <LeadForm formType="aiso" locale="ch-de" />
       </div>
     </div>
   </Section>
@@ -181,8 +177,8 @@ const upsellDimensions = [
         </table>
       </div>
       <p class="mt-6 text-base font-body text-gray">
-        Umfassendes AI Search Optimization Audit ab €3.000.
-        <a href="/ki-suchoptimierung-hannover/" class="text-blue font-semibold hover:text-blue-light">Mehr über KI-Suchoptimierung erfahren &rarr;</a>
+        Umfassendes AI Search Optimization Audit ab 4'000 CHF.
+        <a href="/ki-suchoptimierung-basel/" class="text-blue font-semibold hover:text-blue-light">Mehr über KI-Suchoptimierung erfahren &rarr;</a>
       </p>
     </div>
   </Section>
@@ -194,7 +190,7 @@ const upsellDimensions = [
       <div class="space-y-4">
         <div class="flex items-start gap-3">
           <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
-          <p class="text-base font-body text-gray"><strong class="text-dark">DSGVO-konform</strong> — Ihre Daten werden ausschließlich auf Servern in Frankfurt verarbeitet. Keine Datenübertragung außerhalb der EU.</p>
+          <p class="text-base font-body text-gray"><strong class="text-dark">revDSG-konform</strong> — Ihre Daten werden ausschliesslich auf Servern in der Schweiz verarbeitet; die Umsetzung erfüllt zusätzlich die DSGVO für Cross-Border-Traffic aus der EU.</p>
         </div>
         <div class="flex items-start gap-3">
           <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
@@ -202,7 +198,7 @@ const upsellDimensions = [
         </div>
         <div class="flex items-start gap-3">
           <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
-          <p class="text-base font-body text-gray"><strong class="text-dark">Mittelstandserfahrung</strong> — Wir verstehen die Anforderungen von <a href="/b2b-seo/" class="text-blue font-semibold hover:text-blue-light">B2B-Unternehmen</a>, Praxen und Dienstleistern im DACH-Raum.</p>
+          <p class="text-base font-body text-gray"><strong class="text-dark">Mittelstandserfahrung</strong> — Wir verstehen die Anforderungen von B2B-Unternehmen, Praxen und Dienstleistern im DACH-Raum.</p>
         </div>
       </div>
       <div class="mt-8 flex flex-wrap items-center gap-6 text-sm font-body text-dark font-semibold">

@@ -27,12 +27,12 @@ declare global {
 const CLARITY_PATHS = new Set([
   // Locale homepages
   '/',
-  '/ch-de/',
+  '/',
   '/en/',
   '/pe/',
   // Contact pages (LeadForm)
   '/kontakt/',
-  '/ch-de/kontakt/',
+  '/kontakt/',
   '/en/contact/',
   '/pe/contacto/',
 ]);

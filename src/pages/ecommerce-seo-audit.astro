@@ -6,9 +6,9 @@ import Breadcrumbs from '../components/ui/Breadcrumbs.astro';
 import Button from '../components/ui/Button.astro';
 import Card from '../components/ui/Card.astro';
 import CTABanner from '../components/ui/CTABanner.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
+import EcommerceForkBox from '../components/ui/EcommerceForkBox.astro';
 
-const title = 'Online Shop SEO Audit — Produktschema & Filter | StarkRank';
+const title = 'Online Shop SEO Audit — Produktschema | StarkRank Schweiz';
 const description = 'Produktkatalog-SEO ist eine eigene Disziplin. Wir prüfen die 8 Schwachstellen Ihrer PDPs, PLPs und Filternavigation — Lieferung in 7 Tagen.';
 
 const serviceSchema = {
@@ -19,26 +19,30 @@ const serviceSchema = {
   url: 'https://starkrank.com/ecommerce-seo-audit/',
   provider: { '@type': 'Organization', name: 'StarkRank', url: 'https://starkrank.com' },
   areaServed: [
-    { '@type': 'Country', name: 'Germany' },
-    { '@type': 'Country', name: 'Austria' },
     { '@type': 'Country', name: 'Switzerland' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'E-Commerce-SEO-Audit Stufen',
     itemListElement: [
-      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Starter', description: 'Kataloge bis 1.000 SKUs. 10 PDPs + 3 PLPs validiert. Lieferung in 5-7 Werktagen.', price: '2100', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Growth', description: 'Kataloge 1.000-10.000 SKUs. 18 PDPs + 5 PLPs validiert. Lieferung in 7-10 Werktagen.', price: '3000', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Enterprise', description: 'Kataloge 10.000+ SKUs. 25+ PDPs + 8 PLPs validiert. Lieferung in 10-14 Werktagen.', price: '3400', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'E-Commerce Schema-Monitoring', description: 'Laufende Produktschema-Validierung als Retainer. Monatliche rotierende 10-SKU-Stichprobe, Regressions-Warnungen, Delta-Reporting.', price: '700', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Starter', description: 'Kataloge bis 1.000 SKUs. 10 PDPs + 3 PLPs validiert. Lieferung in 5-7 Werktagen.', price: '2500', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Growth', description: 'Kataloge 1.000-10.000 SKUs. 18 PDPs + 5 PLPs validiert. Lieferung in 7-10 Werktagen.', price: '3600', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'E-Commerce-SEO-Audit — Enterprise', description: 'Kataloge 10.000+ SKUs. 25+ PDPs + 8 PLPs validiert. Lieferung in 10-14 Werktagen.', price: '4000', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'E-Commerce Schema-Monitoring', description: 'Laufende Produktschema-Validierung als Retainer. Monatliche rotierende 10-SKU-Stichprobe, Regressions-Warnungen, Delta-Reporting.', price: '800', priceCurrency: 'CHF' },
     ],
+  },
+  isRelatedTo: {
+    '@type': 'Service',
+    '@id': 'https://starkrank.com/onlineshop-erstellen-lassen/#service',
+    name: 'Onlineshop erstellen lassen',
+    url: 'https://starkrank.com/onlineshop-erstellen-lassen/',
   },
 };
 
 const faqItems = [
   { question: 'Wie unterscheidet sich das vom allgemeinen technischen SEO-Audit?', answer: 'Ein allgemeines technisches Audit prüft die sitewide Infrastruktur — Core Web Vitals, robots.txt, Indexierungs-Grundlagen, Sitemap-Struktur. Es behandelt Ihre PDPs und PLPs als generische Seiten. Das E-Commerce-Audit inspiziert Produktkatalog-Artefakte spezifisch: Produktschema-Vollständigkeit, Kanonisierung der Filternavigation, Kannibalisierung zwischen Varianten-Seiten, Wahrhaftigkeit der Verfügbarkeit bei Nichtverfügbarkeit, Einbindung des Bewertungsschemas.' },
   { question: 'Welche E-Commerce-Plattformen unterstützen Sie?', answer: 'Shopify, Shopify Plus, WooCommerce, BigCommerce, Magento (Adobe Commerce) und Custom-Headless-Stacks (Next.js Commerce, Remix, Custom Node). Für Headless-Custom-Builds bitten wir während des Auftrags um Repo-Zugriff, um in der Umsetzungs-Roadmap auf konkrete Template-Dateien zu verweisen.' },
-  { question: 'Wie groß ist die geprüfte Stichprobe?', answer: 'Die Stichprobe skaliert mit der Katalog-Größe: Kataloge bis 1.000 SKUs erhalten 10 repräsentative PDPs, 1.000-10.000 erhalten 18, 10.000 oder mehr erhalten 25 oder mehr. Wir wählen über High-Velocity-SKUs, Low-Velocity-SKUs, variantenreiche Produkte und ausverkaufte Artikel.' },
+  { question: 'Wie gross ist die geprüfte Stichprobe?', answer: 'Die Stichprobe skaliert mit der Katalog-Grösse: Kataloge bis 1.000 SKUs erhalten 10 repräsentative PDPs, 1.000-10.000 erhalten 18, 10.000 oder mehr erhalten 25 oder mehr. Wir wählen über High-Velocity-SKUs, Low-Velocity-SKUs, variantenreiche Produkte und ausverkaufte Artikel.' },
   { question: 'Setzen Sie die Fixes um oder identifizieren sie nur?', answer: 'Das Audit ist Diagnose und Roadmap. Die Umsetzung ist ein separater Auftrag. Wir können die Umsetzung am Ende des Audits skizzieren, falls Sie uns damit beauftragen möchten, oder die Roadmap an Ihr internes Team oder Ihre bestehende Agentur übergeben.' },
   { question: 'Wie passt das zur KI-Suchoptimierung?', answer: 'Die Vollständigkeit des Produktschemas bestimmt direkt, ob KI-Plattformen wie ChatGPT, Perplexity und Google AI Overviews Ihre Produkte namentlich mit Preis und Verfügbarkeit zitieren können. Die Schema-Ebene ist fundamental für KI-Zitationen. Kombinieren Sie dieses Audit mit unserem KI-Suchoptimierung-Service für breitere KI-Suche-Abdeckung.' },
   { question: 'Was passiert mit ausverkauften Produkten im Audit?', answer: 'Wir prüfen 2-3 langfristig ausverkaufte Produkte, die Sie benennen. Akzeptabel: HTTP 200 plus Offer.availability OutOfStock plus Benachrichtigungs-CTA plus Produkt verbleibt in der Sitemap. Nicht akzeptabel: 200 mit InStock-Verfügbarkeit (lügt Google an), 404 ohne Redirect (Linkkraft verloren), 301 auf die Startseite (Linkkraft landet auf der falschen Seite).' },
@@ -63,18 +67,18 @@ const breadcrumbs = [
 ];
 
 const auditAreas = [
-  { num: 1, area: 'Produktschema', what: 'Pflichtfelder (name, image, description, brand, offers, price, availability, AggregateRating) deterministisch validiert, nicht per Augenmaß', why: 'Rich Snippets, KI-Zitations-Eignung, Merchant-Center-Konformität' },
-  { num: 2, area: 'Filternavigation', what: 'Canonical-Tags oder noindex auf gefilterten URLs, Sitemap-Hygiene, robots.txt-Muster', why: 'Crawl-Budget, Duplicate Content im großen Stil' },
-  { num: 3, area: 'Variantenhandhabung', what: 'Canonicals pro Variante, hasVariant-Schema, Einzigartigkeit von H1 und Meta-Title, Varianten-Picker-Verlinkung', why: 'Verhindert Kannibalisierung über Farben und Größen hinweg' },
+  { num: 1, area: 'Produktschema', what: 'Pflichtfelder (name, image, description, brand, offers, price, availability, AggregateRating) deterministisch validiert, nicht per Augenmass', why: 'Rich Snippets, KI-Zitations-Eignung, Merchant-Center-Konformität' },
+  { num: 2, area: 'Filternavigation', what: 'Canonical-Tags oder noindex auf gefilterten URLs, Sitemap-Hygiene, robots.txt-Muster', why: 'Crawl-Budget, Duplicate Content im grossen Stil' },
+  { num: 3, area: 'Variantenhandhabung', what: 'Canonicals pro Variante, hasVariant-Schema, Einzigartigkeit von H1 und Meta-Title, Varianten-Picker-Verlinkung', why: 'Verhindert Kannibalisierung über Farben und Grössen hinweg' },
   { num: 4, area: 'Kategorieseiten (PLPs)', what: 'Einzigartige Intro-Texte ≥50 Wörter, H1 ≠ Meta-Title, eigenständige Beschreibungen pro Kategorie', why: 'Dünne PLPs verlieren Rankings an Wettbewerber mit besserer Kategorietiefe' },
   { num: 5, area: 'Nichtverfügbarkeit (OOS)', what: 'HTTP-Status, Wahrhaftigkeit von Offer.availability, Sitemap-Einbindung, Benachrichtigungs-CTA', why: 'Langfristig ausverkaufte Seiten bewahren Linkkraft bei korrekter Behandlung' },
-  { num: 6, area: 'Sitemap-Produktabdeckung', what: 'Produktzahl in der Sitemap vs. autoritativer Katalogzahl, Lückenanalyse, Sitemap-Index-Struktur', why: 'Fehlende Produkte = verlorene Indexierung im großen Stil' },
+  { num: 6, area: 'Sitemap-Produktabdeckung', what: 'Produktzahl in der Sitemap vs. autoritativer Katalogzahl, Lückenanalyse, Sitemap-Index-Struktur', why: 'Fehlende Produkte = verlorene Indexierung im grossen Stil' },
   { num: 7, area: 'Bewertungsschema auf PDPs', what: 'AggregateRating-Präsenz, Review-App-Schema-Integration (Yotpo, Judge.me, Loox, Shopify), GBP-Bewertungs-Abgleich', why: 'Sterne-Rich-Snippet steigert CTR messbar' },
-  { num: 8, area: 'PDP-Bildoptimierung', what: 'Alt-Texte mit Produkt- und Variantenattributen, Dateigröße (≤200 KB Hero), deklarierte Dimensionen, Lazy Loading', why: 'CWV-Konformität + Traffic aus Google Bilder' },
+  { num: 8, area: 'PDP-Bildoptimierung', what: 'Alt-Texte mit Produkt- und Variantenattributen, Dateigrösse (≤200 KB Hero), deklarierte Dimensionen, Lazy Loading', why: 'CWV-Konformität + Traffic aus Google Bilder' },
 ];
 
 const processSteps = [
-  { num: 1, title: 'Scope klären (Tag 1)', body: 'Kickoff-Call zur Bestätigung von Plattform, Katalog-Größe, autoritativer Produktanzahl (Shopify-Admin-Export, Merchant-Center-Feed oder CSV) sowie 2-3 langfristig ausverkauften SKUs zur Prüfung.' },
+  { num: 1, title: 'Scope klären (Tag 1)', body: 'Kickoff-Call zur Bestätigung von Plattform, Katalog-Grösse, autoritativer Produktanzahl (Shopify-Admin-Export, Merchant-Center-Feed oder CSV) sowie 2-3 langfristig ausverkauften SKUs zur Prüfung.' },
   { num: 2, title: 'Daten erfassen (Tag 2-3)', body: 'Firecrawl-Scraping über Startseite, PLPs und PDPs; Screaming-Frog-Crawl; DataForSEO-Lighthouse-Läufe; Ausführung des Schema-Validators über die vollständige Stichprobe.' },
   { num: 3, title: 'Befunde analysieren (Tag 4-5)', body: 'Befunde nach Schweregrad zusammenstellen. Prüfung der Top-3-ranking Wettbewerber-PDPs zur primären kommerziellen Anfrage als Benchmark-Kontext.' },
   { num: 4, title: 'Bericht erstellen (Tag 6)', body: 'Interne QA gegen unsere 8-Bereiche-Checkliste; Schema-Anhang kompiliert.' },
@@ -82,18 +86,18 @@ const processSteps = [
 ];
 
 const relatedLinks = [
-  { title: 'SEO Audit in Hannover', href: '/seo-audit-hannover/' },
-  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-hannover/' },
-  { title: 'Content-Marketing', href: '/content-marketing-hannover/' },
+  { title: 'SEO Audit in Basel', href: '/seo-audit-basel/' },
+  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-basel/' },
+  { title: 'Content-Marketing', href: '/content-marketing-basel/' },
   { title: 'Kostenloser AI-Search-Check', href: '/aiso-check/' },
 ];
 import { getSelfLastModified } from '../utils/getLastModified';
 const lastModified = getSelfLastModified(import.meta.url);
 const lastModifiedIso = lastModified.toISOString().split('T')[0];
-const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'numeric', month: 'long' });
+const lastModifiedLabel = lastModified.toLocaleDateString('de-CH', { year: 'numeric', month: 'long' });
 ---
 
-<BaseLayout title={title} description={description} locale="de" schema={schemas} hreflangAlternates={landingHreflangPairs['ecommerce-seo-audit']}>
+<BaseLayout title={title} description={description} locale="ch-de" schema={schemas}>
 
   <!-- Hero -->
   <Section bg="cream">
@@ -116,9 +120,12 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
 
     <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-body text-gray">
       <span>Zuletzt aktualisiert: <time datetime={lastModifiedIso}>{lastModifiedLabel}</time></span>
-      <span>Von <a href="/about/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
+      <span>Von <a href="/ueber-uns/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
     </div>
   </Section>
+
+  <!-- Build-vs-Audit Fork Box: push visitors without a shop yet to the build page -->
+  <EcommerceForkBox variant="audit-to-build" />
 
   <!-- Main content + sidebar -->
   <section class="bg-white">
@@ -132,7 +139,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
               <p>Generische Audits melden fehlende Meta-Beschreibungen und schwache Core Web Vitals — und hören dort auf. Produktkatalog-Websites versagen anders: Indizes blähen sich durch Filter-URLs auf, Variantenseiten kannibalisieren sich, und Produkt-JSON-LD übergeht die Felder, die Rich Snippets auslösen. Unser Audit adressiert 8 spezifische Schwachstellen, die Katalog-Websites am meisten Traffic kosten.</p>
-              <p>Der Wandel hin zur KI-Suche macht das dringlicher. Wenn jemand ChatGPT nach "beste wasserdichte Wanderstiefel unter 200 Euro" fragt, extrahieren KI-Plattformen aus dem Produktschema — <code class="font-mono text-sm bg-cream px-1">name</code>, <code class="font-mono text-sm bg-cream px-1">price</code>, <code class="font-mono text-sm bg-cream px-1">availability</code>, <code class="font-mono text-sm bg-cream px-1">aggregateRating</code>. Shops mit sauberem, vollständigem Produkt-Markup werden namentlich zitiert. Shops mit fehlerhaftem oder fehlendem Schema werden übersprungen.</p>
+              <p>Der Wandel hin zur KI-Suche macht das dringlicher. Wenn jemand ChatGPT nach "beste wasserdichte Wanderstiefel unter 200 Franken" fragt, extrahieren KI-Plattformen aus dem Produktschema — <code class="font-mono text-sm bg-cream px-1">name</code>, <code class="font-mono text-sm bg-cream px-1">price</code>, <code class="font-mono text-sm bg-cream px-1">availability</code>, <code class="font-mono text-sm bg-cream px-1">aggregateRating</code>. Shops mit sauberem, vollständigem Produkt-Markup werden namentlich zitiert. Shops mit fehlerhaftem oder fehlendem Schema werden übersprungen.</p>
             </div>
           </div>
 
@@ -180,10 +187,10 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
 
           <div class="pt-14 pb-14 border-t border-gray-light/30">
             <h2 class="text-2xl md:text-3xl font-headline font-black text-navy tracking-tight mb-6">
-              Warum ist Filternavigation der größte stille Crawl-Budget-Killer?
+              Warum ist Filternavigation der grösste stille Crawl-Budget-Killer?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>Eine Kategorieseite mit 8 Filtern (Farbe, Größe, Marke, Preis, Material, Bewertung, Sortierung, Verfügbarkeit) kann über 10.000 einzigartige URL-Kombinationen erzeugen. Wenn diese gefilterten URLs 200 OK ohne Canonical-Tag zurück zur sauberen Kategorie-URL ausliefern, crawlt und indexiert Google jede Permutation. Ihr 500-Produkt-Shop wird als 50.000 Beinahe-Duplikate indexiert.</p>
+              <p>Eine Kategorieseite mit 8 Filtern (Farbe, Grösse, Marke, Preis, Material, Bewertung, Sortierung, Verfügbarkeit) kann über 10.000 einzigartige URL-Kombinationen erzeugen. Wenn diese gefilterten URLs 200 OK ohne Canonical-Tag zurück zur sauberen Kategorie-URL ausliefern, crawlt und indexiert Google jede Permutation. Ihr 500-Produkt-Shop wird als 50.000 Beinahe-Duplikate indexiert.</p>
               <p>Wir testen jede gängige Filterkombination auf Ihren Kategorieseiten und verifizieren eines von drei akzeptablen Mustern: Canonical auf die saubere URL, <code class="font-mono text-sm bg-cream px-1">noindex</code> auf gefilterten Varianten oder Musterblock in der robots.txt. Wenn keines davon, ist es ein HIGH-Befund mit den exakten URLs und dem konkreten Fix.</p>
             </div>
           </div>
@@ -193,8 +200,8 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               Warum kannibalisieren sich Variantenseiten?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>Varianten kannibalisieren, wenn jede Farbe oder Größe auf einer eigenen URL liegt, aber identischen H1, Meta-Title und Canonical mit Geschwistern teilt. Google wählt 1 Variante zum Ranken; der Rest verliert Indexierung. Zwei Muster sind akzeptabel — entweder das eine oder das andere; sie zu mischen oder keines anzuwenden ist das Problem.</p>
-              <p><strong class="text-dark">Muster A — separate URLs pro Variante:</strong> jede Varianten-URL hat ihren eigenen selbstreferenzierenden Canonical, eigenes Product- und Offer-JSON-LD und Verlinkung über einen sichtbaren Farb- oder Größen-Picker.</p>
+              <p>Varianten kannibalisieren, wenn jede Farbe oder Grösse auf einer eigenen URL liegt, aber identischen H1, Meta-Title und Canonical mit Geschwistern teilt. Google wählt 1 Variante zum Ranken; der Rest verliert Indexierung. Zwei Muster sind akzeptabel — entweder das eine oder das andere; sie zu mischen oder keines anzuwenden ist das Problem.</p>
+              <p><strong class="text-dark">Muster A — separate URLs pro Variante:</strong> jede Varianten-URL hat ihren eigenen selbstreferenzierenden Canonical, eigenes Product- und Offer-JSON-LD und Verlinkung über einen sichtbaren Farb- oder Grössen-Picker.</p>
               <p><strong class="text-dark">Muster B — einzelne URL mit <code class="font-mono text-sm bg-cream px-1">hasVariant</code>-Schema:</strong> eine URL pro Produkt, Varianten im JSON-LD-hasVariant-Array oder in einer Multi-Entry-offers-Liste abgebildet.</p>
               <p>Wir markieren Ihr aktuelles Muster, identifizieren welche Varianten Sichtbarkeit verlieren und spezifizieren den Fix pro Produkt-Template.</p>
             </div>
@@ -263,7 +270,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
   <Section bg="cream">
     <SectionHeader label="Preise" title="Wie viel kostet ein E-Commerce-SEO-Audit?" />
     <p class="text-base font-body text-gray leading-relaxed max-w-3xl mb-10">
-      Preise gestaffelt nach Katalog-Größe. Die SKU-Anzahl bestimmt Stichprobentiefe und Umsetzungskomplexität. Beim Bündeln mit einem Replatforming-Projekt erhalten Sie 50% Rabatt. Ein optionaler Retainer von 700 €/Monat deckt fortlaufendes Schema-Monitoring nach dem Audit.
+      Preise gestaffelt nach Katalog-Grösse. Die SKU-Anzahl bestimmt Stichprobentiefe und Umsetzungskomplexität. Beim Bündeln mit einem Replatforming-Projekt erhalten Sie 50% Rabatt. Ein optionaler Retainer von 800 CHF/Monat deckt fortlaufendes Schema-Monitoring nach dem Audit.
     </p>
 
     <div class="overflow-x-auto">
@@ -315,9 +322,9 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
           </tr>
           <tr class="border-t-2 border-navy/20 bg-cream">
             <td class="py-4 px-4 font-headline font-bold text-navy">Preis</td>
-            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">2.100 €</td>
-            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">3.000 €</td>
-            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">3.400 €</td>
+            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">2'500 CHF</td>
+            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">3'600 CHF</td>
+            <td class="py-4 px-4 text-center font-headline font-black text-navy text-xl">4'000 CHF</td>
           </tr>
           <tr>
             <td></td>
@@ -336,7 +343,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
       </div>
       <div class="bg-white border border-gray-light/40 rounded-lg p-6">
         <p class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-2">Schema-Monitoring</p>
-        <p class="text-sm font-body text-gray">700 €/Monat Retainer. Monatliche Re-Validierung über eine rotierende 10-SKU-Stichprobe, Regressions-Warnungen und Delta-Reporting.</p>
+        <p class="text-sm font-body text-gray">800 CHF/Monat Retainer. Monatliche Re-Validierung über eine rotierende 10-SKU-Stichprobe, Regressions-Warnungen und Delta-Reporting.</p>
       </div>
     </div>
   </Section>

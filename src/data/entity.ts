@@ -24,7 +24,7 @@ export const organizationSchema = {
   url: 'https://starkrank.com',
   logo: 'https://starkrank.com/SR-Logo-standard_high-res.png',
   description:
-    'Datengetriebene Digital-Marketing-Agentur mit Fokus auf KI-Suchoptimierung, technisches SEO und Performance-Marketing für den deutschen Mittelstand — Sitz im Raum Hannover.',
+    'Agentur für lokales SEO und KI-Suchsichtbarkeit in der Deutschschweiz — Sitz in Oberwil BL.',
   sameAs: [
     'https://www.linkedin.com/company/starkrank',
     'https://www.crunchbase.com/organization/starkrank',
@@ -48,13 +48,6 @@ export const organizationSchema = {
       email: 'info@starkrank.com',
       contactType: 'sales',
       areaServed: 'CH',
-      availableLanguage: ['German', 'English'],
-    },
-    {
-      '@type': 'ContactPoint',
-      email: 'kontakt@starkrank.com',
-      contactType: 'sales',
-      areaServed: 'DE',
       availableLanguage: ['German', 'English'],
     },
   ],

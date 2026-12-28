@@ -41,10 +41,10 @@ deliverables:
 
 Basel beherbergt eines der weltweit bedeutendsten Pharma- und Life-Sciences-Cluster. Entscheider bei Roche, Novartis und hunderten Zulieferern nutzen LinkedIn als primäre Plattform für Fachinhalte, Branchennews und Geschäftsanbahnung. Für B2B-Unternehmen in Basel ist LinkedIn kein optionaler Kanal — es ist der direkteste Weg zu Ihrer Zielgruppe.
 
-Unsere LinkedIn-Strategie geht über einfaches Sponsored-Content-Schalten hinaus: Wir segmentieren nach Funktion, Branche und Unternehmensgrösse, entwickeln Thought-Leadership-Formate und bauen mehrstufige Funnels auf, die von der ersten Impression bis zum qualifizierten Lead führen. Für die Google-Komponente empfehlen wir ergänzend unser [Google Ads Management](/ch-de/google-ads-basel/).
+Unsere LinkedIn-Strategie geht über einfaches Sponsored-Content-Schalten hinaus: Wir segmentieren nach Funktion, Branche und Unternehmensgrösse, entwickeln Thought-Leadership-Formate und bauen mehrstufige Funnels auf, die von der ersten Impression bis zum qualifizierten Lead führen. Für die Google-Komponente empfehlen wir ergänzend unser [Google Ads Management](/google-ads-basel/).
 
 ## Wie erreichen wir Zielgruppen in drei Ländern gleichzeitig?
 
 Basels einzigartige Lage am Dreiländereck bedeutet, dass Ihre Zielgruppen in der Schweiz, Deutschland und Frankreich sitzen. Eine einzige deutschsprachige Kampagne verpasst französische Entscheider im Elsass und internationale Fachkräfte, die auf Englisch suchen. Wir erstellen separate Kampagnenstrukturen pro Sprache und Land mit angepassten Kreativformaten und Gebotsstrategien.
 
-Cross-Border-Targeting auf Meta und LinkedIn ermöglicht präzise geografische Eingrenzung — von der Region Basel bis zu spezifischen PLZ-Gebieten in Süddeutschland und dem Elsass. Die Ergebnisse fliessen in eine kanalübergreifende Budgetsteuerung ein, die Social-Kampagnen eng mit unserem [Google Ads Management](/ch-de/google-ads-basel/) abstimmt — für eine optimale Verteilung über alle Plattformen.
+Cross-Border-Targeting auf Meta und LinkedIn ermöglicht präzise geografische Eingrenzung — von der Region Basel bis zu spezifischen PLZ-Gebieten in Süddeutschland und dem Elsass. Die Ergebnisse fliessen in eine kanalübergreifende Budgetsteuerung ein, die Social-Kampagnen eng mit unserem [Google Ads Management](/google-ads-basel/) abstimmt — für eine optimale Verteilung über alle Plattformen.

@@ -45,10 +45,10 @@ deliverables:
 
 Der Schweizer Google-Ads-Markt gehört zu den teuersten in Europa. Basler Unternehmen in Pharma, Finanzen und Chemie zahlen Spitzen-CPCs (Cost per Click — Kosten pro Klick), die mit generischen PPC-Kampagnenstrukturen (Pay-per-Click — Bezahlung pro Klick) schnell das Budget aufbrauchen. Broad-Match-Keywords lösen irrelevante Suchanfragen aus, schlecht strukturierte Anzeigengruppen verwässern Quality Scores, und die mehrsprachige Suchnachfrage am Dreiländereck wird komplett ignoriert.
 
-Effektives Google Ads Management in Basel erfordert eine Kampagnenarchitektur, die spezifisch für diesen Markt gebaut ist: enges Keyword-Clustering, aggressives Negativ-Keyword-Management, Geo-Targeting über Kantonsgrenzen hinweg und dreisprachige Anzeigentexte. Ergänzend empfehlen wir ein regelmässiges [Google Ads Audit](/ch-de/google-ads-audit-basel/), um Einsparpotenziale zu identifizieren.
+Effektives Google Ads Management in Basel erfordert eine Kampagnenarchitektur, die spezifisch für diesen Markt gebaut ist: enges Keyword-Clustering, aggressives Negativ-Keyword-Management, Geo-Targeting über Kantonsgrenzen hinweg und dreisprachige Anzeigentexte. Ergänzend empfehlen wir ein regelmässiges [Google Ads Audit](/google-ads-audit-basel/), um Einsparpotenziale zu identifizieren.
 
 ## Wie optimieren wir B2B-Kampagnen für Basels Pharma-Cluster?
 
 Pharma-Zulieferer und Life-Sciences-Dienstleister in Basel stehen vor einer besonderen Herausforderung: Die Keywords sind hochspezifisch, die Zielgruppe international und der Wettbewerb um Suchbegriffe wie «CRO Basel» oder «Pharma Lohnfertigung Schweiz» intensiv. Wir entwickeln Kampagnenstrukturen mit technischem Keyword-Mapping, das Fachbegriffe in drei Sprachen abdeckt.
 
-Für Unternehmen, die neben Google Ads auch auf Social-Media-Werbung setzen, stimmen wir Such- und Social-Kampagnen in einer gemeinsamen [Paid-Social-Strategie](/ch-de/paid-social-basel/) ab — so wird das Gesamtbudget optimal auf die leistungsstärksten Kanäle verteilt.
+Für Unternehmen, die neben Google Ads auch auf Social-Media-Werbung setzen, stimmen wir Such- und Social-Kampagnen in einer gemeinsamen [Paid-Social-Strategie](/paid-social-basel/) ab — so wird das Gesamtbudget optimal auf die leistungsstärksten Kanäle verteilt.

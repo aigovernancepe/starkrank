@@ -71,7 +71,7 @@ AI SEO und KI-Suchoptimierung bezeichnen dasselbe: die Disziplin, in den Antwort
 
 Eine Agentur für KI-Suchoptimierung sorgt dafür, dass ChatGPT, Google AI Overviews und Perplexity Ihr Unternehmen als Quelle nennen. Sie misst Ihre heutige KI-Sichtbarkeit, überwacht die Nennungen laufend und schliesst die technischen und inhaltlichen Lücken. In der Deutschschweiz kommen Schweizer Entitäts-Signale und revDSG-konformes Tracking dazu.
 
-Bei StarkRank läuft das in der Kette Score, Monitor, Optimize: zuerst die Bestandsaufnahme über sechs Dimensionen, dann das monatliche Tracking Ihrer Nennungen, dann die Umsetzung. Wo Sie heute stehen, zeigt der kostenlose [AI Search Optimization Check](/ch-de/aiso-check/).
+Bei StarkRank läuft das in der Kette Score, Monitor, Optimize: zuerst die Bestandsaufnahme über sechs Dimensionen, dann das monatliche Tracking Ihrer Nennungen, dann die Umsetzung. Wo Sie heute stehen, zeigt der kostenlose [AI Search Optimization Check](/aiso-check/).
 
 ## KI-Sichtbarkeit & Mentions: Score → Monitor → Optimize
 
@@ -85,7 +85,7 @@ Wir bündeln AI Search Optimization in drei aufeinander aufbauenden Leistungen. 
 
 ### Score — wie KI-sichtbar sind Sie heute?
 
-Jede Zusammenarbeit beginnt mit einer Bestandsaufnahme. Der **AI Search Optimization Score** bewertet sechs Dimensionen — Crawlability, Structure, Authority, Citability, Freshness und Measurability — und benennt nach Auswirkung geordnet, woran Ihre KI-Sichtbarkeit hängt. Das Ergebnis ist eine priorisierte Roadmap, keine generische Checkliste. Einen kostenlosen Schnellcheck finden Sie unter [AI Search Optimization Check](/ch-de/aiso-check/).
+Jede Zusammenarbeit beginnt mit einer Bestandsaufnahme. Der **AI Search Optimization Score** bewertet sechs Dimensionen — Crawlability, Structure, Authority, Citability, Freshness und Measurability — und benennt nach Auswirkung geordnet, woran Ihre KI-Sichtbarkeit hängt. Das Ergebnis ist eine priorisierte Roadmap, keine generische Checkliste. Einen kostenlosen Schnellcheck finden Sie unter [AI Search Optimization Check](/aiso-check/).
 
 ### Monitor — werden Sie genannt?
 
@@ -101,10 +101,10 @@ Ehrlichkeit vor Reichweite: Aggregierte Daten liefern wir für **Google AI Overv
 
 ## Was ist an AI SEO in der Schweiz anders?
 
-Für Schweizer Unternehmen kommen drei Schichten hinzu. Der **Markt**: Die Deutschschweiz hat eine eigene Suchlandschaft, in der KI-Antworten oft Schweizer Quellen bevorzugen. Die **Entität**: Schweizer Vertrauenssignale wie ein Handelsregister-Eintrag (Zefix), ein LocalSearch-Profil und eine .ch-Domain stärken, wie KI-Systeme Sie als Schweizer Anbieter einordnen. Das **Tracking**: Die Measurability-Dimension setzen wir [revDSG](/ch-de/glossar/#revdsg)-konform um — mit Consent Mode v2 und Schweizer Datenresidenz. Die technische Grundlage dafür deckt unser [SEO Audit Schweiz](/ch-de/services/seo-audit-schweiz/) ab; AI Search Optimization legt die KI-spezifische Schicht darüber.
+Für Schweizer Unternehmen kommen drei Schichten hinzu. Der **Markt**: Die Deutschschweiz hat eine eigene Suchlandschaft, in der KI-Antworten oft Schweizer Quellen bevorzugen. Die **Entität**: Schweizer Vertrauenssignale wie ein Handelsregister-Eintrag (Zefix), ein LocalSearch-Profil und eine .ch-Domain stärken, wie KI-Systeme Sie als Schweizer Anbieter einordnen. Das **Tracking**: Die Measurability-Dimension setzen wir [revDSG](/glossar/#revdsg)-konform um — mit Consent Mode v2 und Schweizer Datenresidenz. Die technische Grundlage dafür deckt unser [SEO Audit Schweiz](/services/seo-audit-schweiz/) ab; AI Search Optimization legt die KI-spezifische Schicht darüber.
 
 ## Wie unterscheidet sich AI SEO von klassischem SEO?
 
 Klassische Suchmaschinen ranken Seiten nach Backlinks und Relevanzsignalen. Grosse Sprachmodelle (Large Language Models) rufen stattdessen Inhalts-Chunks über semantische Embeddings ab und erzeugen daraus Antworten mit Quellenangabe. Eine Seite, die bei Google gut rankt, kann in einer KI-Antwort nie auftauchen, wenn ihr klare Struktur, Entitäts-Signale oder Crawler-Zugang fehlen — oft blockiert schon eine zu strenge robots.txt die KI-Crawler. AI Search Optimization legt die KI-spezifische Schicht über Ihr bestehendes SEO.
 
-Der Einstieg ist der Score als Audit, die laufende Optimierung läuft im Retainer ab 1'190 CHF/Monat. Alle Bänder stehen transparent unter [Preise](/ch-de/preise/seo/) — und im [kostenlosen Erstgespräch](/ch-de/kontakt/) sagen wir Ihnen direkt, ob ein Audit oder ein Retainer der bessere Einstieg für Ihren aktuellen Stand ist.
+Der Einstieg ist der Score als Audit, die laufende Optimierung läuft im Retainer ab 1'190 CHF/Monat. Alle Bänder stehen transparent unter [Preise](/preise/seo/) — und im [kostenlosen Erstgespräch](/kontakt/) sagen wir Ihnen direkt, ob ein Audit oder ein Retainer der bessere Einstieg für Ihren aktuellen Stand ist.
