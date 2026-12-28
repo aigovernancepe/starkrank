@@ -13,7 +13,7 @@ related:
   - "5-element-methodologie"
 sources:
   - label: "StarkRank — AI Search Optimization Check"
-    url: "https://starkrank.com/ch-de/aiso-check/"
+    url: "https://starkrank.com/aiso-check/"
 ---
 
 Der **AI Search Optimization Score** (AISO Score) ist eine StarkRank-eigene 6-Dimensionen-Diagnostik von 0 bis 100, die misst, wie gut eine Website für KI-Antwortmaschinen wie ChatGPT, Perplexity, Google AI Overviews und Microsoft Copilot zitierbar ist.

@@ -30,7 +30,7 @@ whyParagraphs:
   - "Als Spezialagentur für klassische und KI-gestützte Suche bauen wir Ihre Marke parallel in Google-Trefferlisten und in den generierten Antworten von ChatGPT, Perplexity und Google AI Overviews auf. Das ist der Suchkanal, der die nächste Welle der B2B-Beschaffungs-Recherche definiert — und der Hebel, in dem Zürcher Finanz- und Tech-Unternehmen oft noch fast vollständig blind sind."
 faq:
   - question: "Was kostet SEO und Online-Marketing in Zürich?"
-    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat; Zürcher Finanz-, Versicherungs- und SaaS-Mandate liegen wegen Compliance und Mehrsprachigkeit meist im Enterprise-Band ab 6'000 CHF/Monat. Alle Bänder unter /ch-de/preise/seo/. Die Erstberatung ist kostenlos."
+    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat; Zürcher Finanz-, Versicherungs- und SaaS-Mandate liegen wegen Compliance und Mehrsprachigkeit meist im Enterprise-Band ab 6'000 CHF/Monat. Alle Bänder unter /preise/seo/. Die Erstberatung ist kostenlos."
   - question: "Arbeitet StarkRank mit Zürcher Finanz- und Versicherungsunternehmen?"
     answer: "Ja, in Compliance-konformen Strukturen. Wir betreuen Banken, Vermögensverwalter und Versicherer mit klarer Trennung von Fach- und Laienkommunikation, FINMA-Pflichtangaben-Logik und revDSG-konformem Tracking. Spekulative Anlageempfehlungen oder beratungsähnliche Inhalte ohne aufsichtsrechtliche Freigabe gehören nicht in unseren Scope."
   - question: "Hat StarkRank ein Büro in Zürich?"
@@ -48,7 +48,7 @@ cta: "Kostenlose Erstberatung für Zürich anfordern"
 <svg class="w-5 h-5 shrink-0 text-blue transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
 </summary>
 
-Eine SEO-Agentur in Zürich baut digitale Sichtbarkeit für Unternehmen mit regionalem oder schweizweitem Marktfokus auf — mit [technischem SEO Audit](/ch-de/seo-audit-zuerich/), Content-Strategie, Linkaufbau und lokaler Optimierung für Google Maps und KI-Antworten. StarkRank verbindet das mit einer Spezialisierung auf Finanzdienstleistungen, Versicherung, Tech und professionelle Beratungsdienste.
+Eine SEO-Agentur in Zürich baut digitale Sichtbarkeit für Unternehmen mit regionalem oder schweizweitem Marktfokus auf — mit [technischem SEO Audit](/seo-audit-zuerich/), Content-Strategie, Linkaufbau und lokaler Optimierung für Google Maps und KI-Antworten. StarkRank verbindet das mit einer Spezialisierung auf Finanzdienstleistungen, Versicherung, Tech und professionelle Beratungsdienste.
 
 Der Einstieg ist immer dieselbe Frage: Wo sucht Ihre Zürcher Zielgruppe heute tatsächlich — auf Google, auf LinkedIn, in Branchenplattformen, in KI-Tools wie ChatGPT oder Perplexity? Aus der Antwort wird eine Roadmap mit datierten Meilensteinen. Banken brauchen FINMA-konforme Content-Pfade; Versicherer eine saubere Trennung von B2B- und B2C-Funnels; SaaS-Anbieter vor allem KI-Sichtbarkeit für die technische Vorrecherche; Beratungen Thought-Leadership-Sichtbarkeit, die zur tatsächlichen Expertise passt.
 
@@ -76,8 +76,8 @@ Für Zürcher Finanz- und Versicherungs-Anbieter kommt eine vierte Schicht dazu:
 
 Ein Zürcher Mandat startet fast immer mit einem abgegrenzten Audit, bevor über laufende Betreuung gesprochen wird. Das SEO Audit kostet 1'800 CHF als Festpreis (Standard-Setup bis 1'000 URLs). Ein E-E-A-T Audit — Experience, Expertise, Authoritativeness, Trustworthiness, also die Signale, an denen Google und KI-Systeme Quellen gewichten — liegt bei 1'500 CHF. Spezialisierte E-Commerce-SEO-Audits bewegen sich zwischen 2'500 CHF (Kataloge bis 1'000 SKUs) und 4'000 CHF (Enterprise mit 10'000+ SKUs).
 
-Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Zürcher Finanz-, Versicherungs- und etablierte SaaS-Mandate landen häufig im Enterprise-Band, weil Compliance-Anforderungen, Multi-Stack-Setups und mehrere Sprachen den Betreuungsaufwand erhöhen. Der vollständige Leistungsumfang je Band steht unter [/ch-de/preise/seo/](/ch-de/preise/seo/).
+Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Zürcher Finanz-, Versicherungs- und etablierte SaaS-Mandate landen häufig im Enterprise-Band, weil Compliance-Anforderungen, Multi-Stack-Setups und mehrere Sprachen den Betreuungsaufwand erhöhen. Der vollständige Leistungsumfang je Band steht unter [/preise/seo/](/preise/seo/).
 
-Wer in Zürich einen neuen Onlineshop bauen lässt statt einen bestehenden zu optimieren, findet unser schweizweites Festpreis-Angebot unter [Onlineshop erstellen lassen](/ch-de/onlineshop-erstellen-lassen/) — vier Stufen ab 3'900 CHF (Shopify-Build mit SEO-Fundament, TWINT, revDSG-Cookie-Logik).
+Wer in Zürich einen neuen Onlineshop bauen lässt statt einen bestehenden zu optimieren, findet unser schweizweites Festpreis-Angebot unter [Onlineshop erstellen lassen](/onlineshop-erstellen-lassen/) — vier Stufen ab 3'900 CHF (Shopify-Build mit SEO-Fundament, TWINT, revDSG-Cookie-Logik).
 
 </details>

@@ -1,44 +1,29 @@
 # StarkRank
 
-> Data-driven digital marketing agency specializing in AI search optimization, technical SEO, and performance media.
+> Swiss agency for local SEO and AI search visibility in the Deutschschweiz.
 
-StarkRank is a Swiss-founded digital marketing agency focused on Germany and the Deutschschweiz, with operations in Switzerland (Basel-Landschaft) and Germany (Hannover). We help businesses become visible, cited, and recommended by AI-powered search engines and traditional search platforms. Operated by StarkRank Feye (UID: CHE-220.283.724), a Swiss sole proprietorship.
+StarkRank is a Swiss digital marketing agency serving the German-speaking part of Switzerland (Deutschschweiz), based in Basel-Landschaft. We help Swiss businesses — especially medical practices, law and notary firms and wealth managers — get found locally on Google and cited by AI-powered search engines. Operated by StarkRank Feye (UID: CHE-220.283.724), a Swiss sole proprietorship. The site is in Swiss German (de-CH); prices are in CHF.
 
 ## Services
 
-StarkRank offers specialist services organised into five pillars:
+- [Lokale SEO Schweiz](https://starkrank.com/services/lokale-seo-schweiz/): Google Business Profile optimisation, NAP consistency, local citations, LocalBusiness schema and review management.
+- [SEO Audit Schweiz](https://starkrank.com/services/seo-audit-schweiz/): Crawl analysis, Core Web Vitals, structured data validation and AI crawler access.
+- [AI SEO & KI-Suchoptimierung Schweiz](https://starkrank.com/services/ai-seo-schweiz/): Visibility and citation strategy for ChatGPT, Perplexity, Google AI Overviews and Copilot.
+- [Google Ads Schweiz](https://starkrank.com/services/google-ads-schweiz/) and [Google Ads Audit](https://starkrank.com/services/google-ads-audit/)
+- [Webdesign Schweiz](https://starkrank.com/services/webdesign-schweiz/) and [Webagentur Schweiz](https://starkrank.com/services/webagentur-schweiz/)
+- [Pricing (CHF)](https://starkrank.com/preise/seo/)
 
-### Search & AI Intelligence
-- [AI Search Optimization](https://starkrank.com/en/services/ai-search-optimization/): Visibility audits and citation strategy for ChatGPT, Perplexity, Google AI Overviews, and Bing Copilot. Includes the proprietary AISO Score framework.
-- [Technical SEO Audit](https://starkrank.com/en/services/technical-seo-audit/): Crawl analysis, Core Web Vitals assessment, structured data validation, and AI crawler access verification.
-- [Local SEO Consulting](https://starkrank.com/en/services/local-seo-consulting/): Google Business Profile optimisation, NAP+W consistency, LocalBusiness schema, and review management.
+## Industries
 
-### Performance Media
-- [Google Ads Management](https://starkrank.com/en/services/google-ads-management/): Campaign setup, optimisation, and scaling for Search, Shopping, Display, and YouTube.
-- [Google Ads Audit](https://starkrank.com/en/services/google-ads-audit/): Account review identifying wasted spend, missed opportunities, and quick wins.
-- [Paid Social Strategy](https://starkrank.com/en/services/paid-social-strategy/): Paid campaigns on Meta, LinkedIn, and TikTok aligned with business goals.
+- [SEO für Ärzte](https://starkrank.com/seo-fuer-aerzte/)
+- [SEO für Zahnärzte](https://starkrank.com/seo-fuer-zahnaerzte/)
+- [SEO für Praxisgründer](https://starkrank.com/seo-fuer-praxisgruender/)
+- [SEO für Anwälte](https://starkrank.com/seo-fuer-anwaelte/)
+- [SEO für Notare](https://starkrank.com/seo-fuer-notare/)
+- [SEO für Vermögensverwalter](https://starkrank.com/seo-fuer-vermoegensverwalter/)
 
-### Digital PR
-- [Authority Link Building](https://starkrank.com/en/services/authority-link-building/): Strategic link acquisition from relevant, authoritative publications.
-
-### Content
-- [Content Marketing](https://starkrank.com/en/services/content-marketing/): Data-informed content programmes that build topical authority and drive organic growth.
-- [SEO Copywriting](https://starkrank.com/en/services/seo-copywriting/): Search-optimised copy that ranks and converts.
-- [Copywriting Audit](https://starkrank.com/en/services/copywriting-audit/): Review of existing copy for clarity, conversion, and search performance.
-
-### Data & Web
-- [Technical Web Design](https://starkrank.com/en/services/technical-web-design/): Performance-first website design built for speed, accessibility, and search.
-- [Performance Web Development](https://starkrank.com/en/services/performance-web-development/): Fast, accessible, and SEO-friendly web development.
-- [Google Analytics Consultancy](https://starkrank.com/en/services/google-analytics-consultancy/): GA4 setup, custom reporting, and data analysis.
-
-## Free Audits
-- [Free AISO Score](https://starkrank.com/en/aiso-score/)
-- [Free Google Ads Audit](https://starkrank.com/en/free-google-ads-audit/)
-- [Free Copywriting Audit](https://starkrank.com/en/free-copywriting-audit/)
-
-## Locations
+## Location
 - Switzerland: Basel-Landschaft — info@starkrank.com
-- Germany: Hannover — kontakt@starkrank.com
 
 ## Founder
 - Wilko Feye, Founder & Lead Strategist

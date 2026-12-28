@@ -49,4 +49,4 @@ Unser Ansatz beginnt mit einer dreisprachigen Lückenanalyse: Wo fehlt Content, 
 
 Für Pharma- und Life-Sciences-Unternehmen integrieren wir regulatorische Anforderungen direkt in den Content-Prozess. Für den Finanzsektor setzen wir auf revDSG-konforme Personalisierung. Und für den trinationalen Handel schaffen wir Content, der Entscheider in der Schweiz, Süddeutschland und Frankreich gleichermassen anspricht.
 
-Wir koordinieren die Content-Strategie mit unserer [SEO-Texterstellung](/ch-de/seo-texterstellung-basel/) für suchoptimierte Umsetzung, mit dem [Text-Audit](/ch-de/text-audit-basel/) für die Bewertung bestehender Inhalte und mit der [Zielgruppenanalyse](/ch-de/zielgruppenanalyse-basel/) für datenbasierte Themenfindung.
+Wir koordinieren die Content-Strategie mit unserer [SEO-Texterstellung](/seo-texterstellung-basel/) für suchoptimierte Umsetzung, mit dem [Text-Audit](/text-audit-basel/) für die Bewertung bestehender Inhalte und mit der [Zielgruppenanalyse](/zielgruppenanalyse-basel/) für datenbasierte Themenfindung.

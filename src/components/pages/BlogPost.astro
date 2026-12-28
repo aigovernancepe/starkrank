@@ -23,7 +23,6 @@ interface Props {
   ctaSubtitle?: string;
   primaryCTA?: CTA;
   secondaryCTA?: CTA;
-  hreflangAlternates?: { hreflang: string; href: string }[];
   schemas: Record<string, unknown>[];
   breadcrumbs: { label: string; href: string }[];
   locale?: string;
@@ -40,7 +39,6 @@ const {
   ctaSubtitle,
   primaryCTA = { label: 'Get Your Free AI Search Score', href: '/aiso-score/' },
   secondaryCTA = { label: 'Contact Us', href: '/contact/' },
-  hreflangAlternates = [],
   schemas,
   breadcrumbs,
   locale = 'en',
@@ -57,7 +55,7 @@ const aboutHrefMap: Record<string, string> = {
   en: '/en/about/',
   pe: '/pe/',
   de: '/ueber-uns/',
-  'ch-de': '/ch-de/ueber-uns/',
+  'ch-de': '/ueber-uns/',
 };
 const aboutHref = aboutHrefMap[locale] ?? aboutHrefMap.en;
 
@@ -88,9 +86,6 @@ const defaultCtaSubtitleMap: Record<string, string> = { en: 'Get a clear picture
   locale={locale}
   schema={schemas}
 >
-  {hreflangAlternates.map((alt) => (
-    <link slot="head" rel="alternate" hreflang={alt.hreflang} href={`https://starkrank.com${alt.href}`} />
-  ))}
 
   <!-- Hero -->
   <Section bg="cream">

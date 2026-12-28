@@ -63,7 +63,7 @@ Ein Agentur-Wechsel lohnt sich, wenn drei Signale zusammenkommen: Die Sichtbarke
 - **Intransparente Abrechnung:** Sie können nicht nachvollziehen, wofür die abgerechneten Stunden verwendet wurden.
 - **Vertragsende steht an:** Bevor Sie verlängern, lohnt sich ein unabhängiges Audit als Zweitmeinung — unabhängig davon, ob Sie am Ende wechseln oder bleiben.
 
-Wie Sie einen Wechsel konkret vorbereiten, lesen Sie in der FAQ unten. Für die Zweitmeinung selbst bietet sich ein [unabhängiges SEO-Audit](/ch-de/services/seo-audit-schweiz/) an, das Ihre aktuelle Betreuung ohne Eigeninteresse bewertet.
+Wie Sie einen Wechsel konkret vorbereiten, lesen Sie in der FAQ unten. Für die Zweitmeinung selbst bietet sich ein [unabhängiges SEO-Audit](/services/seo-audit-schweiz/) an, das Ihre aktuelle Betreuung ohne Eigeninteresse bewertet.
 
 ---
 
@@ -85,8 +85,8 @@ Die drei Retainer-Bänder im Detail:
 
 Vorsicht bei Pauschal-Angeboten unter 800 CHF: Sie zahlen meist für automatisierte Tool-Reports, nicht für strategische Arbeit. Die Differenz wird über Set-and-Forget kompensiert, die Sichtbarkeit folgt nicht.
 
-[Detail-Aufschlüsselung: Was kostet SEO in der Schweiz? →](/ch-de/blog/seo-kosten-schweiz/)
-[StarkRank Preise — alle Bänder transparent →](/ch-de/preise/seo/)
+[Detail-Aufschlüsselung: Was kostet SEO in der Schweiz? →](/blog/seo-kosten-schweiz/)
+[StarkRank Preise — alle Bänder transparent →](/preise/seo/)
 
 ### SEO Beratung vs. Retainer: Welches Budget passt?
 
@@ -114,7 +114,7 @@ Prüfen Sie, ob die Agentur in Ihrer Branche Erfahrung hat (z.B. B2B Maschinenba
 
 Ein Agentur-SEO-Check ist eine strukturierte Diagnose Ihrer Website-Sichtbarkeit, die zwischen kostenloser Schnellbewertung (1–2 Dimensionen, automatisiert) und vollständigem Audit (6–10 Dimensionen, manuell, 990–3'990 CHF) liegt. Ein seriöser Check umfasst mindestens: technisches Crawling, Index-Status, Top-Rankings im Vergleich zu zwei Wettbewerbern, Content-Lücken-Analyse sowie eine konkret formulierte Massnahmenliste mit Aufwands- und Effekt-Einschätzung. Was Sie nicht erhalten sollten: einen Standard-PDF-Report aus einem SEO-Tool, der nichts über Ihre Schweizer Branche aussagt.
 
-[Kostenloser AI Search Optimization Check (2 Dimensionen) →](/ch-de/aiso-check/)
+[Kostenloser AI Search Optimization Check (2 Dimensionen) →](/aiso-check/)
 
 ---
 
@@ -138,7 +138,7 @@ Für viele Schweizer Entscheider ist ein persönliches Treffen vor der Beauftrag
 
 ### 5. „Wie gehen Sie mit revDSG und Consent Mode um?"
 
-Das ist der Schweiz-spezifische Lackmustest. Die Agentur muss den Unterschied zwischen revDSG und DSGVO erklären können: andere Rechtsgrundlagen, EDÖB als Aufsichtsbehörde, eigene Anforderungen an Cookie-Einwilligungen und Bearbeitungs-Verzeichnis. Wenn sie nur „Wir machen DSGVO" sagt, versteht sie den Schweizer Markt nicht. Mehr zur Datenverarbeitung bei uns finden Sie in unserer [Datenschutzerklärung](/ch-de/datenschutz/).
+Das ist der Schweiz-spezifische Lackmustest. Die Agentur muss den Unterschied zwischen revDSG und DSGVO erklären können: andere Rechtsgrundlagen, EDÖB als Aufsichtsbehörde, eigene Anforderungen an Cookie-Einwilligungen und Bearbeitungs-Verzeichnis. Wenn sie nur „Wir machen DSGVO" sagt, versteht sie den Schweizer Markt nicht. Mehr zur Datenverarbeitung bei uns finden Sie in unserer [Datenschutzerklärung](/datenschutz/).
 
 ### 6. „Wie handhaben Sie Mehrsprachigkeit?"
 
@@ -150,7 +150,7 @@ In der Schweiz sind 90-Tage-Erstlaufzeiten angemessen, danach monatliche Kündba
 
 ### 8. „Wie gehen Sie mit KI-Suche um?"
 
-ChatGPT, Perplexity und Google AI Overviews gewinnen auch in der Deutschschweiz an Bedeutung. Schweizer Unternehmen, insbesondere in beratungsintensiven Branchen (Private Banking, Recht, Treuhand, Medizin), müssen sicherstellen, dass ihre Agentur einen konkreten Ansatz für KI-Suchoptimierung hat, nicht nur klassisches Google-SEO. Fragen Sie nach AISO-/LLMO-/GEO-Methodik und nach Beispielen für Citation-Erfolge. Mit unserem [kostenlosen AI Search Optimization Check](/ch-de/aiso-check/) bewerten wir Ihre KI-Suchbereitschaft in zwei Dimensionen.
+ChatGPT, Perplexity und Google AI Overviews gewinnen auch in der Deutschschweiz an Bedeutung. Schweizer Unternehmen, insbesondere in beratungsintensiven Branchen (Private Banking, Recht, Treuhand, Medizin), müssen sicherstellen, dass ihre Agentur einen konkreten Ansatz für KI-Suchoptimierung hat, nicht nur klassisches Google-SEO. Fragen Sie nach AISO-/LLMO-/GEO-Methodik und nach Beispielen für Citation-Erfolge. Mit unserem [kostenlosen AI Search Optimization Check](/aiso-check/) bewerten wir Ihre KI-Suchbereitschaft in zwei Dimensionen.
 
 ---
 
@@ -189,7 +189,7 @@ Die Begriffe AISO, GEO (Generative Engine Optimization) und LLMO (Large Language
 
 Praktisch heisst das: Ihre SEO Agentur sollte mindestens monatlich prüfen, in welchen Antworten ChatGPT und Perplexity Ihre Domain als Quelle nennen, und welche Wettbewerber-URLs sichtbar in Google AI Overviews sind. Auch Google Core Updates und gezielte Google Updates für KI-Antwortqualität wirken sich direkt auf Citation-Häufigkeit und klassische Rankings aus — eine Agentur ohne Update-Monitoring übersieht Volatilität, die für Sie geschäftsrelevant ist.
 
-[Kostenloser AI Search Optimization Check (2 Dimensionen) →](/ch-de/aiso-check/)
+[Kostenloser AI Search Optimization Check (2 Dimensionen) →](/aiso-check/)
 
 ---
 
@@ -257,5 +257,5 @@ Für Zürich, Bern, Basel und die übrige Deutschschweiz gibt es ausreichend qua
 
 ---
 
-[Kostenloser AI-Search-Check →](/ch-de/aiso-check/)
-[Was kostet SEO in der Schweiz? →](/ch-de/blog/seo-kosten-schweiz/)
+[Kostenloser AI-Search-Check →](/aiso-check/)
+[Was kostet SEO in der Schweiz? →](/blog/seo-kosten-schweiz/)

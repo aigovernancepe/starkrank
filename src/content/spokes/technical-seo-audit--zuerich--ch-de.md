@@ -47,4 +47,4 @@ Ein professionelles Audit entflechtet diese Konflikte. Für ein Zürcher Fintech
 
 Alle Empfehlungen werden unter Berücksichtigung des revidierten Schweizer Datenschutzgesetzes (revDSG) formuliert. Tracking-Konfigurationen verarbeiten ohne Einwilligung keine personenbezogenen Daten. Consent-Management wird so integriert, dass Core Web Vitals nicht auf der Strecke bleiben — ein häufiger Zielkonflikt, den wir quantitativ lösen statt nur zu behaupten. Schema-Markup exponiert keine sensiblen Kundendaten — besonders relevant für Versicherer und Private-Banking-Anbieter.
 
-Das technische Audit bildet das Fundament für die [KI-Suchoptimierung](/ch-de/ki-suchoptimierung-zuerich/) und die [Lokale SEO-Beratung](/ch-de/lokale-seo-beratung-zuerich/).
+Das technische Audit bildet das Fundament für die [KI-Suchoptimierung](/ki-suchoptimierung-zuerich/) und die [Lokale SEO-Beratung](/lokale-seo-beratung-zuerich/).

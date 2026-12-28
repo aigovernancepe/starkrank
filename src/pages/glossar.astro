@@ -7,7 +7,7 @@ import Button from '../components/ui/Button.astro';
 import { getCollection, render } from 'astro:content';
 import { getSelfLastModified } from '../utils/getLastModified';
 
-const allEntries = await getCollection('glossary', ({ data }) => data.locale === 'de');
+const allEntries = await getCollection('glossary', ({ data }) => data.locale === 'ch-de');
 
 const bucketOrder = ['methodology', 'industry-seo', 'ai-search', 'regulatory'] as const;
 const bucketLabels: Record<typeof bucketOrder[number], string> = {
@@ -22,7 +22,7 @@ const grouped = bucketOrder.map((bucket) => ({
   label: bucketLabels[bucket],
   entries: allEntries
     .filter((e) => e.data.bucket === bucket)
-    .sort((a, b) => a.data.term.localeCompare(b.data.term, 'de')),
+    .sort((a, b) => a.data.term.localeCompare(b.data.term, 'de-CH')),
 }));
 
 const renderedEntries = await Promise.all(
@@ -45,7 +45,7 @@ const definedTermSet = {
   name: 'StarkRank Glossar',
   description,
   url: `${baseUrl}/glossar/`,
-  inLanguage: 'de',
+  inLanguage: 'de-CH',
   hasDefinedTerm: allEntries.map((e) => ({
     '@type': 'DefinedTerm',
     '@id': `${baseUrl}/glossar/#${e.data.slug}`,
@@ -63,12 +63,12 @@ const breadcrumbs = [
 
 const lastModified = getSelfLastModified(import.meta.url);
 const lastModifiedIso = lastModified.toISOString().split('T')[0];
-const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'numeric', month: 'long' });
+const lastModifiedLabel = lastModified.toLocaleDateString('de-CH', { year: 'numeric', month: 'long' });
 
 const totalTerms = allEntries.length;
 ---
 
-<BaseLayout title={title} description={description} locale="de" schema={definedTermSet}>
+<BaseLayout title={title} description={description} locale="ch-de" schema={definedTermSet}>
   <!-- Hero -->
   <Section bg="cream">
     <Breadcrumbs items={breadcrumbs} />

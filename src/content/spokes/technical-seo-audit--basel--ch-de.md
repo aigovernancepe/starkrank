@@ -63,13 +63,13 @@ Für Anwälte, Treuhänder und Gesundheitsanbieter prüfen wir zusätzlich, ob d
 
 ## Was kostet ein SEO Audit in Basel?
 
-Die Tarife sind nach Site-Grösse gestaffelt und vollständig transparent unter [/ch-de/preise/seo/](/ch-de/preise/seo/) publiziert — Festpreis nach Briefing, keine offene Aufwandsschätzung:
+Die Tarife sind nach Site-Grösse gestaffelt und vollständig transparent unter [/preise/seo/](/preise/seo/) publiziert — Festpreis nach Briefing, keine offene Aufwandsschätzung:
 
 - **SEO Audit Standard** (bis 1'000 URLs, bis zwei Sprachen): 1'800 CHF
 - **SEO Audit Mittelstand** (1'000–5'000 URLs, multi-CMS oder Headless): 3'000 CHF
 - **SEO Audit Enterprise** (5'000+ URLs, internationale Multi-Domain): ab 5'000 CHF
 - **Pre-Deploy SEO Check** vor Launch oder Migration (bis 30 URLs): 500 CHF pauschal
 
-Wer zuerst eine kostenlose Orientierung sucht, startet mit dem [AI Search Optimization Check](/ch-de/aiso-check/). Den nationalen Kontext und den vollständigen Kriterienkatalog finden Sie auf der Übersichtsseite [SEO Audit Schweiz](/ch-de/services/seo-audit-schweiz/).
+Wer zuerst eine kostenlose Orientierung sucht, startet mit dem [AI Search Optimization Check](/aiso-check/). Den nationalen Kontext und den vollständigen Kriterienkatalog finden Sie auf der Übersichtsseite [SEO Audit Schweiz](/services/seo-audit-schweiz/).
 
-Das technische Audit bildet das Fundament für die [KI-Suchoptimierung](/ch-de/ki-suchoptimierung-basel/) und die [Lokale SEO-Beratung](/ch-de/lokale-seo-beratung-basel/).
+Das technische Audit bildet das Fundament für die [KI-Suchoptimierung](/ki-suchoptimierung-basel/) und die [Lokale SEO-Beratung](/lokale-seo-beratung-basel/).

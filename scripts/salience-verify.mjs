@@ -9,7 +9,7 @@
 //   npm run salience -- https://6548bf1a.starkrank.pages.dev/services/seo-audit-agentur/ --locale de --targets "SEO Audit Agentur,AISO Score,StarkRank"
 //
 // Flags:
-//   --locale {de|ch-de}   Override locale (default: auto-detect from filename or 'de')
+//   --locale {de|ch-de}   Override locale (default: auto-detect from filename or 'ch-de')
 //   --targets "a,b,c"     Override target entities (default: title + schemaAbout + schemaMentions from frontmatter)
 //   --top N               Top-N table size (default: 15)
 //
@@ -48,7 +48,7 @@ let text, targets, sourceLabel;
 if (isUrl) {
   ({ text, targets } = await fromUrl(input));
   sourceLabel = input;
-  if (!locale) locale = input.includes('/ch-de/') ? 'ch-de' : 'de';
+  if (!locale) locale = 'ch-de'; // CH-only site since 2026-12
 } else {
   const filePath = path.resolve(input);
   const md = await fs.readFile(filePath, 'utf-8');
@@ -59,7 +59,7 @@ if (isUrl) {
   if (!locale) {
     if (filePath.includes('--ch-de.md')) locale = 'ch-de';
     else if (filePath.includes('--de.md')) locale = 'de';
-    else locale = 'de';
+    else locale = 'ch-de';
   }
 }
 

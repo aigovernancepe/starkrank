@@ -45,10 +45,10 @@ deliverables:
 
 Der Zürcher Paid-Search-Markt gehört zu den teuersten in Europa. In Finanz-, Versicherungs- und Consulting-Keywords zahlen Werbetreibende erfahrungsgemäss zweistellige bis niedrig dreistellige CPCs (Cost per Click — Kosten pro Klick). Generische PPC-Kampagnenstrukturen (Pay-per-Click — Bezahlung pro Klick) mit Broad-Match-Keywords und weiten Anzeigengruppen brennen in diesem Umfeld Budget ohne Gegenleistung.
 
-Effektives Google-Ads-Management in Zürich erfordert eine Kampagnenarchitektur, die spezifisch für dieses Preisumfeld gebaut ist: enges Keyword-Clustering, disziplinierte Negativ-Keyword-Pflege, sauberes Geo-Targeting (Kanton Zürich vs. Grossraum vs. DACH) und Anzeigentexte, die Quality-Score-Diskrepanzen vermeiden. Ergänzend empfehlen wir ein regelmässiges [Google-Ads-Audit](/ch-de/google-ads-audit-zuerich/), um Budgetlecks zu identifizieren.
+Effektives Google-Ads-Management in Zürich erfordert eine Kampagnenarchitektur, die spezifisch für dieses Preisumfeld gebaut ist: enges Keyword-Clustering, disziplinierte Negativ-Keyword-Pflege, sauberes Geo-Targeting (Kanton Zürich vs. Grossraum vs. DACH) und Anzeigentexte, die Quality-Score-Diskrepanzen vermeiden. Ergänzend empfehlen wir ein regelmässiges [Google-Ads-Audit](/google-ads-audit-zuerich/), um Budgetlecks zu identifizieren.
 
 ## Wie kalibrieren wir Kampagnen für Zürichs Finanz- und Versicherungscluster?
 
 Private Banks, Versicherer und Broker am Paradeplatz konkurrieren um hochspezifische Keywords, bei denen jeder einzelne Klick einen Beratungstermin wert sein muss, damit die Kampagne wirtschaftlich bleibt. Wir arbeiten mit Custom-Conversions, CRM-basierten Offline-Events (Meeting-Buchung, qualifizierter Lead, Mandatsabschluss) und Gebotsstrategien, die nicht auf Klicks, sondern auf Mandatswert optimieren.
 
-Für Unternehmen, die neben Google Ads auch in Paid Social investieren, koordinieren wir die Kanal-Allokation mit der [Paid-Social-Strategie](/ch-de/paid-social-zuerich/) — Budget fliesst dort, wo die Einheit Pipeline am günstigsten ist, nicht dort, wo es traditionell ausgegeben wurde.
+Für Unternehmen, die neben Google Ads auch in Paid Social investieren, koordinieren wir die Kanal-Allokation mit der [Paid-Social-Strategie](/paid-social-zuerich/) — Budget fliesst dort, wo die Einheit Pipeline am günstigsten ist, nicht dort, wo es traditionell ausgegeben wurde.

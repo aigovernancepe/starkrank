@@ -41,7 +41,7 @@ deliverables:
 
 Zürich ist das Schweizer Zentrum für institutionelle Finanzdienstleistungen, Versicherung, Professional Services und Enterprise-Tech. Entscheider in diesen Branchen — Private Banker, CIOs, Underwriter, Managing Directors, Head-of-Rollen in Beratungshäusern — sind auf LinkedIn aktiv präsent und nutzen die Plattform für Fachinhalte, Peer-Dialog und Geschäftsanbahnung. Für Zürcher B2B-Unternehmen ist LinkedIn kein optionaler Kanal; es ist der direkteste Weg zu Ihrer Zielgruppe.
 
-Unsere LinkedIn-Strategie geht über Sponsored Content hinaus: Wir segmentieren nach Funktion, Seniorität und Unternehmenskonto, setzen Thought-Leader-Ads für Executive-Präsenz ein, bauen Account-Based-Audiences für institutionelle Zielsegmente und entwickeln Funnel-Sequenzen, die von der ersten Content-Impression bis zum qualifizierten Erstgespräch führen. Für die Google-Komponente empfehlen wir ergänzend unser [Google Ads Management](/ch-de/google-ads-zuerich/).
+Unsere LinkedIn-Strategie geht über Sponsored Content hinaus: Wir segmentieren nach Funktion, Seniorität und Unternehmenskonto, setzen Thought-Leader-Ads für Executive-Präsenz ein, bauen Account-Based-Audiences für institutionelle Zielsegmente und entwickeln Funnel-Sequenzen, die von der ersten Content-Impression bis zum qualifizierten Erstgespräch führen. Für die Google-Komponente empfehlen wir ergänzend unser [Google Ads Management](/google-ads-zuerich/).
 
 ## Wie kalibrieren wir Paid Social für institutionelle Zürcher Zielgruppen?
 

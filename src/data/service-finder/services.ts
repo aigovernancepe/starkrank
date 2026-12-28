@@ -3,7 +3,7 @@ import type { ServiceDef } from './types';
 // URL mapping verified against live site (firecrawl map 2026-03-29)
 // EN: /services/* hub pages
 // DE: /{service}-hannover city pages
-// CH-DE: /ch-de/{service}-basel city pages
+// CH-DE: /{service}-basel city pages
 // PE: /pe/{service}-lima city pages
 
 export const services: ServiceDef[] = [
@@ -14,7 +14,7 @@ export const services: ServiceDef[] = [
       en: '/services/ai-search-optimization/',
       es: '/pe/busqueda-ia-lima/',
       de: '/ki-suchoptimierung-hannover/',
-      'ch-de': '/ch-de/ki-suchoptimierung-basel/',
+      'ch-de': '/ki-suchoptimierung-basel/',
     },
   },
   {
@@ -24,7 +24,7 @@ export const services: ServiceDef[] = [
       en: '/free-aiso-score/',
       es: '/pe/apareces-en-google/',
       de: '/aiso-check/',
-      'ch-de': '/ch-de/aiso-check/',
+      'ch-de': '/aiso-check/',
     },
   },
   {
@@ -34,7 +34,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -44,7 +44,7 @@ export const services: ServiceDef[] = [
       en: '/services/technical-seo-audit/',
       es: '/pe/auditoria-seo-lima/',
       de: '/seo-audit-hannover/',
-      'ch-de': '/ch-de/seo-audit-basel/',
+      'ch-de': '/seo-audit-basel/',
     },
   },
   {
@@ -54,7 +54,7 @@ export const services: ServiceDef[] = [
       en: '/services/content-marketing-agentur/',
       es: '/pe/marketing-contenidos-lima/',
       de: '/content-marketing-hannover/',
-      'ch-de': '/ch-de/content-marketing-basel/',
+      'ch-de': '/content-marketing-basel/',
     },
   },
   {
@@ -64,7 +64,7 @@ export const services: ServiceDef[] = [
       en: '/free-google-ads-audit/',
       es: '/pe/auditoria-google-ads-lima/',
       de: '/google-ads-audit-hannover/',
-      'ch-de': '/ch-de/google-ads-audit-basel/',
+      'ch-de': '/google-ads-audit-basel/',
     },
   },
   {
@@ -74,7 +74,7 @@ export const services: ServiceDef[] = [
       en: '/services/google-ads-management/',
       es: '/pe/google-ads-lima/',
       de: '/google-ads-hannover/',
-      'ch-de': '/ch-de/google-ads-basel/',
+      'ch-de': '/google-ads-basel/',
     },
   },
   {
@@ -91,7 +91,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -100,7 +100,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/authority-link-building/',
       de: '/services/linkaufbau-agentur/',
-      'ch-de': '/ch-de/services/seo-audit-schweiz/',
+      'ch-de': '/services/seo-audit-schweiz/',
     },
   },
   {
@@ -109,7 +109,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/content-marketing-agentur/',
       de: '/content-marketing-hannover/',
-      'ch-de': '/ch-de/content-marketing-basel/',
+      'ch-de': '/content-marketing-basel/',
     },
   },
   {
@@ -119,7 +119,7 @@ export const services: ServiceDef[] = [
       en: '/services/technical-web-design/',
       es: '/pe/diseno-web-lima/',
       de: '/webdesign-hannover/',
-      'ch-de': '/ch-de/webdesign-basel/',
+      'ch-de': '/webdesign-basel/',
     },
   },
   {
@@ -128,7 +128,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/google-analytics-consultancy/',
       de: '/analytics-beratung-hannover/',
-      'ch-de': '/ch-de/analytics-beratung-basel/',
+      'ch-de': '/analytics-beratung-basel/',
     },
   },
   {
@@ -137,7 +137,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/ai-search-optimization/',
       de: '/ki-suchoptimierung-hannover/',
-      'ch-de': '/ch-de/ki-suchoptimierung-basel/',
+      'ch-de': '/ki-suchoptimierung-basel/',
     },
   },
   {
@@ -146,7 +146,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/content-marketing-agentur/',
       de: '/content-marketing-hannover/',
-      'ch-de': '/ch-de/content-marketing-basel/',
+      'ch-de': '/content-marketing-basel/',
     },
   },
   {
@@ -155,7 +155,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/technical-seo-audit/',
       de: '/seo-audit-hannover/',
-      'ch-de': '/ch-de/seo-audit-basel/',
+      'ch-de': '/seo-audit-basel/',
     },
   },
   {
@@ -165,7 +165,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -175,7 +175,7 @@ export const services: ServiceDef[] = [
       en: '/free-aiso-score/',
       es: '/pe/apareces-en-google/',
       de: '/aiso-check/',
-      'ch-de': '/ch-de/aiso-check/',
+      'ch-de': '/aiso-check/',
     },
   },
   {
@@ -185,7 +185,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -195,7 +195,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -204,7 +204,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/technical-seo-audit/',
       de: '/seo-audit-hannover/',
-      'ch-de': '/ch-de/seo-audit-basel/',
+      'ch-de': '/seo-audit-basel/',
     },
   },
   {
@@ -213,7 +213,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/local-seo-consulting/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -222,7 +222,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/google-analytics-consultancy/',
       de: '/analytics-beratung-hannover/',
-      'ch-de': '/ch-de/analytics-beratung-basel/',
+      'ch-de': '/analytics-beratung-basel/',
     },
   },
   {
@@ -232,7 +232,7 @@ export const services: ServiceDef[] = [
       en: '/services/local-seo-consulting/',
       es: '/pe/seo-local-lima/',
       de: '/lokale-seo-beratung-hannover/',
-      'ch-de': '/ch-de/lokale-seo-beratung-basel/',
+      'ch-de': '/lokale-seo-beratung-basel/',
     },
   },
   {
@@ -249,7 +249,7 @@ export const services: ServiceDef[] = [
     links: {
       en: '/services/technical-seo-audit/',
       de: '/seo-audit-hannover/',
-      'ch-de': '/ch-de/seo-audit-basel/',
+      'ch-de': '/seo-audit-basel/',
     },
   },
 ];

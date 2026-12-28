@@ -2,18 +2,17 @@
 import LandingLayout from '../layouts/LandingLayout.astro';
 import Section from '../components/ui/Section.astro';
 import LeadForm from '../components/ui/LeadForm.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
 
-const title = 'Kostenloser Google-Ads-Audit: 9 Punkte | StarkRank';
+const title = 'Kostenloser Google-Ads-Audit | StarkRank Schweiz';
 const description = 'Verbrennt Ihr Google-Ads-Budget? Unsere kostenlose 9-Bereiche-Diagnose zeigt ungenutzte Chancen und schnelle Verbesserungen. Kein Kontozugriff nötig.';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Kostenloser Google Ads Check — 9-Bereiche-Diagnose',
-  description: 'Kostenlose 9-Bereiche-Google-Ads-Diagnose. Deckt ungenutztes Keyword-Potenzial, CPC-Effizienz, Landingpage-Performance und Organic/Paid-Überschneidungen auf.',
+  description: 'Kostenlose 9-Bereiche-Google-Ads-Diagnose für Schweizer Unternehmen. Deckt ungenutztes Keyword-Potenzial, CPC-Effizienz, Landingpage-Performance und Organic/Paid-Überschneidungen auf.',
   url: 'https://starkrank.com/kostenloser-google-ads-check/',
-  inLanguage: 'de-DE',
+  inLanguage: 'de-CH',
   isPartOf: {
     '@type': 'WebSite',
     name: 'StarkRank',
@@ -25,13 +24,13 @@ const webPageSchema = {
     description: '9-Bereiche-Google-Ads-Diagnose mit Wettbewerbsanalyse. Umfasst Keyword-Chancen, CPC-Effizienz, Landingpage-Performance und Organic/Paid-Überschneidungen.',
     provider: {
       '@type': 'Organization',
-      name: 'StarkRank',
+      name: 'StarkRank Feye',
       url: 'https://starkrank.com',
     },
     offers: {
       '@type': 'Offer',
       price: '0',
-      priceCurrency: 'EUR',
+      priceCurrency: 'CHF',
       description: 'Kostenlose 9-Bereiche-Google-Ads-Diagnose',
     },
   },
@@ -66,13 +65,10 @@ const auditAreas = [
   description={description}
   ogImage="/images/ads-audit-preview.png"
   schema={schemas}
-  locale="de"
+  locale="ch-de"
   backLink={{ label: 'Zurück zu den Dienstleistungen', href: '/services/#performance-media' }}
 >
   <Fragment slot="head">
-    {landingHreflangPairs['kostenloser-google-ads-check'].map(({ hreflang, href }) => (
-      <link rel="alternate" hreflang={hreflang} href={href} />
-    ))}
   </Fragment>
 
   <!-- Hero + Form -->
@@ -84,10 +80,10 @@ const auditAreas = [
           Arbeitet Ihr Google-Ads-Budget hart genug?
         </h1>
         <p class="mt-6 text-lg font-body text-gray leading-relaxed">
-          Die meisten Unternehmen verschwenden 20 bis 40 Prozent ihres Google-Ads-Budgets durch irrelevante Klicks, schwaches Keyword-Targeting und Landingpages, die nicht konvertieren. Unsere kostenlose 9-Bereiche-Diagnose zeigt Ihnen genau, wohin das Geld fließt — und wohin es fließen sollte.
+          Die meisten Unternehmen verschwenden 20 bis 40 Prozent ihres Google-Ads-Budgets durch irrelevante Klicks, schwaches Keyword-Targeting und Landingpages, die nicht konvertieren. Unsere kostenlose 9-Bereiche-Diagnose zeigt Ihnen genau, wohin das Geld fliesst — und wohin es fliessen sollte.
         </p>
         <p class="mt-4 text-base font-body text-dark font-semibold">
-          Funktioniert mit oder ohne aktives Google-Ads-Konto.
+          Funktioniert mit oder ohne aktives Google-Ads-Konto. Datenverarbeitung in der Schweiz.
         </p>
 
         <!-- Value bullets -->
@@ -100,7 +96,7 @@ const auditAreas = [
             </div>
             <div class="flex items-start gap-3">
               <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
-              <p class="text-base font-body text-gray"><strong class="text-dark">Welche Keywords die Investition wert sind</strong> — Wir identifizieren High-Intent-Keywords mit starker kommerzieller Relevanz und vertretbaren CPCs in Ihrem Markt</p>
+              <p class="text-base font-body text-gray"><strong class="text-dark">Welche Keywords die Investition wert sind</strong> — Wir identifizieren High-Intent-Keywords mit starker kommerzieller Relevanz und vertretbaren CPCs im Schweizer Markt</p>
             </div>
             <div class="flex items-start gap-3">
               <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
@@ -113,7 +109,7 @@ const auditAreas = [
       <!-- Form -->
       <div id="kostenloser-google-ads-check-formular" class="bg-white border border-gray-light/40 rounded-lg p-8 shadow-lg">
         <h2 class="text-2xl font-headline font-black text-navy mb-6">Kostenlosen Google Ads Check anfordern</h2>
-        <LeadForm formType="google-ads" locale="de" />
+        <LeadForm formType="google-ads" locale="ch-de" />
       </div>
     </div>
   </Section>
@@ -126,7 +122,7 @@ const auditAreas = [
         9 Bereiche der Paid-Search-Performance
       </h2>
       <p class="text-base font-body text-gray leading-relaxed mb-8">
-        Unsere Diagnose deckt 9 Bereiche der Paid-Search-Performance ab — mit Wettbewerbsanalyse-Daten, nicht mit Ihrem Ads-Konto. Das heißt: Wir können Ihren Markt auditieren, auch wenn Sie noch keine Ads schalten.
+        Unsere Diagnose deckt 9 Bereiche der Paid-Search-Performance ab — mit Wettbewerbsanalyse-Daten, nicht mit Ihrem Ads-Konto. Das heisst: Wir können Ihren Markt auditieren, auch wenn Sie noch keine Ads schalten.
       </p>
 
       <div class="overflow-x-auto">
@@ -159,7 +155,7 @@ const auditAreas = [
         Warum wir keinen Kontozugriff brauchen
       </h2>
       <p class="text-base font-body text-gray leading-relaxed mb-6">
-        Klassische Google-Ads-Audits verlangen Login-Zugriff auf Ihr Konto. Unser Check nicht. Wir nutzen Wettbewerbsanalyse-Tools (DataForSEO SERP-Analyse, Keyword-Daten und Traffic-Schätzung), um Ihren Markt von außen zu analysieren. Das bedeutet:
+        Klassische Google-Ads-Audits verlangen Login-Zugriff auf Ihr Konto. Unser Check nicht. Wir nutzen Wettbewerbsanalyse-Tools (DataForSEO SERP-Analyse, Keyword-Daten und Traffic-Schätzung), um Ihren Markt von aussen zu analysieren. Das bedeutet:
       </p>
       <div class="space-y-4">
         <div class="flex items-start gap-3">
@@ -168,7 +164,7 @@ const auditAreas = [
         </div>
         <div class="flex items-start gap-3">
           <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
-          <p class="text-base font-body text-gray"><strong class="text-dark">Auch für Nicht-Werbetreibende</strong> — Sie erwägen Google Ads? Wir zeigen Ihnen, ob sich der Einsatz lohnt, bevor Sie einen Euro ausgeben</p>
+          <p class="text-base font-body text-gray"><strong class="text-dark">Auch für Nicht-Werbetreibende</strong> — Sie erwägen Google Ads? Wir zeigen Ihnen, ob sich der Einsatz lohnt, bevor Sie einen Franken ausgeben</p>
         </div>
         <div class="flex items-start gap-3">
           <span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span>
@@ -235,15 +231,15 @@ const auditAreas = [
             <tr>
               <td class="py-3 pr-4 font-headline font-bold text-navy">Preis</td>
               <td class="py-3 px-4 text-center font-headline font-bold text-navy">Kostenlos</td>
-              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 1.000 €</td>
-              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 2.000 €/Monat</td>
+              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 1'000 CHF</td>
+              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 2'000 CHF/Monat</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <p class="mt-6 text-base font-body text-gray">
-        <a href="/services/google-ads-betreuung/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserer Google-Ads-Betreuung &rarr;</a>
+        <a href="/services/google-ads-schweiz/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserer Google-Ads-Betreuung &rarr;</a>
       </p>
     </div>
   </Section>
@@ -280,7 +276,7 @@ const auditAreas = [
         Schluss mit dem Rätselraten.
       </h2>
       <p class="mt-4 text-lg font-body text-gray-light">
-        Jeder Tag verschwendetes Ad-Budget ist Geld, das in konvertierende Keywords hätte fließen können. Der Check ist in 2 Minuten angefordert und liefert verwertbare Erkenntnisse innerhalb von 48 Stunden.
+        Jeder Tag verschwendetes Ad-Budget ist Geld, das in konvertierende Keywords hätte fliessen können. Der Check ist in 2 Minuten angefordert und liefert verwertbare Erkenntnisse innerhalb von 48 Stunden.
       </p>
       <div class="mt-8">
         <a

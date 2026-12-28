@@ -26,9 +26,9 @@ faq:
     answer: "Achten Sie auf: Schweizer Referenzen, namentlichen Ansprechpartner, persönliche Treffen, revDSG-Verständnis und transparente Preise ohne 12-Monats-Bindung."
 ---
 
-Schweizer Unternehmen investieren typischerweise zwischen 3'000 und 8'000 CHF pro Monat in professionelle Suchmaschinenoptimierung. Die Spanne ist breit — der Schweizer Markt hat höhere Qualitätserwartungen, strengere Datenschutzanforderungen ([revDSG](/ch-de/glossar/#revdsg)) und oft mehrsprachige Anforderungen (DE/FR/IT). Was Sie konkret benötigen, hängt von Ihrer Branche, der Wettbewerbsintensität in Ihrem Kanton und Ihrer digitalen Ausgangssituation ab.
+Schweizer Unternehmen investieren typischerweise zwischen 3'000 und 8'000 CHF pro Monat in professionelle Suchmaschinenoptimierung. Die Spanne ist breit — der Schweizer Markt hat höhere Qualitätserwartungen, strengere Datenschutzanforderungen ([revDSG](/glossar/#revdsg)) und oft mehrsprachige Anforderungen (DE/FR/IT). Was Sie konkret benötigen, hängt von Ihrer Branche, der Wettbewerbsintensität in Ihrem Kanton und Ihrer digitalen Ausgangssituation ab.
 
-Dieser Leitfaden zeigt Ihnen ehrlich, was jede Preisstufe beinhaltet, welche verschiedenen Faktoren die SEO Kosten in der Schweiz beeinflussen und wo Schweizer Unternehmen regelmässig Geld verbrennen oder zu wenig investieren. Die eigenen Retainer-Bänder von StarkRank sind auf der [Preisseite](/ch-de/preise/seo/) transparent aufgelistet — ab CHF 1'190 pro Monat für Solo- und Kleinunternehmen bis ab 6'000 CHF pro Monat für Enterprise- und Multi-Standort-Mandate.
+Dieser Leitfaden zeigt Ihnen ehrlich, was jede Preisstufe beinhaltet, welche verschiedenen Faktoren die SEO Kosten in der Schweiz beeinflussen und wo Schweizer Unternehmen regelmässig Geld verbrennen oder zu wenig investieren. Die eigenen Retainer-Bänder von StarkRank sind auf der [Preisseite](/preise/seo/) transparent aufgelistet — ab CHF 1'190 pro Monat für Solo- und Kleinunternehmen bis ab 6'000 CHF pro Monat für Enterprise- und Multi-Standort-Mandate.
 
 ---
 
@@ -57,7 +57,7 @@ Eine Schweizer SEO-Agentur bündelt typischerweise mehrere Leistungen im monatli
 
 Ein umfassender SEO Audit ist die Baseline jeder seriösen SEO-Betreuung. Die Kosten für ein SEO-Audit liegen in der Schweiz üblicherweise zwischen CHF 1'800 und 5'000+ — abhängig vom Umfang der zu prüfenden Website. Im Audit enthalten sind technische Analyse (Crawling, Indexierung, Core Web Vitals), On-Page-Bewertung, Backlink-Profil-Check, Wettbewerbsanalyse und priorisierte Handlungsempfehlungen.
 
-Spezialisierte Audits können zusätzlich beauftragt werden: Ein Pre-Launch-Audit (ab CHF 500 für bis zu 30 URLs vor dem Launch einer neuen Site) oder ein E-E-A-T-Audit ([Experience-Expertise-Authoritativeness-Trustworthiness](/ch-de/glossar/#eeat), ab CHF 1'500 für 10 Seiten) prüfen spezifische Aspekte tiefer.
+Spezialisierte Audits können zusätzlich beauftragt werden: Ein Pre-Launch-Audit (ab CHF 500 für bis zu 30 URLs vor dem Launch einer neuen Site) oder ein E-E-A-T-Audit ([Experience-Expertise-Authoritativeness-Trustworthiness](/glossar/#eeat), ab CHF 1'500 für 10 Seiten) prüfen spezifische Aspekte tiefer.
 
 ### Technische SEO-Optimierung
 
@@ -71,7 +71,7 @@ Die Keyword-Recherche bildet das Fundament jeder SEO-Strategie. Möchten Sie nic
 
 ### On-Page-Optimierung
 
-[On-Page-Optimierung](/ch-de/glossar/#onpage-seo) umfasst Title-Tags, Meta-Descriptions, H1–H6-Hierarchie, interne Verlinkung, Bildoptimierung und die semantische Tiefe einzelner Seiten. In der Schweiz kostet die On-Page-Optimierung pro Seite üblicherweise CHF 200–500 — abhängig von der Textlänge und dem Recherche-Aufwand. Für eine umfassende On-Page-Optimierung von 10–20 Leistungsseiten sollten Sie CHF 3'000–8'000 als Einmalprojekt einplanen.
+[On-Page-Optimierung](/glossar/#onpage-seo) umfasst Title-Tags, Meta-Descriptions, H1–H6-Hierarchie, interne Verlinkung, Bildoptimierung und die semantische Tiefe einzelner Seiten. In der Schweiz kostet die On-Page-Optimierung pro Seite üblicherweise CHF 200–500 — abhängig von der Textlänge und dem Recherche-Aufwand. Für eine umfassende On-Page-Optimierung von 10–20 Leistungsseiten sollten Sie CHF 3'000–8'000 als Einmalprojekt einplanen.
 
 ### Content-Erstellung
 
@@ -86,11 +86,11 @@ Wer mit ChatGPT generierten Content ohne Lektorat publiziert, spart kurzfristig 
 
 ### Linkaufbau und Off-Page-SEO
 
-[Off-Page-SEO](/ch-de/glossar/#offpage-seo) — primär Linkaufbau — ist der teuerste laufende Posten. In der Schweiz kostet qualifizierter Linkaufbau CHF 1'000–4'000 pro Monat. Pro qualitativ hochwertigem Backlink aus relevanten Schweizer Medien oder Branchenportalen sind CHF 300–1'500 realistisch. Achtung vor günstigen Paketen mit "100 Backlinks für CHF 300" — diese stammen aus Linkfarmen und schaden Ihrer Website nachweislich.
+[Off-Page-SEO](/glossar/#offpage-seo) — primär Linkaufbau — ist der teuerste laufende Posten. In der Schweiz kostet qualifizierter Linkaufbau CHF 1'000–4'000 pro Monat. Pro qualitativ hochwertigem Backlink aus relevanten Schweizer Medien oder Branchenportalen sind CHF 300–1'500 realistisch. Achtung vor günstigen Paketen mit "100 Backlinks für CHF 300" — diese stammen aus Linkfarmen und schaden Ihrer Website nachweislich.
 
 ### Lokale SEO und Google Unternehmensprofil
 
-[Lokale SEO](/ch-de/glossar/#lokale-seo) ist für die meisten Schweizer KMU der schnellste Hebel. Was beinhaltet eine professionelle Lokale-SEO-Betreuung?
+[Lokale SEO](/glossar/#lokale-seo) ist für die meisten Schweizer KMU der schnellste Hebel. Was beinhaltet eine professionelle Lokale-SEO-Betreuung?
 
 - Vollständige Optimierung des Google Unternehmensprofils
 - Schweizer Verzeichnisse: local.ch, search.ch, branchenspezifische Portale
@@ -194,7 +194,7 @@ Was Sie in jedem seriösen Audit erwarten dürfen: Technische Befunde mit Priori
 
 ### revDSG statt DSGVO
 
-Seit dem 1. September 2023 gilt in der Schweiz das revidierte Datenschutzgesetz ([revDSG](/ch-de/glossar/#revdsg), früher auch als nDSG geführt). Es unterscheidet sich in wesentlichen Punkten von der EU-DSGVO: andere Rechtsgrundlagen für die Datenverarbeitung, eigene Anforderungen an Cookie-Banner und Einwilligungen, und der EDÖB als zuständige Aufsichtsbehörde. Ihre SEO-Agentur muss die Unterschiede kennen — nicht einfach DSGVO-Vorlagen kopieren.
+Seit dem 1. September 2023 gilt in der Schweiz das revidierte Datenschutzgesetz ([revDSG](/glossar/#revdsg), früher auch als nDSG geführt). Es unterscheidet sich in wesentlichen Punkten von der EU-DSGVO: andere Rechtsgrundlagen für die Datenverarbeitung, eigene Anforderungen an Cookie-Banner und Einwilligungen, und der EDÖB als zuständige Aufsichtsbehörde. Ihre SEO-Agentur muss die Unterschiede kennen — nicht einfach DSGVO-Vorlagen kopieren.
 
 ### Mehrsprachigkeit als Standard
 
@@ -296,7 +296,7 @@ Nicht jedes Unternehmen braucht monatlich neue Inhalte und Linkaufbau. Eine quar
 
 ## Wie verändert KI-Suche die SEO-Investition?
 
-[KI-Suchoptimierung](/ch-de/glossar/#ki-seo) ist auch in der Schweiz relevant — möglicherweise sogar mehr als im deutschen Markt, da Schweizer Early Adopter bei Technologietrends sind. Bis 2027 wird KI-SEO kein Zusatzservice mehr sein, sondern Standard. Mit unserem [kostenlosen AI Search Optimization Check](/ch-de/aiso-check/) können Sie Ihre aktuelle KI-Suchbereitschaft einschätzen, bevor Sie in eine Optimierung investieren:
+[KI-Suchoptimierung](/glossar/#ki-seo) ist auch in der Schweiz relevant — möglicherweise sogar mehr als im deutschen Markt, da Schweizer Early Adopter bei Technologietrends sind. Bis 2027 wird KI-SEO kein Zusatzservice mehr sein, sondern Standard. Mit unserem [kostenlosen AI Search Optimization Check](/aiso-check/) können Sie Ihre aktuelle KI-Suchbereitschaft einschätzen, bevor Sie in eine Optimierung investieren:
 
 - **AI Search Optimization Score** — StarkRank misst die KI-Suchbereitschaft über sechs Dimensionen. Im Erstaudit enthalten oder als eigenständige Bewertung.
 - **Entity-Aufbau** — Strukturierte Daten, Knowledge-Graph-Signale. Zusätzlich CHF 800–2'000 pro Monat.
@@ -309,5 +309,5 @@ Viele Schweizer KMU vergleichen SEO mit bezahlten Klicks. Eine Faustregel: In we
 
 Agenturen, die keinerlei KI-Suchoptimierung anbieten, verlieren den Anschluss. Wer heute den Bereich SEO neu denkt und KI-Suche ernst nimmt, sichert sich Rankings, die in den nächsten 24 Monaten zunehmend an Wert gewinnen.
 
-[Kostenloser AI-Search-Check →](/ch-de/aiso-check/)
-[SEO-Agentur auswählen: Worauf achten? →](/ch-de/blog/seo-agentur-auswaehlen-ch/)
+[Kostenloser AI-Search-Check →](/aiso-check/)
+[SEO-Agentur auswählen: Worauf achten? →](/blog/seo-agentur-auswaehlen-ch/)

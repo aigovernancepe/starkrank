@@ -41,8 +41,8 @@ deliverables:
 
 Bei Basler Unternehmen liegt der Schmerzpunkt selten beim Klickpreis — Medizintechnik etwa kostet mit rund 2.35 CHF pro Klick wenig. Teuer wird die Komplexität: Werden deutsche, französische und englische Suchanfragen am Dreiländereck sauber getrennt bedient, ist das Conversion-Tracking über die Ländergrenzen korrekt aufgesetzt, und misst es revDSG-konform? Genau hier setzt das Audit zuerst an.
 
-Das vollständige Verfahren mit allen neun Prüfbereichen beschreibt die Pillar [Google Ads Audit Schweiz](/ch-de/services/google-ads-audit/) — diese Seite konzentriert sich auf den Basler Markt mit seinen mehrsprachigen Konten und langen B2B-Funnels in Pharma, Medizintechnik und Life Sciences.
+Das vollständige Verfahren mit allen neun Prüfbereichen beschreibt die Pillar [Google Ads Audit Schweiz](/services/google-ads-audit/) — diese Seite konzentriert sich auf den Basler Markt mit seinen mehrsprachigen Konten und langen B2B-Funnels in Pharma, Medizintechnik und Life Sciences.
 
 ## Wie identifizieren wir Einsparpotenziale für Basler Unternehmen?
 
-Wir prüfen für den Basler Markt vor allem die mehrsprachige Abdeckung: Werden deutsche, französische und englische Suchanfragen separat bedient, und sind die Geo-Targeting-Einstellungen für das Dreiländereck korrekt konfiguriert? Starten Sie mit unserem [kostenlosen Google Ads Check](/ch-de/kostenloser-google-ads-check/) für eine erste Einschätzung. Für die anschliessende Steuerung empfehlen wir unser [Google Ads Management in Basel](/ch-de/google-ads-basel/) — von der Konten-Restrukturierung bis zur laufenden Kampagnensteuerung.
+Wir prüfen für den Basler Markt vor allem die mehrsprachige Abdeckung: Werden deutsche, französische und englische Suchanfragen separat bedient, und sind die Geo-Targeting-Einstellungen für das Dreiländereck korrekt konfiguriert? Starten Sie mit unserem [kostenlosen Google Ads Check](/kostenloser-google-ads-check/) für eine erste Einschätzung. Für die anschliessende Steuerung empfehlen wir unser [Google Ads Management in Basel](/google-ads-basel/) — von der Konten-Restrukturierung bis zur laufenden Kampagnensteuerung.

@@ -6,10 +6,9 @@ import Breadcrumbs from '../components/ui/Breadcrumbs.astro';
 import Button from '../components/ui/Button.astro';
 import Card from '../components/ui/Card.astro';
 import CTABanner from '../components/ui/CTABanner.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
 
-const title = 'E-E-A-T SEO-Audit für echte Autorität | StarkRank';
-const description = 'Echtes E-E-A-T wird gezeigt, nicht behauptet. Wir bewerten Ihre Seite nach einer 40-Punkte-Rubrik mit signal-basierter Remediation. 1.200 € pauschal.';
+const title = 'E-E-A-T SEO-Audit für echte Autorität | StarkRank Schweiz';
+const description = 'Echtes E-E-A-T wird gezeigt, nicht behauptet. Wir bewerten Ihre Seite nach einer 40-Punkte-Rubrik mit signal-basierter Remediation. 1\'500 CHF pauschal.';
 
 const serviceSchema = {
   '@context': 'https://schema.org',
@@ -19,25 +18,23 @@ const serviceSchema = {
   url: 'https://starkrank.com/eeat-audit/',
   provider: { '@type': 'Organization', name: 'StarkRank', url: 'https://starkrank.com' },
   areaServed: [
-    { '@type': 'Country', name: 'Germany' },
-    { '@type': 'Country', name: 'Austria' },
     { '@type': 'Country', name: 'Switzerland' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'E-E-A-T-Audit Pakete',
     itemListElement: [
-      { '@type': 'Offer', name: 'E-E-A-T-Audit — Standalone', description: 'Einzel-Site-Audit mit Stichprobe bis zu 10 Seiten. Composite-Score, Signal-Evidenz, priorisierte Remediation, 90-Tage-Re-Audit.', price: '1200', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'E-E-A-T-Audit — AI-Search-Bundle', description: 'E-E-A-T-Audit ohne Aufpreis enthalten beim Bündeln mit dem AI Search Optimization Score Bundle.', price: '3000', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: 'E-E-A-T-Audit — Standalone', description: 'Einzel-Site-Audit mit Stichprobe bis zu 10 Seiten. Composite-Score, Signal-Evidenz, priorisierte Remediation, 90-Tage-Re-Audit.', price: '1500', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'E-E-A-T-Audit — AI-Search-Bundle', description: 'E-E-A-T-Audit ohne Aufpreis enthalten beim Bündeln mit dem AI Search Optimization Score Bundle.', price: '3600', priceCurrency: 'CHF' },
     ],
   },
 };
 
 const faqItems = [
   { question: 'Wie unterscheidet sich das vom Authority-Dimension im AI Search Optimization Score?', answer: 'Die AI-Search-Authority-Dimension (15% Gewicht, Teil unseres 6-Dimensions-KI-Suche-Readiness-Audits) deckt Knowledge-Graph-Präsenz, sameAs-Abdeckung und LLM-Trainingsdaten-Sichtbarkeit ab. Das E-E-A-T-Audit ist der evidenzbasierte Deep-Dive darunter — 40 Punkte, Signal für Signal, fokussiert auf das, was Content zeigt, statt auf Entitäts-Ebene-Signale. Sie ergänzen sich.' },
-  { question: 'Warum ist Experience die am meisten unterschätzte Dimension?', answer: 'Experience-Content kann nicht von KI erzeugt werden — er muss von jemandem kommen, der es tatsächlich getan hat. Fehlschlag-Stories, Workflow-Details, Fallanekdoten mit konkreten Zahlen und eigene Fotografien sind für Wettbewerber außerordentlich schwer zu kopieren und für Googles Rater wie LLM-Zitations-Systeme außerordentlich stark.' },
+  { question: 'Warum ist Experience die am meisten unterschätzte Dimension?', answer: 'Experience-Content kann nicht von KI erzeugt werden — er muss von jemandem kommen, der es tatsächlich getan hat. Fehlschlag-Stories, Workflow-Details, Fallanekdoten mit konkreten Zahlen und eigene Fotografien sind für Wettbewerber ausserordentlich schwer zu kopieren und für Googles Rater wie LLM-Zitations-Systeme ausserordentlich stark.' },
   { question: 'Was, wenn Experience als Abwesend bewertet wird?', answer: 'Experience-Content wird extrahiert, nicht geschrieben. Wird Experience als Abwesend oder Schwach bewertet, ist die wirksamste Remediation ein Experteninterview oder eine Expertenbibliothek mit Ihrem Fachexperten. Die Audit-Empfehlung nennt, welche Themen und Dimensionen das Interview abdecken soll.' },
-  { question: 'Wie bewertet das Audit YMYL-Compliance?', answer: 'Für Zahnmedizin, Recht, Medizin, Finanzberatung, Handwerk und Kfz prüfen wir Trustworthiness-Signale gegen anwendbare Regularien (DSGVO, HWG, UWG, BRAO, WpHG). Compliance-Lücken erscheinen als Trustworthiness-Evidenz und drücken den Trust-Score. Sie erscheinen im Remediation-Plan als priorisierte Fixes. Die Prüfung ist indikativ und ersetzt keine juristische Stellungnahme; eine abschließende rechtliche Bewertung ist separat zu beauftragen.' },
+  { question: 'Wie bewertet das Audit YMYL-Compliance?', answer: 'Für Zahnmedizin, Recht, Medizin, Finanzberatung, Handwerk und Kfz prüfen wir Trustworthiness-Signale gegen anwendbare Regularien (revDSG, HMG, UWG, FINMA-Regulierung, FMH-Vorgaben, DSGVO bei grenzüberschreitendem Geschäft). Compliance-Lücken erscheinen als Trustworthiness-Evidenz und drücken den Trust-Score. Sie erscheinen im Remediation-Plan als priorisierte Fixes. Die Prüfung ist indikativ und ersetzt keine juristische Stellungnahme; eine abschliessende rechtliche Bewertung ist separat zu beauftragen.' },
   { question: 'Brauche ich für jede Branche ein eigenes Audit?', answer: 'Für Agenturen oder Marken mit mehreren Branchen-Websites: ja, jede Seite wird separat bewertet, weil die relevanten Signale variieren. Wir bieten ein 3-Standort-Bundle mit prozentualem Nachlass, wenn die Audits parallel laufen.' },
   { question: 'Was beinhaltet das 90-Tage-Re-Audit?', answer: 'Dieselbe Rubrik, dieselbe Methodik, frische Datenerhebung. Wir bewerten die 4 Dimensionen erneut, identifizieren welche Signale von Abwesend zu Schwach zu Stark gewandert sind, halten das Composite-Score-Delta fest und markieren Dimensionen, die nicht vorangekommen sind.' },
   { question: 'Können Sie eine Website auditieren, die noch nicht live ist?', answer: 'Ja, aber mit Einschränkungen. Authoritativeness-Signale (Backlinks, KI-Zitationen, Wikidata-Präsenz) existieren noch nicht, sodass diese Dimension niedrig bewertet wird und der Remediation-Plan die Launch-Strategie abdeckt. Experience, Expertise und Trustworthiness können aus Entwurfscontent bewertet werden.' },
@@ -77,19 +74,19 @@ const processSteps = [
 ];
 
 const relatedLinks = [
-  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-hannover/' },
+  { title: 'KI-Suchoptimierung', href: '/ki-suchoptimierung-basel/' },
   { title: 'Experteninterview', href: '/experteninterview/' },
   { title: 'Expertenbibliothek', href: '/expertenbibliothek/' },
-  { title: 'Content-Marketing', href: '/content-marketing-hannover/' },
+  { title: 'Content-Marketing', href: '/content-marketing-basel/' },
   { title: 'Kostenloser AI-Search-Check', href: '/aiso-check/' },
 ];
 import { getSelfLastModified } from '../utils/getLastModified';
 const lastModified = getSelfLastModified(import.meta.url);
 const lastModifiedIso = lastModified.toISOString().split('T')[0];
-const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'numeric', month: 'long' });
+const lastModifiedLabel = lastModified.toLocaleDateString('de-CH', { year: 'numeric', month: 'long' });
 ---
 
-<BaseLayout title={title} description={description} locale="de" schema={schemas} hreflangAlternates={landingHreflangPairs['eeat-audit']}>
+<BaseLayout title={title} description={description} locale="ch-de" schema={schemas}>
 
   <!-- Hero -->
   <Section bg="cream">
@@ -102,7 +99,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
       E-E-A-T-Audit — Bewerten, was Google und KI tatsächlich belohnen
     </h1>
     <p class="mt-4 text-lg text-gray font-body leading-relaxed max-w-3xl">
-      Die Search Quality Rater Guidelines von Google benennen Experience, Expertise, Authoritativeness und Trustworthiness als die vier Dimensionen, die zitierwürdige Websites von solchen trennen, die übersprungen werden. Die meisten Agenturen behandeln E-E-A-T als Gefühlssache. Wir bewerten es anhand einer 40-Punkte-Evidenz-Rubrik und nennen Ihnen genau, welche Signale fehlen, welche behauptet aber nicht gezeigt werden und welche 3 Fixes den größten Hebel haben.
+      Die Search Quality Rater Guidelines von Google benennen Experience, Expertise, Authoritativeness und Trustworthiness als die vier Dimensionen, die zitierwürdige Websites von solchen trennen, die übersprungen werden. Die meisten Agenturen behandeln E-E-A-T als Gefühlssache. Wir bewerten es anhand einer 40-Punkte-Evidenz-Rubrik und nennen Ihnen genau, welche Signale fehlen, welche behauptet aber nicht gezeigt werden und welche 3 Fixes den grössten Hebel haben.
     </p>
 
     <div class="mt-8 flex flex-wrap gap-4">
@@ -112,7 +109,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
 
     <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-body text-gray">
       <span>Zuletzt aktualisiert: <time datetime={lastModifiedIso}>{lastModifiedLabel}</time></span>
-      <span>Von <a href="/about/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
+      <span>Von <a href="/ueber-uns/" class="text-blue hover:text-blue-light font-semibold">Wilko Feye</a>, StarkRank</span>
     </div>
   </Section>
 
@@ -127,7 +124,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               Warum schlägt gezeigtes E-E-A-T behauptetes E-E-A-T?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>Echtes E-E-A-T ist Substanz, keine Biografie. Eine Seite, die mit "20 Jahre Erfahrung" wirbt, schneidet schwach ab, wenn der Fließtext nach KI-zusammengefasstem Allgemeinwissen klingt. Eine Seite, auf der ein junger Autor einen konkreten Fall mit Zahlen und gezogener Lehre durchgeht, schneidet stark ab, weil Googles Rater und LLM-Zitations-Systeme belohnen, was Content zeigt — nicht, was er behauptet.</p>
+              <p>Echtes E-E-A-T ist Substanz, keine Biografie. Eine Seite, die mit "20 Jahre Erfahrung" wirbt, schneidet schwach ab, wenn der Fliesstext nach KI-zusammengefasstem Allgemeinwissen klingt. Eine Seite, auf der ein junger Autor einen konkreten Fall mit Zahlen und gezogener Lehre durchgeht, schneidet stark ab, weil Googles Rater und LLM-Zitations-Systeme belohnen, was Content zeigt — nicht, was er behauptet.</p>
             </div>
           </div>
 
@@ -181,8 +178,8 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               Warum bekommen YMYL-Branchen besondere Trustworthiness-Prüfung?
             </h2>
             <div class="space-y-4 text-base font-body text-gray leading-relaxed">
-              <p>YMYL-Branchen (Your Money or Your Life) wie Zahnmedizin, Recht, Medizin, Finanzberatung, Handwerk und Kfz erhalten zusätzliche Prüfung auf Trustworthiness. Wir prüfen offengelegte Lizenzen, Disclaimer zu Ergebnis-Aussagen, jurisdiktionsspezifische Regularien<sup>*</sup> (§ 3 HWG, § 5 TMG, DSGVO, MDR) und branchenspezifische Compliance-Lücken. Compliance-Lücken erscheinen als Trustworthiness-Abwesend-Evidenz, nicht als separate Befunde.</p>
-              <p class="text-sm text-gray/70"><sup>*</sup> Unsere Prüfung ist indikativ und ersetzt keine juristische Stellungnahme; eine abschließende rechtliche Bewertung ist separat zu beauftragen.</p>
+              <p>YMYL-Branchen (Your Money or Your Life) wie Zahnmedizin, Recht, Medizin, Finanzberatung, Handwerk und Kfz erhalten zusätzliche Prüfung auf Trustworthiness. Wir prüfen offengelegte Lizenzen, Disclaimer zu Ergebnis-Aussagen, jurisdiktionsspezifische Regularien<sup>*</sup> (revDSG, HMG, UWG, FINMA-Vorgaben, DSGVO für grenzüberschreitende Fälle) und branchenspezifische Compliance-Lücken. Compliance-Lücken erscheinen als Trustworthiness-Abwesend-Evidenz, nicht als separate Befunde.</p>
+              <p class="text-sm text-gray/70"><sup>*</sup> Unsere Prüfung ist indikativ und ersetzt keine juristische Stellungnahme; eine abschliessende rechtliche Bewertung ist separat zu beauftragen.</p>
             </div>
           </div>
 
@@ -201,7 +198,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
               <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">Querverweise</strong> — Abgleich mit AI-Search-Authority-Dimension, Copywriting-Audit-E-E-A-T-Subscore und Experteninterview-Dateien</span></li>
               <li class="flex items-start gap-3"><span class="w-2 h-2 rounded-full bg-blue mt-2 shrink-0"></span><span><strong class="text-dark">90-Tage-Re-Audit</strong> — Folge-Bewertung zur Verfolgung von Dimensions-Deltas und Signal-Progression</span></li>
             </ul>
-            <p class="text-sm text-gray/70 mt-4"><sup>*</sup> Der Compliance-Abgleich ist indikativ und ersetzt keine juristische Stellungnahme; eine abschließende rechtliche Bewertung ist separat zu beauftragen.</p>
+            <p class="text-sm text-gray/70 mt-4"><sup>*</sup> Der Compliance-Abgleich ist indikativ und ersetzt keine juristische Stellungnahme; eine abschliessende rechtliche Bewertung ist separat zu beauftragen.</p>
           </div>
 
         </div>
@@ -244,7 +241,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
   <Section bg="cream">
     <SectionHeader label="Preise" title="Wie viel kostet das E-E-A-T-Audit?" />
     <p class="text-base font-body text-gray leading-relaxed max-w-3xl mb-10">
-      1.200 € pauschal für ein Einzel-Site-Audit mit Stichprobe bis zu 10 repräsentativen Seiten. Größere Stichproben über 10 Seiten kosten 120 € pro Seite. Beim Bündeln mit dem AI Search Optimization Score Bundle (3.000 €) ist das E-E-A-T-Audit ohne Aufpreis enthalten und wird zur Evidenz-Ebene unter der AI-Search-Authority-Dimension.
+      1'500 CHF pauschal für ein Einzel-Site-Audit mit Stichprobe bis zu 10 repräsentativen Seiten. Grössere Stichproben über 10 Seiten kosten 140 CHF pro Seite. Beim Bündeln mit dem AI Search Optimization Score Bundle (3'600 CHF) ist das E-E-A-T-Audit ohne Aufpreis enthalten und wird zur Evidenz-Ebene unter der AI-Search-Authority-Dimension.
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl">
@@ -259,7 +256,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> YMYL-Compliance-Abgleich</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> 90-Tage-Re-Audit</li>
         </ul>
-        <p class="text-2xl font-headline font-black text-navy mb-4">1.200 €</p>
+        <p class="text-2xl font-headline font-black text-navy mb-4">1'500 CHF</p>
         <Button href="/kontakt/" variant="primary" size="md">E-E-A-T-Audit buchen</Button>
       </div>
 
@@ -272,7 +269,7 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> Wettbewerbs-Benchmarking</li>
           <li class="flex items-start gap-2"><span class="text-blue font-bold shrink-0">·</span> E-E-A-T als Evidenz-Ebene unter Authority</li>
         </ul>
-        <p class="text-2xl font-headline font-black text-navy mb-4">3.000 € <span class="text-sm font-body font-normal text-gray">(E-E-A-T enthalten)</span></p>
+        <p class="text-2xl font-headline font-black text-navy mb-4">3'600 CHF <span class="text-sm font-body font-normal text-gray">(E-E-A-T enthalten)</span></p>
         <Button href="/kontakt/" variant="primary" size="md">AI-Search-Bundle buchen</Button>
       </div>
     </div>
@@ -321,8 +318,8 @@ const lastModifiedLabel = lastModified.toLocaleDateString('de-DE', { year: 'nume
   </Section>
 
   <!-- CTA -->
-  <CTABanner bg="navy" title="Bereit, zu bewerten, was Google und KI tatsächlich belohnen?" subtitle="Unsere 40-Punkte-Rubrik, evidenzbasierte Signalanalyse und das 90-Tage-Re-Audit liefern Ihnen einen Score, den Sie verteidigen können, einen Remediation-Plan, den Sie umsetzen können, und ein Re-Scoring, das Fortschritt belegt. 1.200 € pauschal, geliefert in 7 Tagen.">
+  <CTABanner bg="navy" title="Bereit, zu bewerten, was Google und KI tatsächlich belohnen?" subtitle="Unsere 40-Punkte-Rubrik, evidenzbasierte Signalanalyse und das 90-Tage-Re-Audit liefern Ihnen einen Score, den Sie verteidigen können, einen Remediation-Plan, den Sie umsetzen können, und ein Re-Scoring, das Fortschritt belegt. 1'500 CHF pauschal, geliefert in 7 Tagen.">
     <Button href="/kontakt/" variant="primary" size="lg">E-E-A-T-Audit buchen</Button>
-    <Button href="/ki-suchoptimierung-hannover/" variant="secondary" size="lg">AI-Search-Bundle anfragen</Button>
+    <Button href="/ki-suchoptimierung-basel/" variant="secondary" size="lg">AI-Search-Bundle anfragen</Button>
   </CTABanner>
 </BaseLayout>

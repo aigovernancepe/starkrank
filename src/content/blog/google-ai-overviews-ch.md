@@ -30,7 +30,7 @@ Google AI Overviews sind KI-generierte Zusammenfassungen, die Google oberhalb de
 
 ## Wie funktionieren Google AI Overviews?
 
-Eine AI Overview entsteht nicht aus einer einzigen Seite. Google zerlegt die Suchanfrage in mehrere Unterabfragen, ruft dazu Suchergebnisse ab und fasst Informationen aus verschiedenen Quellen zu einer Antwort zusammen — dasselbe Fan-out-Prinzip, das auch [generative KI](/ch-de/blog/generative-engine-optimization-ch/) wie ChatGPT nutzt.
+Eine AI Overview entsteht nicht aus einer einzigen Seite. Google zerlegt die Suchanfrage in mehrere Unterabfragen, ruft dazu Suchergebnisse ab und fasst Informationen aus verschiedenen Quellen zu einer Antwort zusammen — dasselbe Fan-out-Prinzip, das auch [generative KI](/blog/generative-engine-optimization-ch/) wie ChatGPT nutzt.
 
 Angezeigt wird eine KI-Übersicht vor allem bei informationsorientierten Suchanfragen, bei denen mehrere Aspekte zusammenkommen. Bei einfachen Navigations- oder reinen Transaktionssuchen bleibt sie oft aus — dort genügen Google die klassischen Suchergebnisse.
 
@@ -71,8 +71,8 @@ Technisch ja: Mit dem `nosnippet`- oder `data-nosnippet`-Tag schliessen Sie einz
 
 ## Wie messen und verbessern Sie Ihre Präsenz?
 
-Sichtbarkeit in AI Overviews lässt sich überwachen — anders als bei ChatGPT, wo belastbare aggregierte Daten im deutschsprachigen Raum noch dünn sind. Genau hier setzt die **Monitor**-Stufe unseres [AI-SEO-Service für die Deutschschweiz](/ch-de/services/ai-seo-schweiz/) an: Wir verfolgen monatlich Ihr Share of Voice in den KI-Übersichten, vergleichen es mit dem Wettbewerb und zeigen, welche Quellen statt Ihrer zitiert werden — revDSG-konform und mit Blick darauf, dass KI-Antworten in der Deutschschweiz oft Schweizer Quellen bevorzugen. Aus diesem Befund wird die priorisierte Optimierung.
+Sichtbarkeit in AI Overviews lässt sich überwachen — anders als bei ChatGPT, wo belastbare aggregierte Daten im deutschsprachigen Raum noch dünn sind. Genau hier setzt die **Monitor**-Stufe unseres [AI-SEO-Service für die Deutschschweiz](/services/ai-seo-schweiz/) an: Wir verfolgen monatlich Ihr Share of Voice in den KI-Übersichten, vergleichen es mit dem Wettbewerb und zeigen, welche Quellen statt Ihrer zitiert werden — revDSG-konform und mit Blick darauf, dass KI-Antworten in der Deutschschweiz oft Schweizer Quellen bevorzugen. Aus diesem Befund wird die priorisierte Optimierung.
 
-Der ganze Weg ist eine Kette — **Score → Monitor → Optimize**: erst messen, wie KI-sichtbar Sie heute sind, dann laufend überwachen, dann die Lücken schliessen. Den Einstieg macht ein [kostenloser AI Search Optimization Check](/ch-de/aiso-check/). Die übergeordnete Disziplin dahinter erklärt der Beitrag zu [Generative Engine Optimization](/ch-de/blog/generative-engine-optimization-ch/).
+Der ganze Weg ist eine Kette — **Score → Monitor → Optimize**: erst messen, wie KI-sichtbar Sie heute sind, dann laufend überwachen, dann die Lücken schliessen. Den Einstieg macht ein [kostenloser AI Search Optimization Check](/aiso-check/). Die übergeordnete Disziplin dahinter erklärt der Beitrag zu [Generative Engine Optimization](/blog/generative-engine-optimization-ch/).
 
-[Ihre Sichtbarkeit in KI-Antworten prüfen lassen →](/ch-de/services/ai-seo-schweiz/)
+[Ihre Sichtbarkeit in KI-Antworten prüfen lassen →](/services/ai-seo-schweiz/)

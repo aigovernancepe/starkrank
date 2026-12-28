@@ -24,7 +24,8 @@ const cityHubData = cityHub.data;
 const cityData = city.data ?? city;
 
 const site = Astro.site?.origin ?? 'https://starkrank.com';
-const localePath = locale === 'en' || locale === 'de' ? '' : `/${locale}`;
+// CH-DE is served at root since the CH-only trim.
+const localePath = '';
 const pageUrl = `${localePath}/agentur-${cityData.citySlug}/`;
 const heroImagePath = `/images/cities/${cityData.citySlug}.webp`;
 
@@ -59,7 +60,7 @@ const servicesWithSpokes = featuredSlugs
 
 // Breadcrumbs
 const homeLabel: Record<string, string> = { de: 'Startseite', 'ch-de': 'Startseite' };
-const homeHref = locale === 'de' ? '/' : `/${locale}/`;
+const homeHref = '/';
 const breadcrumbs = [
   { label: homeLabel[locale] ?? 'Startseite', href: homeHref },
   { label: cityHubData.title, href: pageUrl },
@@ -138,7 +139,7 @@ const webPageSchema = {
 
 const pageSchemas = [webPageSchema, localBusinessSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])];
 const ctaText = cityHubData.cta ?? `Kostenlose Erstberatung für ${cityData.city} anfordern`;
-const ctaHref = locale === 'de' ? '/kontakt/' : `/${locale}/kontakt/`;
+const ctaHref = '/kontakt/';
 ---
 
 <BaseLayout {title} {description} locale={locale} canonicalUrl={`${site}${pageUrl}`}>

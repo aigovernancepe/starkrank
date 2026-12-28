@@ -109,7 +109,7 @@ Genau deshalb ist GEO eine laufende Disziplin und kein einmaliger Eingriff — u
 
 Ja — gerade für regional tätige Anbieter. KI-Antworten auf standortbezogene Fragen wie „beste Treuhandgesellschaft in Basel" oder „Zahnarzt Zürich Notfall" bevorzugen Quellen, die als lokale Entität klar erkennbar sind. Lokale GEO heisst deshalb: konsistente Standort-Signale (Name, Adresse, Telefon, Website), ein gepflegtes Unternehmensprofil, Einträge in Schweizer Verzeichnissen und Inhalte, die die lokale Suchanfrage direkt beantworten.
 
-Für Deutschschweizer KMU ist das ein doppelter Hebel: In standortbezogenen KI-Antworten konkurrieren Sie mit weniger internationalen Quellen und können über klare Schweizer Entitäts-Signale punkten. Wie das technische Fundament dafür aussieht, deckt unsere [lokale SEO für die Schweiz](/ch-de/services/lokale-seo-schweiz/) ab.
+Für Deutschschweizer KMU ist das ein doppelter Hebel: In standortbezogenen KI-Antworten konkurrieren Sie mit weniger internationalen Quellen und können über klare Schweizer Entitäts-Signale punkten. Wie das technische Fundament dafür aussieht, deckt unsere [lokale SEO für die Schweiz](/services/lokale-seo-schweiz/) ab.
 
 ## Was das für Ihr Unternehmen heisst
 
@@ -119,6 +119,6 @@ GEO ist kein einmaliges Projekt, sondern eine Kette aus drei Schritten:
 2. **Monitor** — laufend überwachen, ob und wo KI-Systeme Sie nennen.
 3. **Optimize** — die Lücken schliessen, die den grössten Hebel haben.
 
-Genau so ist unser [AI-SEO-Service für die Deutschschweiz](/ch-de/services/ai-seo-schweiz/) aufgebaut. Den Einstieg macht ein [kostenloser AI Search Optimization Check](/ch-de/aiso-check/), der zeigt, wie zitierfähig Ihre Inhalte heute sind. Wie KI-Systeme konkret Quellen für ihre Antworten auswählen, vertieft der Beitrag zu [Google AI Overviews](/ch-de/blog/google-ai-overviews-ch/).
+Genau so ist unser [AI-SEO-Service für die Deutschschweiz](/services/ai-seo-schweiz/) aufgebaut. Den Einstieg macht ein [kostenloser AI Search Optimization Check](/aiso-check/), der zeigt, wie zitierfähig Ihre Inhalte heute sind. Wie KI-Systeme konkret Quellen für ihre Antworten auswählen, vertieft der Beitrag zu [Google AI Overviews](/blog/google-ai-overviews-ch/).
 
-[Lassen Sie Ihre KI-Sichtbarkeit prüfen →](/ch-de/services/ai-seo-schweiz/)
+[Lassen Sie Ihre KI-Sichtbarkeit prüfen →](/services/ai-seo-schweiz/)

@@ -2,18 +2,17 @@
 import LandingLayout from '../layouts/LandingLayout.astro';
 import Section from '../components/ui/Section.astro';
 import LeadForm from '../components/ui/LeadForm.astro';
-import { landingHreflangPairs } from '../data/landingHreflangPairs';
 
-const title = 'Kostenloser Copywriting-Audit — 20-Min-Diagnose | StarkRank';
+const title = 'Kostenloser Copywriting-Audit | StarkRank Schweiz';
 const description = 'Traffic, aber keine Leads? Unser kostenloser 6-Dimensionen-Copywriting-Check zeigt, wo Ihre Texte Besucher:innen verlieren. Ergebnisse in 48 Stunden.';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Kostenloser Copywriting Check — 6-Dimensionen-Diagnose',
-  description: 'Kostenloser 6-Dimensionen-Copywriting-Check für Such-Ausrichtung, KI-Zitierbarkeit, Conversion-Wirksamkeit und Markenkonsistenz. 3 Kernseiten werden geprüft, inklusive umsetzbarer Empfehlungen.',
+  description: 'Kostenloser 6-Dimensionen-Copywriting-Check für Schweizer Unternehmen. Bewertet Such-Ausrichtung, KI-Zitierbarkeit, Conversion-Wirksamkeit und Markenkonsistenz. 3 Kernseiten werden geprüft.',
   url: 'https://starkrank.com/kostenloser-copywriting-check/',
-  inLanguage: 'de-DE',
+  inLanguage: 'de-CH',
   isPartOf: {
     '@type': 'WebSite',
     name: 'StarkRank',
@@ -25,13 +24,13 @@ const webPageSchema = {
     description: '6-Dimensionen-Copywriting-Diagnose: Such-Ausrichtung, Entity-Abdeckung, KI-Zitierbarkeit, E-E-A-T-Signale, Conversion-Wirksamkeit und Markenkonsistenz.',
     provider: {
       '@type': 'Organization',
-      name: 'StarkRank',
+      name: 'StarkRank Feye',
       url: 'https://starkrank.com',
     },
     offers: {
       '@type': 'Offer',
       price: '0',
-      priceCurrency: 'EUR',
+      priceCurrency: 'CHF',
       description: 'Kostenloser Copywriting Check — 3 Kernseiten, 6 Dimensionen bewertet',
     },
   },
@@ -63,13 +62,10 @@ const auditDimensions = [
   description={description}
   ogImage="/images/copywriting-audit-preview.png"
   schema={schemas}
-  locale="de"
+  locale="ch-de"
   backLink={{ label: 'Zurück zu den Dienstleistungen', href: '/services/#content-copywriting' }}
 >
   <Fragment slot="head">
-    {landingHreflangPairs['kostenloser-copywriting-check'].map(({ hreflang, href }) => (
-      <link rel="alternate" hreflang={hreflang} href={href} />
-    ))}
   </Fragment>
 
   <!-- Hero + Form -->
@@ -81,7 +77,7 @@ const auditDimensions = [
           Verkauft Ihre Website — oder existiert sie nur?
         </h1>
         <p class="mt-6 text-lg font-body text-gray leading-relaxed">
-          Die meisten Websites sehen ordentlich aus, konvertieren aber nicht. Der Text liest sich wie eine Broschüre, die CTAs sind versteckt, und Besucher:innen verlassen die Seite ohne Handlung. Unser kostenloser 6-Dimensionen-Copywriting-Check zeigt genau, wo Ihre Seiten Leads verlieren — und was zuerst zu beheben ist.
+          Die meisten Websites sehen ordentlich aus, konvertieren aber nicht. Der Text liest sich wie eine Broschüre, die CTAs sind versteckt, und Besucher:innen verlassen die Seite ohne Handlung. Unser kostenloser 6-Dimensionen-Copywriting-Check zeigt genau, wo Ihre Seiten Leads verlieren — und was zuerst zu beheben ist. Datenverarbeitung in der Schweiz.
         </p>
 
         <!-- Value bullets -->
@@ -107,7 +103,7 @@ const auditDimensions = [
       <!-- Form -->
       <div id="kostenloser-copywriting-check-formular" class="bg-white border border-gray-light/40 rounded-lg p-8 shadow-lg">
         <h2 class="text-2xl font-headline font-black text-navy mb-6">Kostenlosen Copywriting Check anfordern</h2>
-        <LeadForm formType="copywriting" locale="de" />
+        <LeadForm formType="copywriting" locale="ch-de" />
       </div>
     </div>
   </Section>
@@ -237,8 +233,8 @@ const auditDimensions = [
             <tr>
               <td class="py-3 pr-4 font-headline font-bold text-navy">Preis</td>
               <td class="py-3 px-4 text-center font-headline font-bold text-navy">Kostenlos</td>
-              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 2.000 €</td>
-              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 3.000 €/Monat</td>
+              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 2'000 CHF</td>
+              <td class="py-3 px-4 text-center font-headline font-bold text-navy">ab 3'000 CHF/Monat</td>
             </tr>
           </tbody>
         </table>
@@ -246,10 +242,10 @@ const auditDimensions = [
 
       <div class="mt-6 space-y-2">
         <p class="text-base font-body text-gray">
-          <a href="/services/content-marketing-agentur/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserem Content Marketing &rarr;</a>
+          <a href="/content-marketing-basel/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserem Content Marketing &rarr;</a>
         </p>
         <p class="text-base font-body text-gray">
-          <a href="/services/seo-texterstellung/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserer SEO-Texterstellung &rarr;</a>
+          <a href="/seo-texterstellung-basel/" class="text-blue font-semibold hover:text-blue-light">Mehr zu unserer SEO-Texterstellung &rarr;</a>
         </p>
       </div>
     </div>

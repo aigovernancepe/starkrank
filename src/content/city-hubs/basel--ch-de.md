@@ -30,7 +30,7 @@ whyParagraphs:
   - "Als Spezialagentur für klassische und KI-gestützte Suche bauen wir Ihre Marke parallel in Google-Trefferlisten und in den generierten Antworten von ChatGPT, Perplexity und Google AI Overviews auf. Das ist der Suchkanal, der die nächste Welle der B2B-Beschaffungs-Recherche definiert — und der Hebel, in dem Basler Unternehmen noch fast vollständig blind sind."
 faq:
   - question: "Was kostet SEO und Online-Marketing in Basel?"
-    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat, Basler Mandate liegen meist im Mittelstandsband von 3'000–5'000 CHF/Monat. Mehrsprachige Setups für den deutschen und französischen Markt liegen darüber. Alle Bänder unter /ch-de/preise/seo/."
+    answer: "Das SEO Audit kostet 1'800 CHF als Festpreis, ein E-E-A-T Audit 1'500 CHF. Laufende Betreuung startet bei 1'190 CHF/Monat, Basler Mandate liegen meist im Mittelstandsband von 3'000–5'000 CHF/Monat. Mehrsprachige Setups für den deutschen und französischen Markt liegen darüber. Alle Bänder unter /preise/seo/."
   - question: "Arbeitet StarkRank mit Basler Pharma- und Life-Sciences-Unternehmen?"
     answer: "Ja, mit den Einschränkungen, die der Sektor erfordert. Wir betreuen Pharma- und Life-Sciences-Anbieter in Compliance-konformen Strukturen — keine Heilversprechen, klare Trennung von Fach- und Laienkommunikation, regulatorisch validierte Inhaltspfade. Reine Heilmittelwerbung mit OTC-Fokus ist nicht unser Kernsegment; B2B-Pharma, Forschungsdienstleister und Zulieferer sehr wohl."
   - question: "Hat StarkRank ein Büro in Basel?"
@@ -48,7 +48,7 @@ cta: "Kostenlose Erstberatung für Basel anfordern"
 <svg class="w-5 h-5 shrink-0 text-blue transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" /></svg>
 </summary>
 
-Eine SEO-Agentur in Basel baut digitale Sichtbarkeit für Unternehmen mit regionalem oder trinationalem Marktfokus auf — vom [SEO Audit Basel](/ch-de/seo-audit-basel/) über Content-Strategie und Linkaufbau bis zur lokalen Optimierung für Google Maps, Bing Maps und KI-Antworten. StarkRank verbindet das mit einer Spezialisierung auf B2B-Mittelstand, Pharma, Logistik und industrielle Hightech.
+Eine SEO-Agentur in Basel baut digitale Sichtbarkeit für Unternehmen mit regionalem oder trinationalem Marktfokus auf — vom [SEO Audit Basel](/seo-audit-basel/) über Content-Strategie und Linkaufbau bis zur lokalen Optimierung für Google Maps, Bing Maps und KI-Antworten. StarkRank verbindet das mit einer Spezialisierung auf B2B-Mittelstand, Pharma, Logistik und industrielle Hightech.
 
 Der Einstieg ist immer dieselbe Frage: Wo sucht Ihre Basler Zielgruppe heute tatsächlich — und in welchem Länder-Index landet sie dabei? Daraus ergibt sich, welche Sprachversion welche Arbeit zuerst braucht. Pharma-Anbieter brauchen regulatorisch validierte Content-Pfade und mehrsprachige Pflichtangabenlogik; Speditionen eine grenzüberschreitende Long-Tail-Optimierung; Hidden Champions vor allem Sichtbarkeitsaufbau, der zur tatsächlichen technischen Marktposition passt.
 
@@ -76,6 +76,6 @@ Für Basler Pharma- und Life-Sciences-Unternehmen kommt eine vierte Schicht dazu
 
 Das SEO Audit kostet 1'800 CHF als Festpreis (Standard-Setup bis 1'000 URLs). Ein E-E-A-T Audit — Experience, Expertise, Authoritativeness, Trustworthiness, also die Signale, an denen Google und KI-Systeme Quellen gewichten — liegt bei 1'500 CHF. Spezialisierte E-Commerce-SEO-Audits bewegen sich zwischen 2'500 CHF (Kataloge bis 1'000 SKUs) und 4'000 CHF (Enterprise mit 10'000+ SKUs).
 
-Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Basler Mandate landen meist im Mittelstands-Band. Kommt eine zweite oder dritte Sprachversion für den deutschen und französischen Markt dazu, verschiebt sich das nach oben — Mehrsprachigkeit ist der Faktor, der Basler Projekte am häufigsten teurer macht als vergleichbare Mandate in der übrigen Deutschschweiz. Der vollständige Leistungsumfang je Band steht unter [/ch-de/preise/seo/](/ch-de/preise/seo/).
+Für laufende Betreuung gelten drei Retainer-Bänder: ab 1'190 CHF/Monat für Einzelunternehmen und KMU, 3'000–5'000 CHF/Monat für klassischen Mittelstand, ab 6'000 CHF/Monat für Enterprise- und Multi-Standort-Mandate. Basler Mandate landen meist im Mittelstands-Band. Kommt eine zweite oder dritte Sprachversion für den deutschen und französischen Markt dazu, verschiebt sich das nach oben — Mehrsprachigkeit ist der Faktor, der Basler Projekte am häufigsten teurer macht als vergleichbare Mandate in der übrigen Deutschschweiz. Der vollständige Leistungsumfang je Band steht unter [/preise/seo/](/preise/seo/).
 
 </details>

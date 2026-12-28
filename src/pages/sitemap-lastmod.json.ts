@@ -25,48 +25,32 @@ export const GET: APIRoute = async () => {
     map[`${SITE}${path}`] = iso(getGitLastModified(file));
   };
 
-  // Blog posts: /{de|ch-de|en|pe}/blog/{id}/
-  for (const post of await getCollection('blog')) {
-    const prefix = post.data.locale === 'de' ? '/de' : post.data.locale === 'ch-de' ? '/ch-de' : post.data.locale === 'pe' ? '/pe' : '/en';
-    add(`${prefix}/blog/${post.id}/`, getEntryFilepath(post));
+  // Single locale (CH-DE at root) since the CH-only trim.
+  // Blog posts: /blog/{id}/
+  for (const post of await getCollection('blog', (p) => p.data.locale === 'ch-de')) {
+    add(`/blog/${post.id}/`, getEntryFilepath(post));
   }
 
-  // Service hubs (de, ch-de): /{''|ch-de}/services/{urlSlug ?? serviceSlug}/
-  for (const loc of ['de', 'ch-de'] as const) {
-    const prefix = loc === 'de' ? '' : '/ch-de';
-    for (const hub of await getCollection('serviceHubs', (h) => h.data.locale === loc)) {
-      add(`${prefix}/services/${hub.data.urlSlug ?? hub.data.serviceSlug}/`, getEntryFilepath(hub));
-    }
+  // Service hubs: /services/{urlSlug ?? serviceSlug}/
+  for (const hub of await getCollection('serviceHubs', (h) => h.data.locale === 'ch-de')) {
+    add(`/services/${hub.data.urlSlug ?? hub.data.serviceSlug}/`, getEntryFilepath(hub));
   }
 
-  // EN services: /en/services/{slug}/ (services collection minus hand-crafted EN pages)
-  const EN_EXCLUDE = ['ai-search-optimization', 'multi-location-seo', 'audience-persona-mapping'];
-  for (const service of await getCollection('services')) {
-    if (EN_EXCLUDE.includes(service.data.slug)) continue;
-    add(`/en/services/${service.data.slug}/`, getEntryFilepath(service));
+  // City hubs: /agentur-{citySlug}/
+  for (const hub of await getCollection('cityHubs', (h) => h.data.locale === 'ch-de')) {
+    add(`/agentur-${hub.data.citySlug}/`, getEntryFilepath(hub));
   }
 
-  // City hubs (de, ch-de): /{''|ch-de}/agentur-{citySlug}/
-  for (const hub of await getCollection('cityHubs')) {
-    const loc = hub.data.locale;
-    if (loc !== 'de' && loc !== 'ch-de') continue;
-    const prefix = loc === 'de' ? '' : '/ch-de';
-    add(`${prefix}/agentur-${hub.data.citySlug}/`, getEntryFilepath(hub));
-  }
-
-  // City spokes (de, ch-de, pe): generated from cities × city.services, slug via getSpokePath.
+  // City spokes: generated from cities × city.services, slug via getSpokePath.
   // Date prefers the spoke entry; falls back to the city config that drives the page.
   const spokes = await getCollection('spokes');
-  for (const city of await getCollection('cities')) {
-    const loc = city.data.locale;
-    if (loc !== 'de' && loc !== 'ch-de' && loc !== 'pe') continue;
-    const prefix = loc === 'de' ? '' : `/${loc}`;
+  for (const city of await getCollection('cities', (c) => c.data.locale === 'ch-de')) {
     for (const serviceSlug of city.data.services) {
-      const spokeSlug = getSpokePath(serviceSlug, city.data.citySlug, loc);
+      const spokeSlug = getSpokePath(serviceSlug, city.data.citySlug, 'ch-de');
       const spoke = spokes.find(
-        (s) => s.data.serviceSlug === serviceSlug && s.data.citySlug === city.data.citySlug && s.data.locale === loc,
+        (s) => s.data.serviceSlug === serviceSlug && s.data.citySlug === city.data.citySlug && s.data.locale === 'ch-de',
       );
-      add(`${prefix}/${spokeSlug}/`, getEntryFilepath(spoke ?? city));
+      add(`/${spokeSlug}/`, getEntryFilepath(spoke ?? city));
     }
   }
 

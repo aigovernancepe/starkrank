@@ -59,27 +59,27 @@ const contactPaths: Record<Locale, string> = {
   en: '/en/contact/',
   pe: '/pe/contacto/',
   de: '/kontakt/',
-  'ch-de': '/ch-de/kontakt/',
+  'ch-de': '/kontakt/',
 };
 
 const privacyPaths: Record<Locale, string> = {
   en: '/en/privacy/',
   pe: '/pe/privacidad/',
   de: '/datenschutz/',
-  'ch-de': '/ch-de/datenschutz/',
+  'ch-de': '/datenschutz/',
 };
 
 const impressumPaths: Record<string, string> = {
   en: '/en/imprint/',
   de: '/impressum/',
-  'ch-de': '/ch-de/impressum/',
+  'ch-de': '/impressum/',
 };
 
 const aboutPaths: Record<Locale, string> = {
   en: '/en/about/',
   pe: '/pe/',
   de: '/ueber-uns/',
-  'ch-de': '/ch-de/ueber-uns/',
+  'ch-de': '/ueber-uns/',
 };
 
 /** Locale-specific lead magnet overrides for footer audits section. */
@@ -98,9 +98,9 @@ const auditPaths: Record<Locale, NavItem[]> = {
     { label: 'Kostenloser Copywriting Check', href: '/kostenloser-copywriting-check/' },
   ],
   'ch-de': [
-    { label: 'Kostenloser AI Search Optimization Check', href: '/ch-de/aiso-check/' },
-    { label: 'Kostenloser Google Ads Check', href: '/ch-de/kostenloser-google-ads-check/' },
-    { label: 'Kostenloser Copywriting Check', href: '/ch-de/kostenloser-copywriting-check/' },
+    { label: 'Kostenloser AI Search Optimization Check', href: '/aiso-check/' },
+    { label: 'Kostenloser Google Ads Check', href: '/kostenloser-google-ads-check/' },
+    { label: 'Kostenloser Copywriting Check', href: '/kostenloser-copywriting-check/' },
   ],
 };
 
@@ -110,39 +110,8 @@ export function getLocalizedAudits(locale: Locale): NavItem[] {
 }
 
 /**
- * Services with a DE service-hub page at /services/<slug>/.
- * Kept in sync with src/content/service-hubs/*--de.md. When a new DE hub ships,
- * add its serviceSlug → urlSlug mapping here so the mega-menu routes to the hub
- * at the correct URL. urlSlug differs from serviceSlug for Phase 3d hubs that
- * migrated to buyer-qualified keyword URLs (per feedback_serp_intent_locale_verification).
- * AISO is intentionally absent — it routes to /aiso-check/.
- */
-const deServiceHubSlugMap = new Map<string, string>([
-  // Phase 3d keyword URLs (buyer-qualified; SERP-intent-verified)
-  ['technical-web-design', 'webdesign-agentur'],
-  ['performance-web-development', 'webagentur-deutschland'],
-  ['technical-seo-audit', 'seo-audit-agentur'],
-  ['google-ads-management', 'google-ads-betreuung'],
-  ['local-seo-consulting', 'local-seo-agentur'],
-  ['authority-link-building', 'linkaufbau-agentur'],
-  // Pillar hub: AI Search Optimization → buyer/commercial head term "ai-seo"
-  // (DE 880/mo, highest CPC; DataForSEO pull 2026-06-19). The dead literal
-  // "ki-suchoptimierung" (10/mo) is deliberately NOT the slug. See
-  // project_saas_slug_reservation update — "AI SEO" un-reserved from .ai.
-  ['ai-search-optimization', 'ai-seo'],
-  // Other DE hubs: urlSlug equals serviceSlug (no keyword migration warranted)
-  ['google-ads-audit', 'google-ads-audit'],
-  ['paid-social-strategy', 'paid-social-strategy'],
-  ['content-marketing', 'content-marketing-agentur'],
-  ['seo-copywriting', 'seo-texterstellung'],
-  ['copywriting-audit', 'copywriting-audit'],
-  ['audience-persona-mapping', 'zielgruppenanalyse'],
-  ['google-analytics-consultancy', 'google-analytics-consultancy'],
-]);
-
-/**
  * CH-DE service hubs — Phase 3d (2026-04-26).
- * Six greenfield hubs at /ch-de/services/<urlSlug>/, all using <service>-schweiz
+ * Six greenfield hubs at /services/<urlSlug>/, all using <service>-schweiz
  * keyword pattern (validated against CH SERP buyer-intent in starkrank-v2 briefs).
  */
 const chDeServiceHubSlugMap = new Map<string, string>([
@@ -161,18 +130,18 @@ const chDeServiceHubSlugMap = new Map<string, string>([
 
 /**
  * Prefix a root-relative path with the locale's URL namespace.
- * DE is served at root (no prefix); EN at /en/*; CH-DE at /ch-de/*.
+ * DE is served at root (no prefix); EN at /en/*; CH-DE at /*.
  */
-function localePrefixFor(locale: Locale): string {
-  if (locale === 'de') return '';
-  return `/${locale}`;
+function localePrefixFor(_locale: Locale): string {
+  // CH-DE is served at root since the CH-only trim; no locale prefixes remain.
+  return '';
 }
 
 /**
  * Convert a navigation href (written in canonical EN-slug form) to its
- * locale-aware equivalent. Post-Phase-2b: DE sits at root, so DE returns
- * paths unprefixed (with DE slug rewrites where applicable); EN gets a
- * /en/ prefix; CH-DE gets /ch-de/ prefix.
+ * locale-aware equivalent. Since the CH-only trim (2026-12) CH-DE is the only
+ * live locale and is served at root; the other branches are dead code until
+ * the navigation is rewritten.
  */
 export function getLocalizedNavHref(href: string, locale: Locale): string {
   // Legal + company pages — explicit per-locale slugs
@@ -183,11 +152,8 @@ export function getLocalizedNavHref(href: string, locale: Locale): string {
 
   const prefix = localePrefixFor(locale);
 
-  // Blog index — each locale has its own index page.
-  // DE blog stays at /de/blog/* (Phase 2b debt — see public/_redirects);
-  // override the empty DE prefix so the menu doesn't point at /blog/, which
-  // _redirects 301s to /en/blog/.
-  if (href === '/blog/') return locale === 'de' ? '/de/blog/' : `${prefix}/blog/`;
+  // Blog index (CH-DE, at root since the CH-only trim).
+  if (href === '/blog/') return '/blog/';
 
 // Pricing — DE + CH-DE keep the /preise/seo/ page; hidden in EN nav via
   // hiddenInLocales. PE has no fixed-price page (consultative pricing) — point
@@ -195,7 +161,7 @@ export function getLocalizedNavHref(href: string, locale: Locale): string {
   // Currently a single entry pointing at /preise/seo/; will restructure
   // to a dropdown when /preise/google-ads/ unparks.
   if (href === '/preise/seo/') {
-    if (locale === 'ch-de') return '/ch-de/preise/seo/';
+    if (locale === 'ch-de') return '/preise/seo/';
     if (locale === 'pe') return '/pe/blog/precios-seo-peru/';
     return '/preise/seo/';
   }
@@ -218,26 +184,21 @@ export function getLocalizedNavHref(href: string, locale: Locale): string {
     // EN locale: services live at /en/services/{slug}/
     if (locale === 'en') return `/en${href}`;
 
-    // DE locale: services with a DE hub go to their /services/<urlSlug>/ page.
-    // urlSlug may differ from serviceSlug for Phase 3d keyword-URL migrations.
-    // (AISO routes to /aiso-check/ via flatLocaleSlugs — same path for DE + CH-DE.)
-    if (locale === 'de' && deServiceHubSlugMap.has(serviceSlug)) {
-      return `/services/${deServiceHubSlugMap.get(serviceSlug)}/`;
-    }
 
     // CH-DE locale: services with a CH-DE hub (Phase 3d, 6 services) go to their
-    // /ch-de/services/<urlSlug>/ page. Other CH-DE services fall through to the
+    // /services/<urlSlug>/ page. Other CH-DE services fall through to the
     // city-spoke fallback.
     if (locale === 'ch-de' && chDeServiceHubSlugMap.has(serviceSlug)) {
-      return `/ch-de/services/${chDeServiceHubSlugMap.get(serviceSlug)}/`;
+      return `/services/${chDeServiceHubSlugMap.get(serviceSlug)}/`;
     }
 
     const flatSlug = getFlatLocaleSlug(serviceSlug, locale);
     if (flatSlug !== null) {
       return `${prefix}/${flatSlug}/`;
     }
+    // No CH page for this service (EN catalog is retired) → services hub.
     if (!hasLocalizedService(serviceSlug, locale)) {
-      return `/en${href}`;
+      return '/services/';
     }
     const city = defaultCity[locale];
     const spokePath = getSpokePath(serviceSlug, city, locale);

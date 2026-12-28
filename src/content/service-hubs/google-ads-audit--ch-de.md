@@ -60,7 +60,7 @@ faq:
 
 Ein Google Ads Audit prüft Ihr Werbekonto systematisch darauf, wo Budget verloren geht und welche wenigen Änderungen den grössten Effekt haben. Es ist kein laufendes Management, sondern der Gesundheits-Check: eine Momentaufnahme, die zeigt, wo Ihr Konto heute steht und wo die grössten Hebel liegen.
 
-StarkRank arbeitet nach einem offen dokumentierten Verfahren statt nach einem Blackbox-Report. Den kostenlosen [Erst-Check](/ch-de/kostenloser-google-ads-check/) führen wir auf Wunsch auch ohne Zugang zu Ihrem Konto durch — über öffentliche Wettbewerbs- und Marktdaten. So beantworten wir auch die Vorfrage, ob sich Google Ads für Sie überhaupt lohnt, bevor Sie ein erstes Budget einsetzen.
+StarkRank arbeitet nach einem offen dokumentierten Verfahren statt nach einem Blackbox-Report. Den kostenlosen [Erst-Check](/kostenloser-google-ads-check/) führen wir auf Wunsch auch ohne Zugang zu Ihrem Konto durch — über öffentliche Wettbewerbs- und Marktdaten. So beantworten wir auch die Vorfrage, ob sich Google Ads für Sie überhaupt lohnt, bevor Sie ein erstes Budget einsetzen.
 
 ## Welche Bereiche prüft ein Google Ads Audit?
 
@@ -88,7 +88,7 @@ Das Audit läuft in fünf klar getrennten Schritten ab:
 4. **revDSG-Tracking und Qualitätssignale** — Prüfung von Consent Mode v2 mit default-denied, Server-Side-Tagging mit Datenresidenz in europe-west6, Conversion-Tracking-Integrität, Qualitätsfaktor und Impression-Share-Verlusten
 5. **Report und priorisierter Massnahmenplan** — Befunde sortiert nach Budget-Impact, pro Befund eine konkrete Fix-Empfehlung, gemeinsamer Walkthrough und ein strukturierter Plan zur direkten Umsetzung
 
-Nach dem Walkthrough sind Sie handlungsfähig — ob Sie intern, mit Ihrer bestehenden Agentur oder mit uns in der [laufenden Betreuung](/ch-de/services/google-ads-schweiz/) weitermachen.
+Nach dem Walkthrough sind Sie handlungsfähig — ob Sie intern, mit Ihrer bestehenden Agentur oder mit uns in der [laufenden Betreuung](/services/google-ads-schweiz/) weitermachen.
 
 ## Welche typischen Befunde finden wir in Schweizer Google-Ads-Konten?
 
@@ -105,7 +105,7 @@ Die Klickpreise sind dabei stark vertikal-spezifisch: Finanz und Zürich liegen 
 
 Der Erst-Check Ihres Kontos ist kostenlos und zeigt die grössten Budgetlecks. Das vollständige Audit mit umsetzbarem Massnahmenplan ist eine bezahlte Leistung; den Preis nennen wir nach dem Erst-Check, weil er von Kontogrösse und Kampagnenzahl abhängt. Kein "Preis auf Anfrage" als Verkaufshürde — Sie wissen vorher, was Sie bekommen.
 
-Wer zuerst eine schnelle Einschätzung möchte, startet mit dem [kostenlosen Google Ads Check](/ch-de/kostenloser-google-ads-check/); wer laufende Steuerung nach dem Audit sucht, findet sie in der [Google-Ads-Betreuung](/ch-de/services/google-ads-schweiz/).
+Wer zuerst eine schnelle Einschätzung möchte, startet mit dem [kostenlosen Google Ads Check](/kostenloser-google-ads-check/); wer laufende Steuerung nach dem Audit sucht, findet sie in der [Google-Ads-Betreuung](/services/google-ads-schweiz/).
 
 ## Können Sie das Audit selbst durchführen?
 
@@ -123,7 +123,7 @@ Als kondensierte Checkliste zum Selbermachen:
 8. Budget in die liefernden Kampagnen umschichten
 9. Smart Bidding und Performance Max gezielt steuern statt laufen lassen
 
-Für die Conversion-Messung als Fundament hilft eine saubere [Analytics-Beratung](/ch-de/analytics-beratung-zuerich/) — ohne korrekte Datenbasis bleibt jedes Audit eine Schätzung.
+Für die Conversion-Messung als Fundament hilft eine saubere [Analytics-Beratung](/analytics-beratung-zuerich/) — ohne korrekte Datenbasis bleibt jedes Audit eine Schätzung.
 
 ## Für wen lohnt sich ein Google Ads Audit?
 
@@ -142,4 +142,4 @@ Für kleine Konten mit sehr tiefem Monatsbudget ist ein vollständiges Audit oft
 
 Am Ende erhalten Sie einen Befundreport mit Budget-Auswirkung pro Finding, einen priorisierten Massnahmenplan mit Aufwandseinschätzung, einen gemeinsamen Walkthrough und einen strukturierten Plan, den Ihr Team oder Ihre Agentur direkt umsetzen kann.
 
-Der Report ist so geschrieben, dass sowohl die Marketing-Leitung als auch die operative Google-Ads-Person damit arbeiten können — erstere bekommt die Prioritäts- und Budgetperspektive, letztere die konkreten Konto-Schritte. Für Unternehmen ohne internes Team ist der Anschluss an die [Google-Ads-Betreuung](/ch-de/services/google-ads-schweiz/) der direkte Weg zur Umsetzung.
+Der Report ist so geschrieben, dass sowohl die Marketing-Leitung als auch die operative Google-Ads-Person damit arbeiten können — erstere bekommt die Prioritäts- und Budgetperspektive, letztere die konkreten Konto-Schritte. Für Unternehmen ohne internes Team ist der Anschluss an die [Google-Ads-Betreuung](/services/google-ads-schweiz/) der direkte Weg zur Umsetzung.
