@@ -1,116 +1,66 @@
-# CH-only trim (2026-12-28): the site serves Deutschschweiz only.
-# CH-DE moved from /ch-de/* to root; DE, EN and PE locales were removed.
+# CH-only site (2026-12-28): Deutschschweiz only, local SEO as the core offer.
+# Phase 1 moved CH-DE from /ch-de/* to root and removed the DE, EN and PE
+# locales. Phase 2 cut the site down to local SEO, the industry pages, pricing
+# and the company/legal pages.
 #
-# Policy: 301 only where a genuine CH equivalent exists. Everything else from
-# the retired locales returns 404 on purpose — a blanket redirect to the home
-# page is treated by Google as a soft-404 and helps no one.
+# Policy: 301 only where a genuine equivalent exists. Everything else that was
+# retired returns 404 on purpose — a blanket redirect to the home page is
+# treated by Google as a soft-404 and helps no one.
 #
 # Order matters — Cloudflare Pages applies the first matching rule, so every
-# specific /ch-de/ alias sits ABOVE the /ch-de/* catch-all to avoid 2-hop chains.
+# specific /ch-de/ path sits ABOVE the /ch-de/* catch-all to avoid 2-hop chains.
 
-# ─── Legacy CH-DE aliases (single hop to the new root URL) ─────────
-/ch-de/sme-expertise-library/        /expertenbibliothek/                        301
-/ch-de/expert-interview/             /experteninterview/                         301
-/ch-de/seo-schweiz/                  /seo-agentur-schweiz/                       301
-/ch-de/schnellcheck/                 /preise/seo/                                301
-/ch-de/digitale-pr-basel/            /services/seo-audit-schweiz/                301
-/ch-de/reaktive-pressearbeit-basel/  /services/seo-audit-schweiz/                301
-/ch-de/services/linkaufbau-schweiz/  /services/seo-audit-schweiz/                301
-/ch-de/linkaufbau-basel/             /services/seo-audit-schweiz/                301
-/ch-de/zielgruppenanalyse-basel/     /services/                                  301
-/ch-de/sea-agentur/                  /services/#performance-media                302
-/ch-de/llmo-agentur/                 /services/#search-ai-intelligence           302
+# ─── Local SEO (the one service page) ──────────────────────────────
+/ch-de/services/lokale-seo-schweiz/      /lokale-seo-schweiz/        301
+/services/lokale-seo-schweiz/            /lokale-seo-schweiz/        301
+/ch-de/lokale-seo-beratung-basel/        /lokale-seo-schweiz/        301
+/lokale-seo-beratung-basel/              /lokale-seo-schweiz/        301
+/ch-de/lokale-seo-beratung-zuerich/      /lokale-seo-schweiz/        301
+/lokale-seo-beratung-zuerich/            /lokale-seo-schweiz/        301
+/ch-de/services/                         /lokale-seo-schweiz/        301
+/services/                               /lokale-seo-schweiz/        301
+/services/local-seo-agentur/             /lokale-seo-schweiz/        301
+/services/local-seo-consulting/          /lokale-seo-schweiz/        301
+/en/services/local-seo-consulting/       /lokale-seo-schweiz/        301
 
-# Same aliases at root (old DE-root paths that now have a CH page)
-/sme-expertise-library/              /expertenbibliothek/                        301
-/expert-interview/                   /experteninterview/                         301
-/seo-schweiz/                        /seo-agentur-schweiz/                       301
-/schnellcheck/                       /preise/seo/                                301
-/digitale-pr-basel/                  /services/seo-audit-schweiz/                301
-/reaktive-pressearbeit-basel/        /services/seo-audit-schweiz/                301
-/services/linkaufbau-schweiz/        /services/seo-audit-schweiz/                301
-/linkaufbau-basel/                   /services/seo-audit-schweiz/                301
-/zielgruppenanalyse-basel/           /services/                                  301
-/sea-agentur/                        /services/#performance-media                302
-/llmo-agentur/                       /services/#search-ai-intelligence           302
+# ─── Pricing ───────────────────────────────────────────────────────
+/ch-de/preise/seo/                       /preise/                    301
+/preise/seo/                             /preise/                    301
+/ch-de/schnellcheck/                     /preise/                    301
+/schnellcheck/                           /preise/                    301
+
+# ─── Generic SEO-agency pages → home (the home page is that page now) ──
+/ch-de/seo-agentur-schweiz/              /                           301
+/seo-agentur-schweiz/                    /                           301
+/ch-de/seo-schweiz/                      /                           301
+/seo-schweiz/                            /                           301
 
 # ─── CH-DE moved to root ───────────────────────────────────────────
-/ch-de                               /                                           301
-/ch-de/*                             /:splat                                     301
-/schweiz/                            /                                           301
+/ch-de                                   /                           301
+/ch-de/*                                 /:splat                     301
+/schweiz/                                /                           301
 
 # ─── Retired locale homes → CH home ────────────────────────────────
 # The brand SERP was held by /en/; the CH home is the brand's only home now.
-/en/                                 /                                           301
-/en                                  /                                           301
-/pe/                                 /                                           301
-/pe                                  /                                           301
-/de/                                 /                                           301
-/deutschland/                        /                                           301
-/peru/                               /                                           301
-/locations/                          /                                           301
+/en/                                     /                           301
+/en                                      /                           301
+/pe/                                     /                           301
+/pe                                      /                           301
+/de/                                     /                           301
+/deutschland/                            /                           301
+/peru/                                   /                           301
+/locations/                              /                           301
 
-# ─── Retired DE service hubs with a CH counterpart ─────────────────
-/services/webdesign-agentur/         /services/webdesign-schweiz/                301
-/services/webagentur-deutschland/    /services/webagentur-schweiz/               301
-/services/seo-audit-agentur/         /services/seo-audit-schweiz/                301
-/services/google-ads-betreuung/      /services/google-ads-schweiz/               301
-/services/local-seo-agentur/         /services/lokale-seo-schweiz/               301
-/services/ai-seo/                    /services/ai-seo-schweiz/                   301
-/de/services/                        /services/                                  301
-
-# Legacy EN-slug service URLs at root
-/services/technical-web-design/      /services/webdesign-schweiz/                301
-/services/performance-web-development/ /services/webagentur-schweiz/             301
-/services/technical-seo-audit/       /services/seo-audit-schweiz/                301
-/services/google-ads-management/     /services/google-ads-schweiz/               301
-/services/local-seo-consulting/      /services/lokale-seo-schweiz/               301
-/services/ai-search-optimization/    /services/ai-seo-schweiz/                   301
-/services/ai-search-optimization     /services/ai-seo-schweiz/                   301
-
-# ─── Retired EN services with a CH counterpart ─────────────────────
-/en/services/technical-web-design/        /services/webdesign-schweiz/           301
-/en/services/performance-web-development/ /services/webagentur-schweiz/          301
-/en/services/technical-seo-audit/         /services/seo-audit-schweiz/           301
-/en/services/google-ads-management/       /services/google-ads-schweiz/          301
-/en/services/google-ads-audit/            /services/google-ads-audit/            301
-/en/services/local-seo-consulting/        /services/lokale-seo-schweiz/          301
-/en/services/ai-search-optimization/      /services/ai-seo-schweiz/              301
-/en/services/eeat-audit/                  /eeat-audit/                           301
-/en/services/ecommerce-seo-audit/         /ecommerce-seo-audit/                  301
-/en/aiso-score/                           /aiso-check/                           301
-/aiso-score/                              /aiso-check/                           301
-/free-aiso-score/                         /aiso-check/                           301
-/en/free-google-ads-audit/                /kostenloser-google-ads-check/         301
-/free-google-ads-audit/                   /kostenloser-google-ads-check/         301
-/audits/free-google-ads-check/            /kostenloser-google-ads-check/         301
-/en/free-copywriting-audit/               /kostenloser-copywriting-check/        301
-/free-copywriting-audit/                  /kostenloser-copywriting-check/        301
-/audits/copywriting-ux-analysis/          /kostenloser-copywriting-check/        301
-
-# Legacy EN utility slugs at root
-/about/                              /ueber-uns/                                 301
-/contact/                            /kontakt/                                   301
-/imprint/                            /impressum/                                 301
-/privacy/                            /datenschutz/                               301
-/en/about/                           /ueber-uns/                                 301
-/en/contact/                         /kontakt/                                   301
-/en/imprint/                         /impressum/                                 301
-/en/privacy/                         /datenschutz/                               301
-
-# ─── Retired blog posts with a CH counterpart (former hreflang pairs) ──
-/de/blog/                                    /blog/                                     301
-/de/blog/seo-kosten/                         /blog/seo-kosten-schweiz/                  301
-/de/blog/seo-vs-google-ads-de/               /blog/seo-vs-google-ads-ch/                301
-/de/blog/seo-agentur-auswaehlen/             /blog/seo-agentur-auswaehlen-ch/           301
-/de/blog/google-ai-overviews/                /blog/google-ai-overviews-ch/              301
-/de/blog/generative-engine-optimization/     /blog/generative-engine-optimization-ch/   301
-/en/blog/                                    /blog/                                     301
-/en/blog/seo-pricing-guide/                  /blog/seo-kosten-schweiz/                  301
-/en/blog/seo-vs-google-ads/                  /blog/seo-vs-google-ads-ch/                301
-/en/blog/how-to-choose-seo-agency/           /blog/seo-agentur-auswaehlen-ch/           301
-/blog/seo-kosten/                            /blog/seo-kosten-schweiz/                  301
-/blog/seo-vs-google-ads-de/                  /blog/seo-vs-google-ads-ch/                301
-/blog/seo-agentur-auswaehlen/                /blog/seo-agentur-auswaehlen-ch/           301
-/blog/google-ai-overviews/                   /blog/google-ai-overviews-ch/              301
-/blog/generative-engine-optimization/        /blog/generative-engine-optimization-ch/   301
+# ─── Legacy utility slugs ──────────────────────────────────────────
+/about/                                  /ueber-uns/                 301
+/contact/                                /kontakt/                   301
+/imprint/                                /impressum/                 301
+/privacy/                                /datenschutz/               301
+/en/about/                               /ueber-uns/                 301
+/en/contact/                             /kontakt/                   301
+/en/imprint/                             /impressum/                 301
+/en/privacy/                             /datenschutz/               301
+/de/ueber-uns/                           /ueber-uns/                 301
+/de/kontakt/                             /kontakt/                   301
+/de/impressum/                           /impressum/                 301
+/de/datenschutz/                         /datenschutz/               301

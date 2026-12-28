@@ -4,14 +4,10 @@
 
 StarkRank is a Swiss digital marketing agency serving the German-speaking part of Switzerland (Deutschschweiz), based in Basel-Landschaft. We help Swiss businesses — especially medical practices, law and notary firms and wealth managers — get found locally on Google and cited by AI-powered search engines. Operated by StarkRank Feye (UID: CHE-220.283.724), a Swiss sole proprietorship. The site is in Swiss German (de-CH); prices are in CHF.
 
-## Services
+## Service
 
-- [Lokale SEO Schweiz](https://starkrank.com/services/lokale-seo-schweiz/): Google Business Profile optimisation, NAP consistency, local citations, LocalBusiness schema and review management.
-- [SEO Audit Schweiz](https://starkrank.com/services/seo-audit-schweiz/): Crawl analysis, Core Web Vitals, structured data validation and AI crawler access.
-- [AI SEO & KI-Suchoptimierung Schweiz](https://starkrank.com/services/ai-seo-schweiz/): Visibility and citation strategy for ChatGPT, Perplexity, Google AI Overviews and Copilot.
-- [Google Ads Schweiz](https://starkrank.com/services/google-ads-schweiz/) and [Google Ads Audit](https://starkrank.com/services/google-ads-audit/)
-- [Webdesign Schweiz](https://starkrank.com/services/webdesign-schweiz/) and [Webagentur Schweiz](https://starkrank.com/services/webagentur-schweiz/)
-- [Pricing (CHF)](https://starkrank.com/preise/seo/)
+- [Lokale SEO Schweiz](https://starkrank.com/lokale-seo-schweiz/): Google Business Profile optimisation, NAP consistency, local citations, LocalBusiness schema and review management.
+- [Pricing (CHF)](https://starkrank.com/preise/)
 
 ## Industries
 

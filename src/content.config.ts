@@ -14,64 +14,6 @@ const metaDescription = z
   .string()
   .max(155, { message: 'description must be ≤155 chars (SERP meta budget)' });
 
-const services = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/services' }),
-  schema: z.object({
-    title: z.string(),
-    slug: z.string(),
-    description: z.string(),
-    pillar: z.enum([
-      'search-ai-intelligence',
-      'performance-media',
-      'authority-pr',
-      'content-copywriting',
-      'data-web',
-    ]),
-    isPillarHub: z.boolean().default(false),
-    icon: z.string().optional(),
-    features: z.array(z.string()).optional(),
-    relatedServices: z.array(z.string()).optional(),
-    ogImage: z.string().optional(),
-    faq: z.array(faqItem).optional(),
-    updatedDate: z.coerce.date().optional(),
-  }),
-});
-
-const blog = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/blog' }),
-  schema: z.object({
-    title: z.string(),
-    description: z.string(),
-    pubDate: z.coerce.date(),
-    updatedDate: z.coerce.date().optional(),
-    author: z.string().default('StarkRank'),
-    tags: z.array(z.string()).optional(),
-    locale: z.enum(['en', 'pe', 'de', 'ch-de']).default('en'),
-    category: z.string().optional(),
-    ogImage: z.string().optional(),
-    faq: z.array(faqItem).optional(),
-  }),
-});
-
-const cities = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/cities' }),
-  schema: z.object({
-    city: z.string(),
-    citySlug: z.string(),
-    country: z.string(),
-    locale: z.enum(['en', 'pe', 'de', 'ch-de']),
-    services: z.array(z.string()),
-    coordinates: z.object({
-      lat: z.number(),
-      lng: z.number(),
-    }),
-    localPhone: z.string().optional(),
-    address: z.string().optional(),
-    region: z.string().optional(),
-    postalCode: z.string().optional(),
-  }),
-});
-
 const serviceHubs = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/service-hubs' }),
   schema: z.object({
@@ -82,7 +24,7 @@ const serviceHubs = defineCollection({
     // for the rationale (DE bare-keyword SERPs are guide/tool gravity wells;
     // agency hubs need buyer-qualified suffixes).
     urlSlug: z.string().optional(),
-    locale: z.enum(['de', 'ch-de']),
+    locale: z.literal('ch-de'),
     title: z.string().optional(),
     description: metaDescription,
     heroLede: z.string().optional(),
@@ -104,78 +46,6 @@ const serviceHubs = defineCollection({
   }),
 });
 
-const spokes = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/spokes' }),
-  schema: z.object({
-    serviceSlug: z.string(),
-    citySlug: z.string(),
-    locale: z.enum(['en', 'pe', 'de', 'ch-de']),
-    title: z.string(),
-    description: z.string(),
-    localCTA: z.string().optional(),
-    highlights: z.array(z.object({
-      title: z.string(),
-      description: z.string(),
-    })).optional(),
-    sectors: z.array(z.object({
-      name: z.string(),
-      description: z.string(),
-    })).optional(),
-    deliverables: z.array(z.string()).optional(),
-    clientProvides: z.array(z.object({
-      title: z.string(),
-      description: z.string(),
-    })).optional(),
-    faq: z.array(faqItem).optional(),
-    updatedDate: z.coerce.date().optional(),
-    highlightsTitle: z.string().optional(),
-    sectorsTitle: z.string().optional(),
-  }),
-});
-
-const glossary = defineCollection({
-  loader: glob({
-    pattern: '**/*.{md,mdx}',
-    base: './src/content/glossary',
-    generateId: ({ entry }) => entry.replace(/\.[^.]+$/, ''),
-  }),
-  schema: z.object({
-    term: z.string(),
-    slug: z.string(),
-    locale: z.enum(['de', 'ch-de']),
-    bucket: z.enum(['methodology', 'industry-seo', 'ai-search', 'regulatory']),
-    abbreviation: z.string().optional(),
-    aliases: z.array(z.string()).optional(),
-    related: z.array(z.string()).optional(),
-    sources: z
-      .array(z.object({ label: z.string(), url: z.string().url() }))
-      .optional(),
-  }),
-});
-
-const cityHubs = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/city-hubs' }),
-  schema: z.object({
-    citySlug: z.string(),
-    locale: z.enum(['de', 'ch-de']),
-    title: z.string(),
-    description: metaDescription,
-    heroHeadline: z.string(),
-    heroLede: z.string(),
-    sectorsTitle: z.string().optional(),
-    sectors: z.array(z.object({
-      name: z.string(),
-      description: z.string(),
-    })).optional(),
-    whyTitle: z.string().optional(),
-    whyParagraphs: z.array(z.string()).optional(),
-    servicesTitle: z.string().optional(),
-    servicesIntro: z.string().optional(),
-    featuredServices: z.array(z.string()).optional(),
-    faq: z.array(faqItem).optional(),
-    cta: z.string().optional(),
-    updatedDate: z.coerce.date().optional(),
-  }),
-});
-
-export const collections = { services, blog, cities, spokes, serviceHubs, cityHubs, glossary };
+// CH-only trim (2026-12): only the local-SEO hub entry remains; it is
+// rendered by src/pages/lokale-seo-schweiz.astro.
+export const collections = { serviceHubs };

@@ -1,50 +1,21 @@
 ---
 import Logo from './Logo.astro';
-import { footerNav, getLocalizedNavHref, getLocalizedAudits } from '../../data/navigation';
-import { getCurrentLocale, t } from '../../utils/i18n';
-import type { Locale } from '../../data/locales';
+import { footerNav } from '../../data/navigation';
+import { t } from '../../utils/i18n';
 
-interface Props {
-  locale?: string;
-}
-
-const { locale: localeProp } = Astro.props;
-const locale = (localeProp ?? getCurrentLocale(Astro.url) ?? 'en') as Locale;
+const locale = 'ch-de';
 const year = new Date().getFullYear();
-const localizedAudits = getLocalizedAudits(locale);
 
 const taglineLines = t('footer.tagline', locale)
   .split(/\.\s+/)
   .filter(Boolean)
   .map((line) => line.replace(/\.$/, '') + '.');
 
-const pillarKeys: Record<string, string> = {
-  'Search & AI': 'pillar.search-ai-intelligence',
-  'Performance Media': 'pillar.performance-media',
-  'Digital PR': 'pillar.authority-pr',
-  'Content': 'pillar.content-copywriting',
-  'Data & Web': 'pillar.data-web',
-};
-
-const companyKeys: Record<string, string> = {
-  'About': 'nav.about',
-  'Locations': 'nav.locations',
-  'Blog': 'nav.blog',
-  'Contact': 'nav.contact',
-};
-
-const auditKeys: Record<string, string> = {
-  'Free Google Ads Audit': 'footer.freeAdsAudit',
-  'Copywriting Audit': 'footer.copywritingAudit',
-};
-
-const cityHubs = {
-  ch: [
-    { label: 'Basel', href: '/agentur-basel/' },
-    { label: 'Bern', href: '/agentur-bern/' },
-    { label: 'Zürich', href: '/agentur-zuerich/' },
-  ],
-};
+const columns = [
+  { title: 'Leistung', items: footerNav.service },
+  { title: 'Branchen', items: footerNav.industries },
+  { title: 'Unternehmen', items: footerNav.company },
+];
 ---
 
 <footer class="bg-navy text-cream">
@@ -68,77 +39,22 @@ const cityHubs = {
         </div>
       </div>
 
-      <!-- Services -->
-      <div>
-        <h2 class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-4">
-          {t('footer.services', locale)}
-        </h2>
-        <ul class="space-y-2">
-          {footerNav.pillars.map((item) => (
-            <li>
-              <a href={getLocalizedNavHref(item.href, locale)} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
-                {t(pillarKeys[item.label] ?? item.label, locale)}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- Company -->
-      <div>
-        <h2 class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-4">
-          {t('footer.company', locale)}
-        </h2>
-        <ul class="space-y-2">
-          {footerNav.company.map((item) => (
-            <li>
-              <a href={getLocalizedNavHref(item.href, locale)} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
-                {t(companyKeys[item.label] ?? item.label, locale)}
-              </a>
-            </li>
-          ))}
-          {(locale === 'de' || locale === 'ch-de') && (
-            <li>
-              <a href={locale === 'ch-de' ? '/glossar/' : '/glossar/'} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
-                {t('nav.glossary', locale)}
-              </a>
-            </li>
-          )}
-        </ul>
-      </div>
-
-      <!-- Audits -->
-      <div>
-        <h2 class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-4">
-          {t('footer.audits', locale)}
-        </h2>
-        <ul class="space-y-2">
-          {localizedAudits.map((item) => (
-            <li>
-              <a href={item.href} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-
-    <div class="mt-12 pt-8 border-t border-gray/20">
-      <h2 class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-4">
-        {t('footer.locations', locale)}
-      </h2>
-      <div class="space-y-2">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-body text-gray-light">
-          <span class="font-semibold text-cream/80 mr-2">{t('footer.locations.ch', locale)}:</span>
-          {cityHubs.ch.map((city, idx) => (
-            <>
-              {idx > 0 && <span aria-hidden="true" class="text-gray/50">·</span>}
-              <a href={city.href} class="hover:text-cream transition-colors">{city.label}</a>
-            </>
-          ))}
+      {columns.map((col) => (
+        <div>
+          <h2 class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-4">
+            {col.title}
+          </h2>
+          <ul class="space-y-2">
+            {col.items.map((item) => (
+              <li>
+                <a href={item.href} class="text-sm font-body text-gray-light hover:text-cream transition-colors">
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
-      </div>
+      ))}
     </div>
 
     <div class="mt-12 pt-8 border-t border-gray/20 flex flex-col sm:flex-row items-center justify-between gap-2">
@@ -146,14 +62,12 @@ const cityHubs = {
         &copy; {year} StarkRank. {t('footer.rights', locale)}
       </p>
       <div class="flex gap-4">
-        <a href={getLocalizedNavHref('/privacy/', locale)} class="text-xs text-gray font-body hover:text-cream transition-colors">
-          {t('footer.privacy', locale)}
+        <a href="/datenschutz/" class="text-xs text-gray font-body hover:text-cream transition-colors">
+          Datenschutz
         </a>
-        {(locale === 'en' || locale === 'de' || locale === 'ch-de') && (
-          <a href={getLocalizedNavHref('/impressum/', locale)} class="text-xs text-gray font-body hover:text-cream transition-colors">
-            {locale === 'en' ? 'Imprint' : 'Impressum'}
-          </a>
-        )}
+        <a href="/impressum/" class="text-xs text-gray font-body hover:text-cream transition-colors">
+          Impressum
+        </a>
         {/* Reopens the consent banner. Hidden until CookieConsent's script wires
             it up, so no-JS visitors never see a control that cannot work. */}
         <button

@@ -1,28 +1,16 @@
 import { localeConfig, defaultLocale, type Locale } from '../data/locales';
-import { en } from './translations/en';
-import { pe } from './translations/pe';
-import { de } from './translations/de';
 import { chde } from './translations/ch-de';
 
 const translations: Record<Locale, Record<string, string>> = {
-  en,
-  pe,
-  de,
   'ch-de': chde,
 };
 
 /**
- * Extract the current locale from a URL pathname.
- * Post-Phase-2b: DE lives at root, EN at /en/*, CH-DE at /*.
- * PE (es-PE) lives at /pe/*. /de/blog/ is intentionally retained as DE
- * (localized blog index tree).
+ * The site has a single locale (CH-DE at root) since the CH-only trim
+ * (2026-12). Kept as a function so callers stay unchanged.
  */
-export function getCurrentLocale(url: URL): Locale {
-  const path = url.pathname;
-  if (path.startsWith('/') || path === '/ch-de') return 'ch-de';
-  if (path.startsWith('/en/') || path === '/en') return 'en';
-  if (path.startsWith('/pe/') || path === '/pe') return 'pe';
-  return 'de';
+export function getCurrentLocale(_url: URL): Locale {
+  return 'ch-de';
 }
 
 /**

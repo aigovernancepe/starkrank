@@ -1,62 +1,9 @@
 ---
 import Logo from './Logo.astro';
-import { mainNav, getLocalizedNavHref } from '../../data/navigation';
-import { getCurrentLocale, t } from '../../utils/i18n';
-import type { Locale } from '../../data/locales';
+import { mainNav, primaryCta } from '../../data/navigation';
+import { t } from '../../utils/i18n';
 
-interface Props {
-  locale?: string;
-}
-
-const { locale: localeProp } = Astro.props;
-const locale = (localeProp ?? getCurrentLocale(Astro.url) ?? 'en') as Locale;
-
-// Translation map for nav item labels
-const navLabelKeys: Record<string, string> = {
-  'Services': 'nav.services',
-  'Pricing': 'nav.pricing',
-  'Blog': 'nav.blog',
-  'About': 'nav.about',
-  'Contact': 'nav.contact',
-};
-
-// Translation map for mega-menu pillar group labels
-const pillarLabelKeys: Record<string, string> = {
-  'Search & AI Intelligence': 'pillar.search-ai-intelligence',
-  'Performance Media': 'pillar.performance-media',
-  'Digital PR': 'pillar.authority-pr',
-  'Content': 'pillar.content-copywriting',
-  'Data & Web': 'pillar.data-web',
-};
-
-function localizeLabel(label: string): string {
-  const key = navLabelKeys[label] ?? pillarLabelKeys[label];
-  if (key) return t(key, locale);
-  // Try as a service name
-  const serviceKey = Object.entries({
-    'AI Search Optimization': 'service.ai-search-optimization',
-    'Technical SEO Audit': 'service.technical-seo-audit',
-    'Local SEO Consulting': 'service.local-seo-consulting',
-    'Google Ads Management': 'service.google-ads-management',
-    'Google Ads Audit': 'service.google-ads-audit',
-    'Paid Social Strategy': 'service.paid-social-strategy',
-    'Authority Link Building': 'service.authority-link-building',
-    'Content Marketing': 'service.content-marketing',
-    'SEO Copywriting': 'service.seo-copywriting',
-    'Copywriting Audit': 'service.copywriting-audit',
-    'Audience Persona Mapping': 'service.audience-persona-mapping',
-    'Technical Web Design': 'service.technical-web-design',
-    'Google Analytics Consultancy': 'service.google-analytics-consultancy',
-    'Performance Web Development': 'service.performance-web-development',
-    'E-commerce SEO Audit': 'service.ecommerce-seo-audit',
-    'Pre-Deploy SEO Check': 'service.pre-deploy-seo-check',
-    'E-E-A-T Audit': 'service.eeat-audit',
-    'SME Expertise Library': 'service.sme-expertise-library',
-    'Expert Interview': 'service.expert-interview',
-  }).find(([name]) => name === label);
-  if (serviceKey) return t(serviceKey[1], locale);
-  return label;
-}
+const locale = 'ch-de';
 ---
 
 <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-sm border-b border-gray-light/30">
@@ -65,63 +12,51 @@ function localizeLabel(label: string): string {
 
     <!-- Desktop Nav -->
     <div class="hidden lg:flex items-center gap-8">
-      {mainNav.filter((item) => !item.hiddenInLocales?.includes(locale)).map((item) => (
-        <div class="relative group">
+      {mainNav.map((item) => (
+        item.children ? (
+          <div class="relative group">
+            <button
+              type="button"
+              aria-haspopup="true"
+              class="text-sm font-label font-semibold uppercase tracking-wide text-dark hover:text-blue transition-colors inline-flex items-center gap-1"
+            >
+              {item.label}
+              <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+            <div class="absolute left-0 top-full pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all z-50">
+              <ul class="bg-white border border-gray-light rounded-lg shadow-xl p-4 space-y-1 min-w-[260px]">
+                {item.children.map((child) => (
+                  <li>
+                    <a href={child.href} class="block rounded px-3 py-2 text-sm font-body text-dark hover:bg-cream hover:text-blue transition-colors">
+                      {child.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        ) : (
           <a
-            href={getLocalizedNavHref(item.href, locale)}
+            href={item.href}
             class="text-sm font-label font-semibold uppercase tracking-wide text-dark hover:text-blue transition-colors"
           >
-            {localizeLabel(item.label)}
+            {item.label}
           </a>
-          {item.children && (
-            <div class="absolute left-0 top-full pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
-              <div class="bg-white border border-gray-light rounded-lg shadow-xl p-6 grid grid-cols-2 gap-6 min-w-[480px]">
-                {item.children.map((group) => (
-                  <div>
-                    <a href={getLocalizedNavHref(group.href, locale)} class="text-xs font-label font-bold uppercase tracking-widest text-blue mb-3 block">
-                      {localizeLabel(group.label)}
-                    </a>
-                    {group.children && (
-                      <ul class="space-y-2">
-                        {group.children.map((child) => (
-                          <li>
-                            <a href={getLocalizedNavHref(child.href, locale)} class="text-sm font-body text-dark hover:text-blue transition-colors">
-                              {localizeLabel(child.label)}
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-        </div>
+        )
       ))}
     </div>
 
     <div class="flex items-center gap-4">
-      {locale === 'pe' && (
-        <a href="/pe/apareces-en-google/" class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
-          Revisa Gratis
-        </a>
-      )}
-      {locale === 'de' && (
-        <a href="/aiso-check/" class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
-          Kostenloser AI-Search-Check
-        </a>
-      )}
-      {locale === 'ch-de' && (
-        <a href="/aiso-check/" class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
-          Kostenloser AI-Search-Check
-        </a>
-      )}
+      <a href={primaryCta.href} class="hidden lg:inline-flex items-center justify-center font-label font-semibold uppercase tracking-wide transition-all rounded-md bg-blue text-white hover:bg-blue-light px-4 py-2 text-xs">
+        {primaryCta.label}
+      </a>
       <!-- Mobile menu button -->
       <button
         id="mobile-menu-toggle"
         class="lg:hidden p-2 text-dark"
-        aria-label="Open menu"
+        aria-label="Menü öffnen"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
@@ -133,26 +68,25 @@ function localizeLabel(label: string): string {
   <!-- Mobile Nav -->
   <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-light">
     <div class="px-6 py-4 space-y-4">
-      {mainNav.filter((item) => !item.hiddenInLocales?.includes(locale)).map((item) => (
-        <a href={getLocalizedNavHref(item.href, locale)} class="block text-sm font-label font-semibold uppercase tracking-wide text-dark">
-          {localizeLabel(item.label)}
-        </a>
+      {mainNav.map((item) => (
+        item.children ? (
+          <div>
+            <span class="block text-sm font-label font-semibold uppercase tracking-wide text-dark">{item.label}</span>
+            <ul class="mt-2 ml-3 space-y-2">
+              {item.children.map((child) => (
+                <li><a href={child.href} class="block text-sm font-body text-dark">{child.label}</a></li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <a href={item.href} class="block text-sm font-label font-semibold uppercase tracking-wide text-dark">
+            {item.label}
+          </a>
+        )
       ))}
-      {locale === 'pe' && (
-        <a href="/pe/apareces-en-google/" class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
-          Revisa Gratis &rarr;
-        </a>
-      )}
-      {locale === 'de' && (
-        <a href="/aiso-check/" class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
-          Kostenloser AI-Search-Check &rarr;
-        </a>
-      )}
-      {locale === 'ch-de' && (
-        <a href="/aiso-check/" class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
-          Kostenloser AI-Search-Check &rarr;
-        </a>
-      )}
+      <a href={primaryCta.href} class="block text-sm font-label font-semibold uppercase tracking-wide text-blue">
+        {primaryCta.label} &rarr;
+      </a>
     </div>
   </div>
 </header>
